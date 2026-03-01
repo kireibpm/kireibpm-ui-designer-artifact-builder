@@ -4,14 +4,14 @@
   "description": "Bonitasoft UI Designer artifact builder",
   "repository": {
     "type": "git",
-    "url": "https://github.com/bonitasoft/bonita-ui-designer-artifact-builder"
+    "url": "https://github.com/kireibpm/kireibpm-ui-designer-artifact-builder"
   },
   "author": "Bonitasoft",
   "license": "GPL-2.0",
   "bugs": {
-    "url": "https://github.com/bonitasoft/bonita-ui-designer-artifact-builder/issues"
+    "url": "https://github.com/kireibpm/kireibpm-ui-designer-artifact-builder/issues"
   },
-  "homepage": "https://github.com/bonitasoft/bonita-ui-designer-artifact-builder",
+  "homepage": "https://github.com/kireibpm/kireibpm-ui-designer-artifact-builder",
   "scripts": {
     "test": "gulp test && gulp test_datepicker --timezone='America/Los_Angeles' && gulp test_datepicker --timezone='Asia/Bangkok'",
     "build": "gulp build",

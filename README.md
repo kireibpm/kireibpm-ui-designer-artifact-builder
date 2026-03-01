@@ -1,9 +1,9 @@
 # Bonita UI Designer Artifact Builder
 
-[![Build](https://github.com/bonitasoft/bonita-ui-designer-artifact-builder/workflows/Build/badge.svg)](https://github.com/bonitasoft/bonita-ui-designer-artifact-builder/actions/workflows/build.yml)
-[![Sonarcloud Status](https://sonarcloud.io/api/project_badges/measure?project=bonitasoft_bonita-ui-designer-artifact-builder&metric=alert_status)](https://sonarcloud.io/dashboard?id=bonitasoft_bonita-ui-designer-artifact-builder)
-[![GitHub release](https://img.shields.io/github/v/release/bonitasoft/bonita-ui-designer-artifact-builder?color=blue&label=Release)](https://github.com/bonitasoft/bonita-ui-designer-artifact-builder/releases)
-[![Maven Central](https://img.shields.io/maven-central/v/org.bonitasoft.web/ui-designer-artifact-builder.svg?label=Maven%20Central&color=orange&logo=apachemaven)](https://central.sonatype.com/artifact/org.bonitasoft.web/ui-designer-artifact-builder/)
+[![Build](https://github.com/kireibpm/kireibpm-ui-designer-artifact-builder/workflows/Build/badge.svg)](https://github.com/kireibpm/kireibpm-ui-designer-artifact-builder/actions/workflows/build.yml)
+[![Sonarcloud Status](https://sonarcloud.io/api/project_badges/measure?project=kireibpm_kireibpm-ui-designer-artifact-builder&metric=alert_status)](https://sonarcloud.io/dashboard?id=kireibpm_kireibpm-ui-designer-artifact-builder)
+[![GitHub release](https://img.shields.io/github/v/release/kireibpm/kireibpm-ui-designer-artifact-builder?color=blue&label=Release)](https://github.com/kireibpm/kireibpm-ui-designer-artifact-builder/releases)
+[![Maven Central](https://img.shields.io/maven-central/v/org.kireibpm.web/ui-designer-artifact-builder.svg?label=Maven%20Central&color=orange&logo=apachemaven)](https://central.sonatype.com/artifact/org.kireibpm.web/ui-designer-artifact-builder/)
 [![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-yellow.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html)
 
 Build pages designed with the [UI Designer][uid-repo] for your Bonita application or your own project.
@@ -48,7 +48,7 @@ To release a new version, maintainers may use the Release and Publication GitHub
 
 
 [java]: https://adoptium.net/temurin/releases/?version=11
-[uid-repo]: https://github.com/bonitasoft/bonita-ui-designer
+[uid-repo]: https://github.com/kireibpm/kireibpm-ui-designer
 [documentation]: https://documentation.bonitasoft.com
 
     
