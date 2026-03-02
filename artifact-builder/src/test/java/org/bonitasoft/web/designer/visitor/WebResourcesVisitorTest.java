@@ -28,8 +28,8 @@ import static org.bonitasoft.web.designer.builder.ModalContainerBuilder.aModalCo
 import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
 import static org.bonitasoft.web.designer.builder.TabContainerBuilder.aTabContainer;
 import static org.bonitasoft.web.designer.builder.TabsContainerBuilder.aTabsContainer;
-import static org.bonitasoft.web.designer.model.data.DataType.BUSINESSDATA;
-import static org.bonitasoft.web.designer.model.data.DataType.URL;
+import static org.kireibpm.web.designer.model.data.DataType.BUSINESSDATA;
+import static org.kireibpm.web.designer.model.data.DataType.URL;
 import static org.mockito.Mockito.lenient;
 import static org.mockito.Mockito.when;
 
@@ -43,7 +43,6 @@ import org.bonitasoft.web.designer.builder.WidgetBuilder;
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.bonitasoft.web.designer.model.ParameterType;
-import org.bonitasoft.web.designer.model.data.Variable;
 import org.bonitasoft.web.designer.model.page.Component;
 import org.bonitasoft.web.designer.model.page.FragmentElement;
 import org.bonitasoft.web.designer.model.page.Page;
@@ -52,6 +51,7 @@ import org.bonitasoft.web.designer.model.widget.Widget;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;

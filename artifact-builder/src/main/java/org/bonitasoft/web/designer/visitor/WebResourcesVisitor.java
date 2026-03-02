@@ -37,7 +37,6 @@ import org.bonitasoft.web.designer.controller.export.properties.BonitaResourceTr
 import org.bonitasoft.web.designer.controller.export.properties.BonitaVariableResourcePredicate;
 import org.bonitasoft.web.designer.controller.export.properties.ResourceURLFunction;
 import org.bonitasoft.web.designer.model.ParameterType;
-import org.bonitasoft.web.designer.model.data.Variable;
 import org.bonitasoft.web.designer.model.page.Component;
 import org.bonitasoft.web.designer.model.page.Container;
 import org.bonitasoft.web.designer.model.page.FormContainer;
@@ -49,6 +48,7 @@ import org.bonitasoft.web.designer.model.page.TabContainer;
 import org.bonitasoft.web.designer.model.page.TabsContainer;
 import org.bonitasoft.web.designer.model.page.WebResource;
 import org.bonitasoft.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.model.data.Variable;
 
 import lombok.RequiredArgsConstructor;
 

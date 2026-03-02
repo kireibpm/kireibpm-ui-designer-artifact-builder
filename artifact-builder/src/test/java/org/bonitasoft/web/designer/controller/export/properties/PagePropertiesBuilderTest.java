@@ -18,19 +18,19 @@ package org.bonitasoft.web.designer.controller.export.properties;
 
 import static java.util.Collections.singletonMap;
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.model.data.DataType.URL;
+import static org.kireibpm.web.designer.model.data.DataType.URL;
 import static org.mockito.Mockito.lenient;
 import static org.mockito.Mockito.when;
 
 import java.util.*;
 
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.model.data.Data;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.service.DefaultPageService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.model.data.Data;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 

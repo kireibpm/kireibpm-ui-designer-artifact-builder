@@ -18,8 +18,8 @@ package org.bonitasoft.web.designer.migration;
 
 import java.util.Optional;
 
-import org.bonitasoft.web.designer.model.data.DataType;
-import org.bonitasoft.web.designer.model.data.Variable;
+import org.kireibpm.web.designer.model.data.DataType;
+import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.slf4j.Logger;

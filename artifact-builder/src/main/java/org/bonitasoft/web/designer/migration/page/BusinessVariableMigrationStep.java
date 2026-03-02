@@ -22,9 +22,9 @@ import java.util.List;
 import java.util.Optional;
 
 import org.bonitasoft.web.designer.migration.AbstractMigrationStep;
-import org.bonitasoft.web.designer.model.data.DataType;
-import org.bonitasoft.web.designer.model.data.Variable;
 import org.bonitasoft.web.designer.model.page.AbstractPage;
+import org.kireibpm.web.designer.model.data.DataType;
+import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 
 import com.fasterxml.jackson.databind.JsonNode;

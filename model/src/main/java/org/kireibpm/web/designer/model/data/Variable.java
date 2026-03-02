@@ -14,7 +14,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model.data;
+package org.kireibpm.web.designer.model.data;
+
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
 
 import org.apache.commons.lang3.builder.EqualsBuilder;
 import org.apache.commons.lang3.builder.HashCodeBuilder;
@@ -22,19 +26,30 @@ import org.apache.commons.lang3.builder.ToStringBuilder;
 import org.bonitasoft.web.designer.model.JsonViewPersistence;
 
 import com.fasterxml.jackson.annotation.JsonCreator;
+import com.fasterxml.jackson.annotation.JsonFilter;
+import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.annotation.JsonView;
 
-public class Data {
+@JsonFilter("valueAsArray")
+public class Variable {
 
     private DataType type;
-    private Object value;
+    private String displayValue;
     private boolean exposed;
+    private VariableAdvancedOptions advancedOptions;
 
     @JsonCreator
-    public Data(@JsonProperty("type") DataType type, @JsonProperty("value") Object value) {
+    public Variable(@JsonProperty("type") DataType type, @JsonProperty("value") List<String> value,
+            @JsonProperty("advancedOptions") VariableAdvancedOptions advancedOptions) {
         this.type = type;
-        this.value = value;
+        this.displayValue = getValueAsString(value);
+        this.advancedOptions = advancedOptions;
+    }
+
+    public Variable(DataType type, String displayValue) {
+        this.type = type;
+        this.displayValue = displayValue;
     }
 
     @JsonView({ JsonViewPersistence.class })
@@ -47,12 +62,39 @@ public class Data {
     }
 
     @JsonView({ JsonViewPersistence.class })
-    public Object getValue() {
-        return value;
+    @JsonInclude(JsonInclude.Include.NON_EMPTY)
+    public List<String> getValue() {
+        return getValueAsArray(displayValue);
     }
 
-    public void setValue(Object value) {
-        this.value = value;
+    public void setValue(List<String> value) {
+        this.displayValue = getValueAsString(value);
+    }
+
+    @JsonView({ JsonViewPersistence.class })
+    @JsonInclude(JsonInclude.Include.NON_ABSENT)
+    public VariableAdvancedOptions getAdvancedOptions() {
+        return this.advancedOptions;
+    }
+
+    public void setAdvancedOptions(VariableAdvancedOptions options) {
+        this.advancedOptions = options;
+    }
+
+    public String getDisplayValue() {
+        return displayValue;
+    }
+
+    public void setDisplayValue(String displayValue) {
+        this.displayValue = displayValue;
+    }
+
+    private static List<String> getValueAsArray(String value) {
+        return (value != null) ? Arrays.asList(value.split("\\n")) : Collections.emptyList();
+    }
+
+    private static String getValueAsString(List<String> value) {
+        return (value != null) ? String.join("\n", value) : null;
     }
 
     @JsonView({ JsonViewPersistence.class })
@@ -66,11 +108,11 @@ public class Data {
 
     @Override
     public boolean equals(final Object obj) {
-        if (obj instanceof Data) {
-            final Data other = (Data) obj;
+        if (obj instanceof Variable) {
+            final Variable other = (Variable) obj;
             return new EqualsBuilder()
                     .append(type, other.type)
-                    .append(value, other.value)
+                    .append(displayValue, other.displayValue)
                     .append(exposed, other.exposed)
                     .isEquals();
         } else {
@@ -82,14 +124,14 @@ public class Data {
     public int hashCode() {
         return new HashCodeBuilder(17, 37)
                 .append(type)
-                .append(value)
+                .append(displayValue)
                 .append(exposed)
                 .toHashCode();
     }
 
     @Override
     public String toString() {
-        return new ToStringBuilder(this).append("type", type).append("value", value).append("exposed", exposed)
-                .toString();
+        return new ToStringBuilder(this).append("type", type).append("displayValue", displayValue)
+                .append("exposed", exposed).toString();
     }
 }

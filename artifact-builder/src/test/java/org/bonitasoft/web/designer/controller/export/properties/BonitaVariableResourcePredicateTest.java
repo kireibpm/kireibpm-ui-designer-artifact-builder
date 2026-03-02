@@ -17,11 +17,11 @@
 package org.bonitasoft.web.designer.controller.export.properties;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.model.data.DataType.*;
+import static org.kireibpm.web.designer.model.data.DataType.*;
 
-import org.bonitasoft.web.designer.model.data.Variable;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.designer.model.data.Variable;
 
 class BonitaVariableResourcePredicateTest {
 

@@ -22,11 +22,11 @@ import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
 import java.util.Arrays;
 
 import org.bonitasoft.web.designer.builder.DataBuilder;
-import org.bonitasoft.web.designer.model.data.Variable;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.model.data.Variable;
 import org.mockito.junit.jupiter.MockitoExtension;
 
 @ExtendWith(MockitoExtension.class)

@@ -16,7 +16,7 @@
  */
 package org.bonitasoft.web.designer.model.page;
 
-import org.bonitasoft.web.designer.model.data.Data;
+import org.kireibpm.web.designer.model.data.Data;
 
 public interface PageData {
 
