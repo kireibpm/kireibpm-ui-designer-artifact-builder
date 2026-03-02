@@ -41,8 +41,6 @@ import org.bonitasoft.web.designer.common.repository.WidgetFileBasedLoader;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandlerFactory;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationStatus;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationStepReport;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.model.widget.Widget;
 import org.bonitasoft.web.designer.repository.BeanValidator;
@@ -50,6 +48,8 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.model.migrationReport.MigrationStatus;
+import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 

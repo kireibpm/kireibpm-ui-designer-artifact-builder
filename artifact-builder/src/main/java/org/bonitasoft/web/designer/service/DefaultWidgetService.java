@@ -36,12 +36,12 @@ import org.bonitasoft.web.designer.config.UiDesignerProperties;
 import org.bonitasoft.web.designer.controller.asset.AssetService;
 import org.bonitasoft.web.designer.model.ArtifactStatusReport;
 import org.bonitasoft.web.designer.model.Identifiable;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationResult;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationStatus;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationStepReport;
 import org.bonitasoft.web.designer.model.page.Previewable;
 import org.bonitasoft.web.designer.model.widget.Property;
 import org.bonitasoft.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.model.migrationReport.MigrationResult;
+import org.kireibpm.web.designer.model.migrationReport.MigrationStatus;
+import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 
 public class DefaultWidgetService extends AbstractAssetableArtifactService<WidgetRepository, Widget>
         implements WidgetService {

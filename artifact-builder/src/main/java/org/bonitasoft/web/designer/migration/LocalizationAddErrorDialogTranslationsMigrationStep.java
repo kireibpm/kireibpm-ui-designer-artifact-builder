@@ -24,8 +24,8 @@ import org.apache.commons.io.IOUtils;
 import org.bonitasoft.web.designer.controller.asset.AssetService;
 import org.bonitasoft.web.designer.model.JacksonJsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationStepReport;
 import org.bonitasoft.web.designer.model.page.Page;
+import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 

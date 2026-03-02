@@ -25,8 +25,8 @@ import org.apache.commons.lang3.StringUtils;
 import org.bonitasoft.web.designer.migration.Migration;
 import org.bonitasoft.web.designer.model.ArtifactStatusReport;
 import org.bonitasoft.web.designer.model.fragment.Fragment;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationResult;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationStepReport;
+import org.kireibpm.web.designer.model.migrationReport.MigrationResult;
+import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

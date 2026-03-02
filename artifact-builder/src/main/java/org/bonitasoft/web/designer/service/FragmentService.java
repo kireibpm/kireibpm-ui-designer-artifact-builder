@@ -23,10 +23,10 @@ import org.bonitasoft.web.designer.model.ArtifactStatusReport;
 import org.bonitasoft.web.designer.model.ModelException;
 import org.bonitasoft.web.designer.model.asset.Asset;
 import org.bonitasoft.web.designer.model.fragment.Fragment;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationResult;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationStepReport;
 import org.bonitasoft.web.designer.model.page.Previewable;
 import org.bonitasoft.web.designer.model.page.WebResource;
+import org.kireibpm.web.designer.model.migrationReport.MigrationResult;
+import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 
 public interface FragmentService extends ArtifactService<Fragment> {
 

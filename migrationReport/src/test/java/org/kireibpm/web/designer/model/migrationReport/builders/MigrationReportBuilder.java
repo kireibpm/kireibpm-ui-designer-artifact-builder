@@ -14,10 +14,10 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model.migrationReport.builders;
+package org.kireibpm.web.designer.model.migrationReport.builders;
 
-import org.bonitasoft.web.designer.model.migrationReport.MigrationReport;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationStatus;
+import org.kireibpm.web.designer.model.migrationReport.MigrationReport;
+import org.kireibpm.web.designer.model.migrationReport.MigrationStatus;
 
 public class MigrationReportBuilder {
 

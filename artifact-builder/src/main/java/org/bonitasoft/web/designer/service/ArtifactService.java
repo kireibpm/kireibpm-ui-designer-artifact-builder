@@ -18,7 +18,7 @@ package org.bonitasoft.web.designer.service;
 
 import org.bonitasoft.web.designer.model.ArtifactStatusReport;
 import org.bonitasoft.web.designer.model.Identifiable;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationResult;
+import org.kireibpm.web.designer.model.migrationReport.MigrationResult;
 
 public interface ArtifactService<T extends Identifiable> {
 
