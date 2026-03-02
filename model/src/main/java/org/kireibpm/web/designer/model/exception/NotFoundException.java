@@ -14,25 +14,14 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model.exception;
+package org.kireibpm.web.designer.model.exception;
 
-import static org.apache.commons.lang3.StringUtils.chop;
+public class NotFoundException extends RuntimeException {
 
-import java.util.Set;
-
-import javax.validation.ConstraintViolation;
-
-public class ConstraintValidationException extends RuntimeException {
-
-    public ConstraintValidationException(Set<ConstraintViolation<Object>> violations) {
-        super(buildMessage(violations));
+    public NotFoundException(String message) {
+        super(message);
     }
 
-    private static String buildMessage(Set<ConstraintViolation<Object>> violations) {
-        var message = new StringBuilder();
-        for (ConstraintViolation<Object> constraintViolation : violations) {
-            message.append(constraintViolation.getMessage()).append(",");
-        }
-        return chop(message.toString());
+    public NotFoundException() {
     }
 }

@@ -25,7 +25,7 @@ import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-import org.bonitasoft.web.designer.model.exception.MalformedJsonException;
+import org.kireibpm.web.designer.model.exception.MalformedJsonException;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.core.JsonProcessingException;

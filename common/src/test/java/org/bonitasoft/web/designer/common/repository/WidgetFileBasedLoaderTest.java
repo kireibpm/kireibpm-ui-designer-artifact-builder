@@ -211,7 +211,7 @@ class WidgetFileBasedLoaderTest {
         input.setTemplate("@missingTemplate.tpl.html");
         addToDirectory(widgetDirectory, input);
 
-        assertThrows(org.bonitasoft.web.designer.model.exception.NotFoundException.class,
+        assertThrows(org.kireibpm.web.designer.model.exception.NotFoundException.class,
                 () -> widgetLoader.load(widgetDirectory.resolve("input/input.json")));
     }
 
@@ -221,7 +221,7 @@ class WidgetFileBasedLoaderTest {
         input.setController("@missingController.ctrl.js");
         addToDirectory(widgetDirectory, input);
 
-        assertThrows(org.bonitasoft.web.designer.model.exception.NotFoundException.class,
+        assertThrows(org.kireibpm.web.designer.model.exception.NotFoundException.class,
                 () -> widgetLoader.load(widgetDirectory.resolve("input/input.json")));
     }
 }

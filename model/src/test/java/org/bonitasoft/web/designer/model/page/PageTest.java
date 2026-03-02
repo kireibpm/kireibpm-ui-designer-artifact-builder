@@ -27,10 +27,10 @@ import org.bonitasoft.web.designer.builder.PageBuilder;
 import org.bonitasoft.web.designer.builder.PageWithFragmentBuilder;
 import org.bonitasoft.web.designer.model.*;
 import org.bonitasoft.web.designer.model.asset.AssetType;
-import org.bonitasoft.web.designer.model.exception.ConstraintValidationException;
 import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.designer.model.exception.ConstraintValidationException;
 import org.skyscreamer.jsonassert.JSONAssert;
 
 class PageTest {

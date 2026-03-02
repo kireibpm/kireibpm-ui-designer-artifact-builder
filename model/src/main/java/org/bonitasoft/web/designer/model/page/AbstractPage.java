@@ -31,8 +31,8 @@ import org.bonitasoft.web.designer.model.asset.Asset;
 import org.bonitasoft.web.designer.model.asset.AssetType;
 import org.bonitasoft.web.designer.model.data.Data;
 import org.bonitasoft.web.designer.model.data.Variable;
-import org.bonitasoft.web.designer.model.exception.NotFoundException;
 import org.bonitasoft.web.designer.visitor.ElementVisitor;
+import org.kireibpm.web.designer.model.exception.NotFoundException;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonView;

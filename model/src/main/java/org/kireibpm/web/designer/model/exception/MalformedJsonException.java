@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model.exception;
+package org.kireibpm.web.designer.model.exception;
 
 import java.util.Map;
 

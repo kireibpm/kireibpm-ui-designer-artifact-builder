@@ -23,8 +23,8 @@ import java.util.HashMap;
 import java.util.Map;
 
 import org.assertj.core.api.Assertions;
-import org.bonitasoft.web.designer.model.exception.MalformedJsonException;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.designer.model.exception.MalformedJsonException;
 import org.skyscreamer.jsonassert.JSONAssert;
 
 class JsonHandlerTest {
