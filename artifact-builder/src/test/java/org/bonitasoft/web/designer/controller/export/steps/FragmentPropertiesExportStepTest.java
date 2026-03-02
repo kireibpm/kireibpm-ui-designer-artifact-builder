@@ -22,9 +22,9 @@ import static org.mockito.Mockito.when;
 
 import org.bonitasoft.web.designer.common.export.Zipper;
 import org.bonitasoft.web.designer.controller.export.properties.FragmentPropertiesBuilder;
-import org.bonitasoft.web.designer.model.fragment.Fragment;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;

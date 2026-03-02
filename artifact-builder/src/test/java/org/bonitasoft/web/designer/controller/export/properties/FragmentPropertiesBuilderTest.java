@@ -19,10 +19,10 @@ package org.bonitasoft.web.designer.controller.export.properties;
 import static org.assertj.core.api.Assertions.assertThat;
 
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.model.fragment.Fragment;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.mockito.junit.jupiter.MockitoExtension;
 
 @ExtendWith(MockitoExtension.class)

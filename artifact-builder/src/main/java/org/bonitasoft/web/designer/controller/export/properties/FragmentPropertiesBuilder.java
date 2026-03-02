@@ -23,7 +23,7 @@ import java.util.Properties;
 
 import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.model.fragment.Fragment;
 
 public class FragmentPropertiesBuilder {
 

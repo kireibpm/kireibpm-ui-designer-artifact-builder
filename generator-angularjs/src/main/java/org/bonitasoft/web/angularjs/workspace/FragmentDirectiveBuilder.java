@@ -29,7 +29,7 @@ import org.bonitasoft.web.angularjs.visitor.HtmlBuilderVisitor;
 import org.bonitasoft.web.designer.common.livebuild.AbstractLiveFileBuilder;
 import org.bonitasoft.web.designer.common.livebuild.Watcher;
 import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.model.fragment.Fragment;
 
 public class FragmentDirectiveBuilder extends AbstractLiveFileBuilder {
 

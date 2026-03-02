@@ -36,12 +36,12 @@ import org.bonitasoft.web.designer.controller.importer.dependencies.AssetDepende
 import org.bonitasoft.web.designer.migration.*;
 import org.bonitasoft.web.designer.migration.page.*;
 import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.fragment.Fragment;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.model.widget.Widget;
 import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.bonitasoft.web.designer.service.*;
 import org.bonitasoft.web.designer.visitor.*;
+import org.kireibpm.web.designer.model.fragment.Fragment;
 
 import lombok.Getter;
 import lombok.extern.slf4j.Slf4j;

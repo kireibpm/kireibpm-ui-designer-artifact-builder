@@ -31,9 +31,9 @@ import org.bonitasoft.web.designer.common.repository.exception.RepositoryExcepti
 import org.bonitasoft.web.designer.common.visitor.FragmentBindingValueTransformer;
 import org.bonitasoft.web.designer.common.visitor.PageFactory;
 import org.bonitasoft.web.designer.model.Identifiable;
-import org.bonitasoft.web.designer.model.fragment.Fragment;
 import org.bonitasoft.web.designer.model.page.*;
 import org.bonitasoft.web.designer.visitor.ElementVisitor;
+import org.kireibpm.web.designer.model.fragment.Fragment;
 
 import lombok.RequiredArgsConstructor;
 

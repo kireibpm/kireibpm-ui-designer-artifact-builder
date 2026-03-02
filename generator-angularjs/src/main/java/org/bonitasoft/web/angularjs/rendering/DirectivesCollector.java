@@ -32,8 +32,8 @@ import org.bonitasoft.web.designer.common.generator.rendering.GenerationExceptio
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.visitor.FragmentIdVisitor;
 import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.fragment.Fragment;
 import org.bonitasoft.web.designer.model.page.Previewable;
+import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
