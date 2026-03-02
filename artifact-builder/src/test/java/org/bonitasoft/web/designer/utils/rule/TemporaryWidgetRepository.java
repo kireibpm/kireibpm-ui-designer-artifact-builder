@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.utils.rule;
+package org.kireibpm.web.designer.utils.rule;
 
 import static java.lang.String.format;
 import static org.mockito.Mockito.mock;
