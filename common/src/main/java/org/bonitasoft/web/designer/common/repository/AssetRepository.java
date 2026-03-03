@@ -41,11 +41,11 @@ import org.bonitasoft.web.designer.common.repository.exception.NotFoundException
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
 import org.bonitasoft.web.designer.model.Assetable;
 import org.bonitasoft.web.designer.model.Identifiable;
-import org.bonitasoft.web.designer.model.asset.Asset;
-import org.bonitasoft.web.designer.model.asset.AssetScope;
-import org.bonitasoft.web.designer.model.asset.AssetType;
 import org.bonitasoft.web.designer.model.widget.Widget;
 import org.bonitasoft.web.designer.repository.BeanValidator;
+import org.kireibpm.web.designer.model.asset.Asset;
+import org.kireibpm.web.designer.model.asset.AssetScope;
+import org.kireibpm.web.designer.model.asset.AssetType;
 
 /**
  * This Persister is used to attach assets to a component. Each of them are serialized in the same directory

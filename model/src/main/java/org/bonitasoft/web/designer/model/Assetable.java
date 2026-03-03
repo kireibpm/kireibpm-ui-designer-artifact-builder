@@ -18,7 +18,7 @@ package org.bonitasoft.web.designer.model;
 
 import java.util.Set;
 
-import org.bonitasoft.web.designer.model.asset.Asset;
+import org.kireibpm.web.designer.model.asset.Asset;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 

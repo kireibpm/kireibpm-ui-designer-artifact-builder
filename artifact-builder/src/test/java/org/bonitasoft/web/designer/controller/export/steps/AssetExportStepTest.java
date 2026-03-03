@@ -26,10 +26,10 @@ import java.nio.file.Path;
 
 import org.bonitasoft.web.designer.common.export.Zipper;
 import org.bonitasoft.web.designer.common.repository.AssetRepository;
-import org.bonitasoft.web.designer.model.asset.AssetType;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.model.asset.AssetType;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.Mockito;

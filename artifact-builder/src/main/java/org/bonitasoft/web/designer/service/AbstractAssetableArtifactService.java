@@ -27,8 +27,8 @@ import org.bonitasoft.web.designer.controller.asset.AssetService;
 import org.bonitasoft.web.designer.controller.asset.AssetService.OrderType;
 import org.bonitasoft.web.designer.model.Assetable;
 import org.bonitasoft.web.designer.model.Identifiable;
-import org.bonitasoft.web.designer.model.asset.Asset;
-import org.bonitasoft.web.designer.model.asset.AssetType;
+import org.kireibpm.web.designer.model.asset.Asset;
+import org.kireibpm.web.designer.model.asset.AssetType;
 
 public abstract class AbstractAssetableArtifactService<R extends Repository<T>, T extends Identifiable & Assetable>
         extends AbstractArtifactService<R, T> implements AssetableArtifactService<T> {

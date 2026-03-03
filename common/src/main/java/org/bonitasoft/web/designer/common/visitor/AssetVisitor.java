@@ -18,8 +18,8 @@ package org.bonitasoft.web.designer.common.visitor;
 
 import static java.util.stream.Collectors.toList;
 import static java.util.stream.Collectors.toSet;
-import static org.bonitasoft.web.designer.model.asset.AssetScope.PAGE;
-import static org.bonitasoft.web.designer.model.asset.AssetScope.WIDGET;
+import static org.kireibpm.web.designer.model.asset.AssetScope.PAGE;
+import static org.kireibpm.web.designer.model.asset.AssetScope.WIDGET;
 
 import java.util.HashSet;
 import java.util.List;
@@ -29,7 +29,6 @@ import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.bonitasoft.web.designer.model.Assetable;
 import org.bonitasoft.web.designer.model.Identifiable;
-import org.bonitasoft.web.designer.model.asset.Asset;
 import org.bonitasoft.web.designer.model.page.Component;
 import org.bonitasoft.web.designer.model.page.Container;
 import org.bonitasoft.web.designer.model.page.Element;
@@ -41,6 +40,7 @@ import org.bonitasoft.web.designer.model.page.TabContainer;
 import org.bonitasoft.web.designer.model.page.TabsContainer;
 import org.bonitasoft.web.designer.model.widget.Widget;
 import org.bonitasoft.web.designer.visitor.ElementVisitor;
+import org.kireibpm.web.designer.model.asset.Asset;
 
 public class AssetVisitor implements ElementVisitor<Set<Asset>> {
 

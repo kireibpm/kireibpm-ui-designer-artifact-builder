@@ -20,7 +20,7 @@ import java.util.Optional;
 
 import org.bonitasoft.web.designer.model.Assetable;
 import org.bonitasoft.web.designer.model.Identifiable;
-import org.bonitasoft.web.designer.model.asset.Asset;
+import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

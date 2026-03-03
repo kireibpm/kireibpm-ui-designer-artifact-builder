@@ -22,8 +22,8 @@ import java.nio.file.Path;
 import org.bonitasoft.web.designer.controller.asset.AssetService.OrderType;
 import org.bonitasoft.web.designer.model.Assetable;
 import org.bonitasoft.web.designer.model.Identifiable;
-import org.bonitasoft.web.designer.model.asset.Asset;
-import org.bonitasoft.web.designer.model.asset.AssetType;
+import org.kireibpm.web.designer.model.asset.Asset;
+import org.kireibpm.web.designer.model.asset.AssetType;
 
 public interface AssetableArtifactService<T extends Identifiable & Assetable> extends ArtifactService<T> {
 
