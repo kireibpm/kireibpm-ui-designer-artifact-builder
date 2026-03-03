@@ -26,10 +26,10 @@ import java.nio.file.Path;
 import java.nio.file.Paths;
 
 import org.bonitasoft.web.designer.ArtifactBuilderException;
-import org.bonitasoft.web.designer.model.JacksonJsonHandler;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.model.JacksonJsonHandler;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 

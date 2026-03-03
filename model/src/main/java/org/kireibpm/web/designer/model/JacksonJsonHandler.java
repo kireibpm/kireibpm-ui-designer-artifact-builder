@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model;
+package org.kireibpm.web.designer.model;
 
 import static java.nio.file.Files.readAllBytes;
 
@@ -25,7 +25,7 @@ import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-import org.kireibpm.web.designer.model.LocalizationPrettyPrinter;
+import org.bonitasoft.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.exception.MalformedJsonException;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
