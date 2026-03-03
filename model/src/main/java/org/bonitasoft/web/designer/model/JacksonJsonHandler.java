@@ -25,6 +25,7 @@ import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
+import org.kireibpm.web.designer.model.LocalizationPrettyPrinter;
 import org.kireibpm.web.designer.model.exception.MalformedJsonException;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
