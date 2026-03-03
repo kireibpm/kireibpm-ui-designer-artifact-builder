@@ -27,8 +27,8 @@ import java.util.List;
 
 import org.bonitasoft.web.designer.common.repository.AssetRepository;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
-import org.bonitasoft.web.designer.model.Assetable;
-import org.bonitasoft.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.Assetable;
+import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.asset.AssetScope;
 import org.kireibpm.web.designer.model.asset.AssetType;

@@ -19,7 +19,7 @@ package org.bonitasoft.web.designer.common.repository;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.Identifiable;
 
 public interface WidgetContainerRepository<T extends Identifiable> extends Repository<T> {
 

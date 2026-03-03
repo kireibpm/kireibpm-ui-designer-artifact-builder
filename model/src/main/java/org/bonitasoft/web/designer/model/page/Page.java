@@ -16,7 +16,7 @@
  */
 package org.bonitasoft.web.designer.model.page;
 
-import org.bonitasoft.web.designer.model.HasUUID;
+import org.kireibpm.web.designer.model.HasUUID;
 import org.kireibpm.web.designer.model.JsonViewLight;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 

@@ -17,8 +17,8 @@
 package org.bonitasoft.web.designer.common.generator.rendering;
 
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
-import org.bonitasoft.web.designer.model.Identifiable;
 import org.bonitasoft.web.designer.model.page.Previewable;
+import org.kireibpm.web.designer.model.Identifiable;
 
 public interface HtmlGenerator {
 

@@ -27,8 +27,6 @@ import java.util.Set;
 
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
-import org.bonitasoft.web.designer.model.Assetable;
-import org.bonitasoft.web.designer.model.Identifiable;
 import org.bonitasoft.web.designer.model.page.Component;
 import org.bonitasoft.web.designer.model.page.Container;
 import org.bonitasoft.web.designer.model.page.Element;
@@ -39,6 +37,8 @@ import org.bonitasoft.web.designer.model.page.Previewable;
 import org.bonitasoft.web.designer.model.page.TabContainer;
 import org.bonitasoft.web.designer.model.page.TabsContainer;
 import org.bonitasoft.web.designer.visitor.ElementVisitor;
+import org.kireibpm.web.designer.model.Assetable;
+import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.widget.Widget;
 

@@ -18,8 +18,8 @@ package org.bonitasoft.web.designer.migration;
 
 import java.util.Optional;
 
-import org.bonitasoft.web.designer.model.Assetable;
-import org.bonitasoft.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.Assetable;
+import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.slf4j.Logger;

@@ -23,7 +23,7 @@ import java.util.Map;
 
 import org.bonitasoft.web.designer.controller.importer.dependencies.ComponentDependencyImporter;
 import org.bonitasoft.web.designer.controller.importer.dependencies.DependencyImporter;
-import org.bonitasoft.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.Identifiable;
 
 public class Dependencies {
 

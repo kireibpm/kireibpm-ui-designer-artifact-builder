@@ -27,8 +27,8 @@ import org.apache.commons.lang3.builder.EqualsBuilder;
 import org.apache.commons.lang3.builder.HashCodeBuilder;
 import org.apache.commons.lang3.builder.ToStringBuilder;
 import org.apache.commons.lang3.builder.ToStringStyle;
-import org.bonitasoft.web.designer.model.ElementContainer;
 import org.bonitasoft.web.designer.visitor.ElementVisitor;
+import org.kireibpm.web.designer.model.ElementContainer;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;

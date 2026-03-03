@@ -33,8 +33,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 
-import org.bonitasoft.web.designer.model.Identifiable;
 import org.bonitasoft.web.designer.model.JsonHandler;
+import org.kireibpm.web.designer.model.Identifiable;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

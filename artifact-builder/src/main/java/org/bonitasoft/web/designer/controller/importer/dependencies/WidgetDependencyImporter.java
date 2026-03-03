@@ -24,7 +24,7 @@ import java.util.List;
 
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.bonitasoft.web.designer.controller.importer.ImportException;
-import org.bonitasoft.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.widget.Widget;
 

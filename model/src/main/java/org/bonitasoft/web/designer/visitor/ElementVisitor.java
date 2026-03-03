@@ -16,8 +16,8 @@
  */
 package org.bonitasoft.web.designer.visitor;
 
-import org.bonitasoft.web.designer.model.Identifiable;
 import org.bonitasoft.web.designer.model.page.*;
+import org.kireibpm.web.designer.model.Identifiable;
 
 /**
  * A visitor used to visit all the element of a component

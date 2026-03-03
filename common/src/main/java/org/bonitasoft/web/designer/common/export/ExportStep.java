@@ -18,7 +18,7 @@ package org.bonitasoft.web.designer.common.export;
 
 import java.io.IOException;
 
-import org.bonitasoft.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.Identifiable;
 
 public interface ExportStep<T extends Identifiable> {
 

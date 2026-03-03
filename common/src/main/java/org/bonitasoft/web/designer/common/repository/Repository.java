@@ -26,8 +26,8 @@ import java.util.Map;
 import org.bonitasoft.web.designer.common.livebuild.PathListener;
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
-import org.bonitasoft.web.designer.model.HasUUID;
-import org.bonitasoft.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.HasUUID;
+import org.kireibpm.web.designer.model.Identifiable;
 
 public interface Repository<T extends Identifiable> {
 

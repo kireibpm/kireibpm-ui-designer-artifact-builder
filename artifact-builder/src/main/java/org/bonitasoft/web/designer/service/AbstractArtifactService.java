@@ -19,8 +19,8 @@ package org.bonitasoft.web.designer.service;
 import org.bonitasoft.web.designer.common.migration.Version;
 import org.bonitasoft.web.designer.common.repository.Repository;
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
+import org.kireibpm.web.designer.model.Identifiable;
 
 public abstract class AbstractArtifactService<R extends Repository<T>, T extends Identifiable>
         implements ArtifactService<T> {

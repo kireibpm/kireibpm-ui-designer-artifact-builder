@@ -16,8 +16,8 @@
  */
 package org.bonitasoft.web.designer.common.visitor;
 
-import org.bonitasoft.web.designer.model.Identifiable;
 import org.bonitasoft.web.designer.model.page.Previewable;
+import org.kireibpm.web.designer.model.Identifiable;
 
 public interface PageFactory {
 

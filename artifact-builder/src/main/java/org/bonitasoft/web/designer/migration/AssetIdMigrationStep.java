@@ -19,8 +19,8 @@ package org.bonitasoft.web.designer.migration;
 import java.util.Optional;
 import java.util.UUID;
 
-import org.bonitasoft.web.designer.model.Assetable;
-import org.bonitasoft.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.Assetable;
+import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
