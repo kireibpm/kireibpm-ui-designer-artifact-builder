@@ -48,7 +48,6 @@ import org.bonitasoft.web.designer.common.repository.exception.RepositoryExcepti
 import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
 import org.bonitasoft.web.designer.controller.asset.AssetService;
-import org.bonitasoft.web.designer.model.ArtifactStatusReport;
 import org.bonitasoft.web.designer.model.page.Component;
 import org.bonitasoft.web.designer.model.page.Element;
 import org.bonitasoft.web.designer.model.page.Page;
@@ -58,6 +57,7 @@ import org.bonitasoft.web.designer.visitor.WebResourcesVisitor;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.asset.AssetScope;
 import org.kireibpm.web.designer.model.asset.AssetType;

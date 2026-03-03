@@ -23,8 +23,8 @@ import java.util.List;
 import java.util.Set;
 import java.util.UUID;
 
-import org.bonitasoft.web.designer.model.ArtifactStatusReport;
 import org.bonitasoft.web.designer.model.page.WebResource;
+import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.widget.Property;
 import org.kireibpm.web.designer.model.widget.Widget;
 

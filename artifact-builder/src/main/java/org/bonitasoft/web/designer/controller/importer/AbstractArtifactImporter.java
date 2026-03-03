@@ -39,6 +39,7 @@ import org.bonitasoft.web.designer.controller.importer.dependencies.DependencyIm
 import org.bonitasoft.web.designer.controller.importer.report.ImportReport;
 import org.bonitasoft.web.designer.model.*;
 import org.bonitasoft.web.designer.service.ArtifactService;
+import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.widget.Widget;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
