@@ -16,8 +16,6 @@
  */
 package org.kireibpm.web.designer.model;
 
-import org.bonitasoft.web.designer.model.JsonViewLight;
-
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonView;
 

@@ -22,6 +22,8 @@ import java.util.Set;
 import org.apache.commons.lang3.StringUtils;
 import org.bonitasoft.web.designer.model.page.WebResource;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
+import org.kireibpm.web.designer.model.JsonViewLight;
+import org.kireibpm.web.designer.model.JsonViewMetadata;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;

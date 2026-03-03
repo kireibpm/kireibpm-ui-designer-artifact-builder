@@ -23,10 +23,10 @@ import java.util.stream.Collectors;
 
 import org.apache.commons.lang3.text.WordUtils;
 import org.bonitasoft.web.designer.model.Identifiable;
-import org.bonitasoft.web.designer.model.JsonViewLight;
 import org.bonitasoft.web.designer.model.page.AbstractPage;
 import org.bonitasoft.web.designer.model.page.Container;
 import org.bonitasoft.web.designer.model.page.FragmentElement;
+import org.kireibpm.web.designer.model.JsonViewLight;
 import org.kireibpm.web.designer.model.data.Variable;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;

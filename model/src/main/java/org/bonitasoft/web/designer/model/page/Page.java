@@ -17,8 +17,8 @@
 package org.bonitasoft.web.designer.model.page;
 
 import org.bonitasoft.web.designer.model.HasUUID;
-import org.bonitasoft.web.designer.model.JsonViewLight;
 import org.bonitasoft.web.designer.model.JsonViewPersistence;
+import org.kireibpm.web.designer.model.JsonViewLight;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonPropertyOrder;
