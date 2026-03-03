@@ -45,7 +45,6 @@ import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
 import org.bonitasoft.web.designer.common.visitor.PageFactory;
 import org.bonitasoft.web.designer.model.page.Page;
-import org.bonitasoft.web.designer.model.widget.Widget;
 import org.jsoup.Jsoup;
 import org.jsoup.nodes.Element;
 import org.junit.Rule;
@@ -56,6 +55,7 @@ import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.asset.AssetScope;
 import org.kireibpm.web.designer.model.asset.AssetType;
 import org.kireibpm.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.model.widget.Widget;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 

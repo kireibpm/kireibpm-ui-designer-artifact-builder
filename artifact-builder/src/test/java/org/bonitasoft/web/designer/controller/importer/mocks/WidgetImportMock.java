@@ -30,7 +30,7 @@ import java.util.stream.Collectors;
 
 import org.bonitasoft.web.designer.builder.WidgetBuilder;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
-import org.bonitasoft.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.model.widget.Widget;
 
 public class WidgetImportMock {
 

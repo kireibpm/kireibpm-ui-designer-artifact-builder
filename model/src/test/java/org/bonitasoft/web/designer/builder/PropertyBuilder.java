@@ -16,9 +16,9 @@
  */
 package org.bonitasoft.web.designer.builder;
 
-import org.bonitasoft.web.designer.model.widget.BondType;
-import org.bonitasoft.web.designer.model.widget.Property;
-import org.bonitasoft.web.designer.model.widget.PropertyType;
+import org.kireibpm.web.designer.model.widget.BondType;
+import org.kireibpm.web.designer.model.widget.Property;
+import org.kireibpm.web.designer.model.widget.PropertyType;
 
 public class PropertyBuilder {
 

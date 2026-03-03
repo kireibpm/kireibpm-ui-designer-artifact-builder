@@ -18,8 +18,8 @@ package org.bonitasoft.web.designer.model;
 
 import java.io.IOException;
 
-import org.bonitasoft.web.designer.model.widget.Property;
 import org.kireibpm.web.designer.model.asset.Asset;
+import org.kireibpm.web.designer.model.widget.Property;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

@@ -20,9 +20,9 @@ import java.util.List;
 
 import org.bonitasoft.web.designer.model.ArtifactStatusReport;
 import org.bonitasoft.web.designer.model.page.Previewable;
-import org.bonitasoft.web.designer.model.widget.Property;
-import org.bonitasoft.web.designer.model.widget.Widget;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
+import org.kireibpm.web.designer.model.widget.Property;
+import org.kireibpm.web.designer.model.widget.Widget;
 
 public interface WidgetService extends AssetableArtifactService<Widget> {
 

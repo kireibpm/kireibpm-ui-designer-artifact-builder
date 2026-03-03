@@ -26,7 +26,7 @@ import org.bonitasoft.web.designer.common.export.Zipper;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.bonitasoft.web.designer.controller.export.ExcludeDescriptorFilePredicate;
 import org.bonitasoft.web.designer.controller.export.properties.WidgetPropertiesBuilder;
-import org.bonitasoft.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.model.widget.Widget;
 
 import lombok.RequiredArgsConstructor;
 

@@ -29,10 +29,10 @@ import org.bonitasoft.web.designer.common.repository.AssetRepository;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
 import org.bonitasoft.web.designer.model.Assetable;
 import org.bonitasoft.web.designer.model.Identifiable;
-import org.bonitasoft.web.designer.model.widget.Widget;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.asset.AssetScope;
 import org.kireibpm.web.designer.model.asset.AssetType;
+import org.kireibpm.web.designer.model.widget.Widget;
 
 public class AssetDependencyImporter<T extends Identifiable & Assetable> implements DependencyImporter<Asset> {
 

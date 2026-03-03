@@ -18,8 +18,8 @@ package org.bonitasoft.web.designer.migration;
 
 import java.util.Optional;
 
-import org.bonitasoft.web.designer.model.widget.Widget;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
+import org.kireibpm.web.designer.model.widget.Widget;
 
 import lombok.extern.slf4j.Slf4j;
 

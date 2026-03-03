@@ -31,8 +31,8 @@ import java.nio.file.attribute.BasicFileAttributes;
 import org.assertj.core.api.Assertions;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandlerFactory;
-import org.bonitasoft.web.designer.model.widget.Widget;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.designer.model.widget.Widget;
 
 /**
  * For each json provided widgets, we test that it is deserializable in Widget model

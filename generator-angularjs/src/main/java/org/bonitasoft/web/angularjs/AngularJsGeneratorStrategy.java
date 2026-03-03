@@ -44,7 +44,7 @@ import org.bonitasoft.web.designer.common.visitor.PageFactory;
 import org.bonitasoft.web.designer.common.visitor.WidgetIdVisitor;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.page.Page;
-import org.bonitasoft.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.model.widget.Widget;
 
 import lombok.Getter;
 

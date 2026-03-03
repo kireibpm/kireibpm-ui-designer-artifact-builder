@@ -34,14 +34,14 @@ import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandlerFactory;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.model.page.PropertyValue;
-import org.bonitasoft.web.designer.model.widget.BondType;
-import org.bonitasoft.web.designer.model.widget.Widget;
 import org.bonitasoft.web.designer.service.PageService;
 import org.bonitasoft.web.designer.service.WidgetService;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 import org.kireibpm.web.designer.model.asset.Asset;
+import org.kireibpm.web.designer.model.widget.BondType;
+import org.kireibpm.web.designer.model.widget.Widget;
 
 class WorkspaceMigrationTest {
 

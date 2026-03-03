@@ -18,7 +18,7 @@ package org.bonitasoft.web.angularjs.visitor;
 
 import static java.util.stream.Collectors.joining;
 import static java.util.stream.Collectors.toList;
-import static org.bonitasoft.web.designer.model.widget.Widget.spinalCase;
+import static org.kireibpm.web.designer.model.widget.Widget.spinalCase;
 
 import java.util.ArrayList;
 import java.util.List;

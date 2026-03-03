@@ -31,9 +31,9 @@ import org.bonitasoft.web.designer.common.repository.exception.InUseException;
 import org.bonitasoft.web.designer.common.repository.exception.NotAllowedException;
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
-import org.bonitasoft.web.designer.model.widget.Property;
-import org.bonitasoft.web.designer.model.widget.Widget;
 import org.bonitasoft.web.designer.repository.BeanValidator;
+import org.kireibpm.web.designer.model.widget.Property;
+import org.kireibpm.web.designer.model.widget.Widget;
 
 public class WidgetRepository extends AbstractRepository<Widget> {
 
