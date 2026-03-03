@@ -20,7 +20,7 @@ import java.time.Instant;
 
 import org.apache.commons.lang3.builder.EqualsBuilder;
 import org.apache.commons.lang3.builder.HashCodeBuilder;
-import org.bonitasoft.web.designer.model.DesignerArtifact;
+import org.kireibpm.web.designer.model.DesignerArtifact;
 import org.kireibpm.web.designer.model.JsonViewMetadata;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 

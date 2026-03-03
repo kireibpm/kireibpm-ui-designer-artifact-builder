@@ -29,6 +29,7 @@ import org.apache.commons.lang3.builder.ToStringStyle;
 import org.bonitasoft.web.designer.model.*;
 import org.bonitasoft.web.designer.visitor.ElementVisitor;
 import org.kireibpm.web.designer.model.Assetable;
+import org.kireibpm.web.designer.model.DesignerArtifact;
 import org.kireibpm.web.designer.model.ElementContainer;
 import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.JsonViewLight;

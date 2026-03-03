@@ -14,18 +14,13 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model;
+package org.kireibpm.web.designer.model;
 
 import java.util.HashSet;
 import java.util.Set;
 
 import org.apache.commons.lang3.StringUtils;
 import org.bonitasoft.web.designer.model.page.WebResource;
-import org.kireibpm.web.designer.model.ArtifactStatusReport;
-import org.kireibpm.web.designer.model.Identifiable;
-import org.kireibpm.web.designer.model.JsonViewLight;
-import org.kireibpm.web.designer.model.JsonViewMetadata;
-import org.kireibpm.web.designer.model.JsonViewPersistence;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;

@@ -31,7 +31,7 @@ import org.apache.commons.lang3.StringUtils;
 import org.bonitasoft.web.designer.common.repository.RefreshingRepository;
 import org.bonitasoft.web.designer.common.repository.Repository;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
-import org.bonitasoft.web.designer.model.DesignerArtifact;
+import org.kireibpm.web.designer.model.DesignerArtifact;
 
 public class LiveRepositoryUpdate<A extends DesignerArtifact> implements Comparable<LiveRepositoryUpdate<A>> {
 

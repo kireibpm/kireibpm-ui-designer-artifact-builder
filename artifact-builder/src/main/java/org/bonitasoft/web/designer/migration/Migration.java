@@ -22,7 +22,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.bonitasoft.web.designer.common.migration.Version;
-import org.bonitasoft.web.designer.model.DesignerArtifact;
+import org.kireibpm.web.designer.model.DesignerArtifact;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
