@@ -21,6 +21,7 @@ import static org.bonitasoft.web.designer.builder.PropertyBuilder.aProperty;
 
 import org.bonitasoft.web.designer.builder.AssetBuilder;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.designer.model.JacksonDeserializationProblemHandler;
 
 class JacksonDeserializationProblemHandlerTest {
 

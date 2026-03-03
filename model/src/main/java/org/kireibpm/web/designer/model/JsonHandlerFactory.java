@@ -16,7 +16,6 @@
  */
 package org.kireibpm.web.designer.model;
 
-import org.bonitasoft.web.designer.model.JacksonDeserializationProblemHandler;
 import org.bonitasoft.web.designer.model.JacksonJsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.page.Component;
