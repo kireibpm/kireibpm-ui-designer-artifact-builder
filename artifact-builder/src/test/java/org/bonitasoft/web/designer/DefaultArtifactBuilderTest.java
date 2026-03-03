@@ -33,7 +33,6 @@ import org.bonitasoft.web.designer.controller.importer.FragmentImporter;
 import org.bonitasoft.web.designer.controller.importer.ImportStore;
 import org.bonitasoft.web.designer.controller.importer.PageImporter;
 import org.bonitasoft.web.designer.controller.importer.WidgetImporter;
-import org.bonitasoft.web.designer.model.ModelException;
 import org.bonitasoft.web.designer.service.FragmentService;
 import org.bonitasoft.web.designer.service.PageService;
 import org.bonitasoft.web.designer.service.WidgetService;
@@ -42,6 +41,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
+import org.kireibpm.web.designer.model.ModelException;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 
