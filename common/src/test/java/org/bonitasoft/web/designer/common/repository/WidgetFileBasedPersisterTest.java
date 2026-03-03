@@ -28,12 +28,12 @@ import java.nio.file.Path;
 
 import org.bonitasoft.web.designer.builder.WidgetBuilder;
 import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.JsonHandlerFactory;
 import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.widget.Widget;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;

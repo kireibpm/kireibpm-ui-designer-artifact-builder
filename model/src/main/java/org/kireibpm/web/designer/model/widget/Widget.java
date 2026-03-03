@@ -37,6 +37,7 @@ import org.apache.commons.lang3.builder.ToStringBuilder;
 import org.apache.commons.lang3.builder.ToStringStyle;
 import org.bonitasoft.web.designer.model.*;
 import org.kireibpm.web.designer.model.JsonViewLight;
+import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.exception.NotFoundException;
 

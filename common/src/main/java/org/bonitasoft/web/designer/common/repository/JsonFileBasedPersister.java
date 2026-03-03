@@ -33,9 +33,9 @@ import org.bonitasoft.web.designer.common.migration.Version;
 import org.bonitasoft.web.designer.model.HasUUID;
 import org.bonitasoft.web.designer.model.Identifiable;
 import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.JsonViewPersistence;
 import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.kireibpm.web.designer.model.JsonViewMetadata;
+import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

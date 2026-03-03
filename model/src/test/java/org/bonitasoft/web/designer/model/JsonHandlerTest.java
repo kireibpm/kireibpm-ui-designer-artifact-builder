@@ -24,6 +24,8 @@ import java.util.Map;
 
 import org.assertj.core.api.Assertions;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.designer.model.JsonHandlerFactory;
+import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.kireibpm.web.designer.model.exception.MalformedJsonException;
 import org.skyscreamer.jsonassert.JSONAssert;
 

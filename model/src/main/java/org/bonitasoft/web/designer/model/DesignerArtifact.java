@@ -24,6 +24,7 @@ import org.bonitasoft.web.designer.model.page.WebResource;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.JsonViewLight;
 import org.kireibpm.web.designer.model.JsonViewMetadata;
+import org.kireibpm.web.designer.model.JsonViewPersistence;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;

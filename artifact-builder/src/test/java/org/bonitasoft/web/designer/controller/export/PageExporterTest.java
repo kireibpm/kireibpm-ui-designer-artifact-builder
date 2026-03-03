@@ -37,8 +37,6 @@ import org.bonitasoft.web.designer.common.export.Zipper;
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.controller.utils.Unzipper;
 import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.JsonHandlerFactory;
-import org.bonitasoft.web.designer.model.JsonViewPersistence;
 import org.bonitasoft.web.designer.model.ModelException;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.service.PageService;
@@ -46,6 +44,8 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.model.JsonHandlerFactory;
+import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 

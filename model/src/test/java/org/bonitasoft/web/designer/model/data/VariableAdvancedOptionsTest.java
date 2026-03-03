@@ -19,10 +19,10 @@ package org.kireibpm.web.designer.model.data;
 import static org.assertj.core.api.Assertions.assertThat;
 
 import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.JsonHandlerFactory;
-import org.bonitasoft.web.designer.model.JsonViewPersistence;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.designer.model.JsonHandlerFactory;
+import org.kireibpm.web.designer.model.JsonViewPersistence;
 
 class VariableAdvancedOptionsTest {
 
