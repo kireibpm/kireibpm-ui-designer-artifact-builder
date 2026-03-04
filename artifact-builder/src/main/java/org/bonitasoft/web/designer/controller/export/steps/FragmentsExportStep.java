@@ -25,7 +25,7 @@ import org.bonitasoft.web.angularjs.export.IncludeChildDirectoryPredicate;
 import org.bonitasoft.web.designer.common.export.ExportStep;
 import org.bonitasoft.web.designer.common.export.Zipper;
 import org.bonitasoft.web.designer.common.visitor.FragmentIdVisitor;
-import org.bonitasoft.web.designer.model.page.AbstractPage;
+import org.kireibpm.web.designer.model.page.AbstractPage;
 
 public class FragmentsExportStep<T extends AbstractPage> implements ExportStep<T> {
 

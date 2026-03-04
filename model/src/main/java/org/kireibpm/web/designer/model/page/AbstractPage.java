@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model.page;
+package org.kireibpm.web.designer.model.page;
 
 import java.time.Instant;
 import java.util.*;
@@ -26,6 +26,8 @@ import org.apache.commons.lang3.builder.EqualsBuilder;
 import org.apache.commons.lang3.builder.HashCodeBuilder;
 import org.apache.commons.lang3.builder.ToStringBuilder;
 import org.apache.commons.lang3.builder.ToStringStyle;
+import org.bonitasoft.web.designer.model.page.Element;
+import org.bonitasoft.web.designer.model.page.Previewable;
 import org.bonitasoft.web.designer.visitor.ElementVisitor;
 import org.kireibpm.web.designer.model.Assetable;
 import org.kireibpm.web.designer.model.DesignerArtifact;
@@ -38,7 +40,6 @@ import org.kireibpm.web.designer.model.asset.AssetType;
 import org.kireibpm.web.designer.model.data.Data;
 import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.exception.NotFoundException;
-import org.kireibpm.web.designer.model.page.WebResource;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonView;

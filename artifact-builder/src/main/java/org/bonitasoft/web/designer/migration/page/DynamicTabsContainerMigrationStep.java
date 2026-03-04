@@ -19,8 +19,8 @@ package org.bonitasoft.web.designer.migration.page;
 import java.util.Optional;
 
 import org.bonitasoft.web.designer.migration.AbstractMigrationStep;
-import org.bonitasoft.web.designer.model.page.AbstractPage;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
+import org.kireibpm.web.designer.model.page.AbstractPage;
 
 public class DynamicTabsContainerMigrationStep<T extends AbstractPage> extends AbstractMigrationStep<T> {
 
