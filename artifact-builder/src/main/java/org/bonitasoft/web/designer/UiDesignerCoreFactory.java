@@ -35,11 +35,11 @@ import org.bonitasoft.web.designer.controller.asset.AssetService;
 import org.bonitasoft.web.designer.controller.importer.dependencies.AssetDependencyImporter;
 import org.bonitasoft.web.designer.migration.*;
 import org.bonitasoft.web.designer.migration.page.*;
-import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.bonitasoft.web.designer.service.*;
 import org.bonitasoft.web.designer.visitor.*;
+import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.widget.Widget;
 

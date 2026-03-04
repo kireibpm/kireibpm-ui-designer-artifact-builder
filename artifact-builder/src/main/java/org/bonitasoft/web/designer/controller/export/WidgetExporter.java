@@ -17,8 +17,8 @@
 package org.bonitasoft.web.designer.controller.export;
 
 import org.bonitasoft.web.designer.common.export.ExportStep;
-import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.service.WidgetService;
+import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.widget.Widget;
 
 public class WidgetExporter extends Exporter<Widget> {

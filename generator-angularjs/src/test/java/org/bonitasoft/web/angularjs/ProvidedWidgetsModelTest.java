@@ -29,8 +29,8 @@ import java.nio.file.SimpleFileVisitor;
 import java.nio.file.attribute.BasicFileAttributes;
 
 import org.assertj.core.api.Assertions;
-import org.bonitasoft.web.designer.model.JsonHandler;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.widget.Widget;
 

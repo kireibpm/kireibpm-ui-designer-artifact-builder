@@ -29,7 +29,7 @@ import java.util.List;
 import org.bonitasoft.web.designer.common.repository.exception.JsonReadException;
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
-import org.bonitasoft.web.designer.model.JsonHandler;
+import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.kireibpm.web.designer.model.widget.Widget;
 import org.slf4j.Logger;

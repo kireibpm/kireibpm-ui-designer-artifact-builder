@@ -17,9 +17,9 @@
 package org.bonitasoft.web.designer.controller.export;
 
 import org.bonitasoft.web.designer.common.export.ExportStep;
-import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.service.PageService;
+import org.kireibpm.web.designer.model.JsonHandler;
 
 public class PageExporter extends Exporter<Page> {
 

@@ -37,11 +37,11 @@ import org.bonitasoft.web.designer.common.repository.exception.NotFoundException
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
 import org.bonitasoft.web.designer.controller.importer.dependencies.DependencyImporter;
 import org.bonitasoft.web.designer.controller.importer.report.ImportReport;
-import org.bonitasoft.web.designer.model.*;
 import org.bonitasoft.web.designer.service.ArtifactService;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.HasUUID;
 import org.kireibpm.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.kireibpm.web.designer.model.widget.Widget;
 import org.slf4j.Logger;

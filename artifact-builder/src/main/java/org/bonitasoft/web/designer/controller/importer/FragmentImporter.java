@@ -18,8 +18,8 @@ package org.bonitasoft.web.designer.controller.importer;
 
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.controller.importer.dependencies.DependencyImporter;
-import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.service.FragmentService;
+import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 
 public class FragmentImporter extends AbstractArtifactImporter<Fragment> {

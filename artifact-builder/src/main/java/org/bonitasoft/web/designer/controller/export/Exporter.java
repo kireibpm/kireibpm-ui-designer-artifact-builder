@@ -28,9 +28,9 @@ import java.io.OutputStream;
 
 import org.bonitasoft.web.designer.common.export.ExportStep;
 import org.bonitasoft.web.designer.common.export.Zipper;
-import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.service.ArtifactService;
 import org.kireibpm.web.designer.model.DesignerArtifact;
+import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.kireibpm.web.designer.model.ModelException;
 import org.kireibpm.web.designer.model.widget.Widget;
