@@ -29,9 +29,9 @@ import org.bonitasoft.web.designer.model.page.Container;
 import org.bonitasoft.web.designer.model.page.Element;
 import org.bonitasoft.web.designer.model.page.FragmentElement;
 import org.bonitasoft.web.designer.model.page.Previewable;
-import org.bonitasoft.web.designer.model.page.TabContainer;
 import org.kireibpm.web.designer.model.page.FormContainer;
 import org.kireibpm.web.designer.model.page.ModalContainer;
+import org.kireibpm.web.designer.model.page.TabContainer;
 import org.kireibpm.web.designer.model.page.TabsContainer;
 
 /**

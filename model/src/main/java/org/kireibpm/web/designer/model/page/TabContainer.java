@@ -14,13 +14,15 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model.page;
+package org.kireibpm.web.designer.model.page;
 
 import org.apache.commons.lang3.builder.EqualsBuilder;
 import org.apache.commons.lang3.builder.HashCodeBuilder;
+import org.bonitasoft.web.designer.model.page.Component;
+import org.bonitasoft.web.designer.model.page.Container;
+import org.bonitasoft.web.designer.model.page.PropertyValue;
 import org.bonitasoft.web.designer.visitor.ElementVisitor;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
-import org.kireibpm.web.designer.model.page.Tab;
 import org.kireibpm.web.designer.model.widget.BondType;
 
 import com.fasterxml.jackson.annotation.JsonTypeName;

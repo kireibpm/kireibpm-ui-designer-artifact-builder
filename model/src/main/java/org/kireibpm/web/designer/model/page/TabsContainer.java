@@ -22,7 +22,6 @@ import java.util.List;
 import org.apache.commons.lang3.builder.EqualsBuilder;
 import org.apache.commons.lang3.builder.HashCodeBuilder;
 import org.bonitasoft.web.designer.model.page.Component;
-import org.bonitasoft.web.designer.model.page.TabContainer;
 import org.bonitasoft.web.designer.visitor.ElementVisitor;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 

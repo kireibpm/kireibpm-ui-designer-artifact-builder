@@ -18,7 +18,7 @@ package org.bonitasoft.web.designer.builder;
 
 import java.util.ArrayList;
 
-import org.bonitasoft.web.designer.model.page.TabContainer;
+import org.kireibpm.web.designer.model.page.TabContainer;
 import org.kireibpm.web.designer.model.page.TabsContainer;
 
 public class TabsContainerBuilder extends ElementBuilder<TabsContainer> {
