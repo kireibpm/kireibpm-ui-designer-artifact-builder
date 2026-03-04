@@ -38,6 +38,7 @@ import org.kireibpm.web.designer.model.asset.AssetType;
 import org.kireibpm.web.designer.model.data.Data;
 import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.exception.NotFoundException;
+import org.kireibpm.web.designer.model.page.WebResource;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonView;

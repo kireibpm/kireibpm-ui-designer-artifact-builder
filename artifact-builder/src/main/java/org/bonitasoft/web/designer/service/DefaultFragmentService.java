@@ -50,6 +50,7 @@ import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.migrationReport.MigrationResult;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStatus;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
+import org.kireibpm.web.designer.model.page.WebResource;
 
 public class DefaultFragmentService extends AbstractArtifactService<FragmentRepository, Fragment>
         implements FragmentService {

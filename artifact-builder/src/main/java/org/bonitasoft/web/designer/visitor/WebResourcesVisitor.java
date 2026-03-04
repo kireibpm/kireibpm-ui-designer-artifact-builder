@@ -45,9 +45,9 @@ import org.bonitasoft.web.designer.model.page.Previewable;
 import org.bonitasoft.web.designer.model.page.PropertyValue;
 import org.bonitasoft.web.designer.model.page.TabContainer;
 import org.bonitasoft.web.designer.model.page.TabsContainer;
-import org.bonitasoft.web.designer.model.page.WebResource;
 import org.kireibpm.web.designer.model.ParameterType;
 import org.kireibpm.web.designer.model.data.Variable;
+import org.kireibpm.web.designer.model.page.WebResource;
 import org.kireibpm.web.designer.model.widget.Widget;
 
 import lombok.RequiredArgsConstructor;
