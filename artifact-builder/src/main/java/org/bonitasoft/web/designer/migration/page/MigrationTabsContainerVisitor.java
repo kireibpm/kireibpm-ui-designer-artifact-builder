@@ -20,12 +20,12 @@ import java.util.Collection;
 
 import org.bonitasoft.web.designer.model.page.Component;
 import org.bonitasoft.web.designer.model.page.Container;
-import org.bonitasoft.web.designer.model.page.FragmentElement;
 import org.bonitasoft.web.designer.model.page.Previewable;
 import org.bonitasoft.web.designer.model.page.PropertyValue;
 import org.bonitasoft.web.designer.visitor.ElementVisitor;
 import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.page.FormContainer;
+import org.kireibpm.web.designer.model.page.FragmentElement;
 import org.kireibpm.web.designer.model.page.ModalContainer;
 import org.kireibpm.web.designer.model.page.TabContainer;
 import org.kireibpm.web.designer.model.page.TabsContainer;

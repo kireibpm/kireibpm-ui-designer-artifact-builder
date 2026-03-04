@@ -28,11 +28,11 @@ import java.util.UUID;
 
 import org.bonitasoft.web.designer.model.page.Container;
 import org.bonitasoft.web.designer.model.page.Element;
-import org.bonitasoft.web.designer.model.page.FragmentElement;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.model.page.FragmentElement;
 import org.kireibpm.web.designer.model.page.TabContainer;
 import org.kireibpm.web.designer.model.page.TabsContainer;
 

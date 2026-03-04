@@ -19,6 +19,7 @@ package org.bonitasoft.web.designer.visitor;
 import org.bonitasoft.web.designer.model.page.*;
 import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.page.FormContainer;
+import org.kireibpm.web.designer.model.page.FragmentElement;
 import org.kireibpm.web.designer.model.page.ModalContainer;
 import org.kireibpm.web.designer.model.page.TabContainer;
 import org.kireibpm.web.designer.model.page.TabsContainer;
