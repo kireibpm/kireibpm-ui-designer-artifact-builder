@@ -14,11 +14,12 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model.page;
+package org.kireibpm.web.designer.model.page;
 
 import java.util.Collections;
 
-import org.kireibpm.web.designer.model.page.PageData;
+import org.bonitasoft.web.designer.model.page.Element;
+import org.bonitasoft.web.designer.model.page.Page;
 
 public class Form extends Page {
 
