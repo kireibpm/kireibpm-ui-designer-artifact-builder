@@ -31,6 +31,7 @@ import org.bonitasoft.web.designer.common.visitor.PageFactory;
 import org.bonitasoft.web.designer.model.page.*;
 import org.bonitasoft.web.designer.visitor.ElementVisitor;
 import org.kireibpm.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.page.ModalContainer;
 
 import lombok.RequiredArgsConstructor;
 
