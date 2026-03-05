@@ -25,7 +25,7 @@ import org.apache.commons.codec.digest.DigestUtils;
 import org.bonitasoft.web.angularjs.export.Minifier;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.bonitasoft.web.designer.common.visitor.WidgetIdVisitor;
-import org.bonitasoft.web.designer.model.page.Previewable;
+import org.kireibpm.web.designer.model.page.Previewable;
 
 /**
  * @author Benjamin Parisel

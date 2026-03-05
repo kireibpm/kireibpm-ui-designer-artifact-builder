@@ -19,13 +19,13 @@ package org.bonitasoft.web.designer.service;
 import java.util.List;
 import java.util.Set;
 
-import org.bonitasoft.web.designer.model.page.Previewable;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.ModelException;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.migrationReport.MigrationResult;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
+import org.kireibpm.web.designer.model.page.Previewable;
 import org.kireibpm.web.designer.model.page.WebResource;
 
 public interface FragmentService extends ArtifactService<Fragment> {

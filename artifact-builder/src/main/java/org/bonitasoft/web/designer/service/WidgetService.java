@@ -18,9 +18,9 @@ package org.bonitasoft.web.designer.service;
 
 import java.util.List;
 
-import org.bonitasoft.web.designer.model.page.Previewable;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
+import org.kireibpm.web.designer.model.page.Previewable;
 import org.kireibpm.web.designer.model.widget.Property;
 import org.kireibpm.web.designer.model.widget.Widget;
 

@@ -38,13 +38,13 @@ import org.bonitasoft.web.designer.controller.export.properties.BonitaVariableRe
 import org.bonitasoft.web.designer.controller.export.properties.ResourceURLFunction;
 import org.bonitasoft.web.designer.model.page.Component;
 import org.bonitasoft.web.designer.model.page.Container;
-import org.bonitasoft.web.designer.model.page.Previewable;
 import org.bonitasoft.web.designer.model.page.PropertyValue;
 import org.kireibpm.web.designer.model.ParameterType;
 import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.page.FormContainer;
 import org.kireibpm.web.designer.model.page.FragmentElement;
 import org.kireibpm.web.designer.model.page.ModalContainer;
+import org.kireibpm.web.designer.model.page.Previewable;
 import org.kireibpm.web.designer.model.page.TabContainer;
 import org.kireibpm.web.designer.model.page.TabsContainer;
 import org.kireibpm.web.designer.model.page.WebResource;

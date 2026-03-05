@@ -34,10 +34,10 @@ import org.bonitasoft.web.designer.common.repository.Repository;
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
 import org.bonitasoft.web.designer.controller.importer.dependencies.AssetDependencyImporter;
-import org.bonitasoft.web.designer.model.page.Previewable;
 import org.kireibpm.web.designer.model.Assetable;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.asset.AssetType;
+import org.kireibpm.web.designer.model.page.Previewable;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

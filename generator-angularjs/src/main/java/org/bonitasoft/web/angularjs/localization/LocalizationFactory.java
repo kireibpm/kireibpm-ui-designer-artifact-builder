@@ -23,9 +23,9 @@ import org.bonitasoft.web.angularjs.rendering.TemplateEngine;
 import org.bonitasoft.web.designer.common.repository.PageRepository;
 import org.bonitasoft.web.designer.common.visitor.PageFactory;
 import org.bonitasoft.web.designer.model.page.Page;
-import org.bonitasoft.web.designer.model.page.Previewable;
 import org.kireibpm.web.designer.model.Assetable;
 import org.kireibpm.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.page.Previewable;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

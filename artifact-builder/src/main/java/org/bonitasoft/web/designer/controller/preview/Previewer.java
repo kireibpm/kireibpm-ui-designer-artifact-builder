@@ -17,8 +17,8 @@
 package org.bonitasoft.web.designer.controller.preview;
 
 import org.bonitasoft.web.angularjs.rendering.DefaultHtmlGenerator;
-import org.bonitasoft.web.designer.model.page.Previewable;
 import org.kireibpm.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.page.Previewable;
 
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
