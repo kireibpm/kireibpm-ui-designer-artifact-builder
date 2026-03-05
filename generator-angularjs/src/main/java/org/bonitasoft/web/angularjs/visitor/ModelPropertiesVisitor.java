@@ -34,6 +34,7 @@ import org.bonitasoft.web.designer.model.page.*;
 import org.bonitasoft.web.designer.visitor.ElementVisitor;
 import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.model.page.Container;
 import org.kireibpm.web.designer.model.page.FormContainer;
 import org.kireibpm.web.designer.model.page.FragmentElement;
 import org.kireibpm.web.designer.model.page.ModalContainer;

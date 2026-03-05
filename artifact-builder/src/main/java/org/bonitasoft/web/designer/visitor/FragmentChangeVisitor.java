@@ -22,9 +22,9 @@ import java.util.List;
 import java.util.Set;
 
 import org.bonitasoft.web.designer.model.page.Component;
-import org.bonitasoft.web.designer.model.page.Container;
 import org.bonitasoft.web.designer.model.page.Element;
 import org.kireibpm.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.page.Container;
 import org.kireibpm.web.designer.model.page.FormContainer;
 import org.kireibpm.web.designer.model.page.FragmentElement;
 import org.kireibpm.web.designer.model.page.ModalContainer;

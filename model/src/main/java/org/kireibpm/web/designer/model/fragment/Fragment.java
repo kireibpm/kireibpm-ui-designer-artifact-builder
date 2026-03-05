@@ -22,11 +22,11 @@ import java.util.Map;
 import java.util.stream.Collectors;
 
 import org.apache.commons.lang3.text.WordUtils;
-import org.bonitasoft.web.designer.model.page.Container;
 import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.JsonViewLight;
 import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.page.AbstractPage;
+import org.kireibpm.web.designer.model.page.Container;
 import org.kireibpm.web.designer.model.page.FragmentElement;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
