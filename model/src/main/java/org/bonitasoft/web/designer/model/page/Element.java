@@ -26,6 +26,7 @@ import java.util.UUID;
 import org.bonitasoft.web.designer.visitor.ElementVisitor;
 import org.kireibpm.web.designer.model.JsonViewLight;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
+import org.kireibpm.web.designer.model.page.PropertyValue;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;

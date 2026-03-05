@@ -21,8 +21,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import java.util.Map;
 
 import org.bonitasoft.web.designer.common.visitor.FragmentBindingValueTransformer;
-import org.bonitasoft.web.designer.model.page.PropertyValue;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.designer.model.page.PropertyValue;
 
 class FragmentBindingValueTransformerTest {
 

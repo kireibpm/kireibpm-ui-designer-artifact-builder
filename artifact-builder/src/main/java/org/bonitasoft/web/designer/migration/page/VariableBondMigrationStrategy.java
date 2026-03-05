@@ -16,7 +16,7 @@
  */
 package org.bonitasoft.web.designer.migration.page;
 
-import org.bonitasoft.web.designer.model.page.PropertyValue;
+import org.kireibpm.web.designer.model.page.PropertyValue;
 import org.kireibpm.web.designer.model.widget.BondType;
 import org.kireibpm.web.designer.model.widget.Property;
 
