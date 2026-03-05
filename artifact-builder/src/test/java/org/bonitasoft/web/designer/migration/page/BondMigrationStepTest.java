@@ -29,7 +29,6 @@ import static org.mockito.Mockito.when;
 
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
-import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.visitor.ComponentVisitor;
 import org.bonitasoft.web.designer.visitor.VisitorFactory;
 import org.junit.jupiter.api.BeforeEach;
@@ -38,6 +37,7 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.page.Container;
+import org.kireibpm.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.page.PropertyValue;
 import org.kireibpm.web.designer.model.widget.Property;
 import org.mockito.Mock;

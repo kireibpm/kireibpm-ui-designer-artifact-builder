@@ -16,8 +16,8 @@
  */
 package org.kireibpm.web.designer.model.asset;
 
-import org.bonitasoft.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.Assetable;
+import org.kireibpm.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.widget.Widget;
 
 public abstract class AssetScope {

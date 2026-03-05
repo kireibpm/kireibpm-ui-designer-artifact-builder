@@ -28,7 +28,6 @@ import org.assertj.core.api.Assertions;
 import org.bonitasoft.web.designer.builder.FragmentBuilder;
 import org.bonitasoft.web.designer.builder.PageBuilder;
 import org.bonitasoft.web.designer.builder.WidgetBuilder;
-import org.bonitasoft.web.designer.model.page.Page;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 import org.kireibpm.web.designer.model.Identifiable;
@@ -37,6 +36,7 @@ import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.JsonViewLight;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.kireibpm.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.model.page.Page;
 import org.skyscreamer.jsonassert.JSONAssert;
 
 class WidgetTest {

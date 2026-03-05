@@ -47,12 +47,12 @@ import org.bonitasoft.web.designer.i18n.I18nInitializer;
 import org.bonitasoft.web.designer.i18n.LanguagePackBuilder;
 import org.bonitasoft.web.designer.i18n.LanguagePackFactory;
 import org.bonitasoft.web.designer.migration.LiveRepositoryUpdate;
-import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.workspace.ResourcesCopier;
 import org.bonitasoft.web.designer.workspace.Workspace;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.model.page.Page;
 
 import lombok.RequiredArgsConstructor;
 

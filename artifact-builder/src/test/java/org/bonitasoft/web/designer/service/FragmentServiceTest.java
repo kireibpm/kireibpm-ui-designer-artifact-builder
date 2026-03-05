@@ -60,7 +60,6 @@ import org.bonitasoft.web.designer.common.repository.exception.RepositoryExcepti
 import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
 import org.bonitasoft.web.designer.common.visitor.FragmentIdVisitor;
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.visitor.FragmentChangeVisitor;
 import org.bonitasoft.web.designer.visitor.PageHasValidationErrorVisitor;
 import org.bonitasoft.web.designer.visitor.WebResourcesVisitor;
@@ -82,6 +81,7 @@ import org.kireibpm.web.designer.model.page.Form;
 import org.kireibpm.web.designer.model.page.FormContainer;
 import org.kireibpm.web.designer.model.page.FragmentElement;
 import org.kireibpm.web.designer.model.page.ModalContainer;
+import org.kireibpm.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.page.TabsContainer;
 import org.mockito.ArgumentCaptor;
 import org.mockito.InjectMocks;

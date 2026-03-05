@@ -16,7 +16,6 @@
  */
 package org.bonitasoft.web.designer.visitor;
 
-import org.bonitasoft.web.designer.model.page.*;
 import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.page.Container;

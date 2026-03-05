@@ -27,9 +27,9 @@ import java.time.Instant;
 
 import org.bonitasoft.web.designer.builder.PageBuilder;
 import org.bonitasoft.web.designer.common.repository.PageRepository;
-import org.bonitasoft.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
+import org.kireibpm.web.designer.model.page.Page;
 import org.mockito.stubbing.Answer;
 
 public class PageImportMock {

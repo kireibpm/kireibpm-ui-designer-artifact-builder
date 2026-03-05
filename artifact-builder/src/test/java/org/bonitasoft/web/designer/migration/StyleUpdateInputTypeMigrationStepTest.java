@@ -22,11 +22,11 @@ import static org.kireibpm.web.designer.model.asset.AssetType.CSS;
 import static org.mockito.Mockito.*;
 
 import org.bonitasoft.web.designer.controller.asset.AssetService;
-import org.bonitasoft.web.designer.model.page.Page;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.designer.model.asset.Asset;
+import org.kireibpm.web.designer.model.page.Page;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;

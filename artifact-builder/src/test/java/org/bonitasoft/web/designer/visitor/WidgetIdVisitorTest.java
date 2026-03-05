@@ -24,10 +24,10 @@ import java.util.List;
 
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.visitor.WidgetIdVisitor;
-import org.bonitasoft.web.designer.model.page.*;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.model.page.*;
 import org.kireibpm.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.page.Container;
 import org.kireibpm.web.designer.model.page.Element;

@@ -21,8 +21,8 @@ import static org.assertj.core.api.Assertions.tuple;
 import static org.bonitasoft.web.designer.builder.AssetBuilder.anAsset;
 import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
 
-import org.bonitasoft.web.designer.model.page.Page;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.designer.model.page.Page;
 
 class AssetExternalMigrationStepTest {
 

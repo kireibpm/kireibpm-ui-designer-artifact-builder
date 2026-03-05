@@ -27,7 +27,7 @@ import java.nio.file.Path;
 import org.bonitasoft.web.angularjs.rendering.DefaultHtmlGenerator;
 import org.bonitasoft.web.designer.common.export.ExportStep;
 import org.bonitasoft.web.designer.common.export.Zipper;
-import org.bonitasoft.web.designer.model.page.Page;
+import org.kireibpm.web.designer.model.page.Page;
 
 import lombok.RequiredArgsConstructor;
 

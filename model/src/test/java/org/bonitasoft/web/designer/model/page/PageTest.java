@@ -38,6 +38,7 @@ import org.kireibpm.web.designer.model.exception.ConstraintValidationException;
 import org.kireibpm.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.page.Container;
 import org.kireibpm.web.designer.model.page.Element;
+import org.kireibpm.web.designer.model.page.Page;
 import org.skyscreamer.jsonassert.JSONAssert;
 
 class PageTest {

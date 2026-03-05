@@ -14,12 +14,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model.page;
+package org.kireibpm.web.designer.model.page;
 
 import org.kireibpm.web.designer.model.HasUUID;
 import org.kireibpm.web.designer.model.JsonViewLight;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
-import org.kireibpm.web.designer.model.page.AbstractPage;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonPropertyOrder;

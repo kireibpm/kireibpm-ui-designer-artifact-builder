@@ -16,10 +16,10 @@
  */
 package org.bonitasoft.web.designer.builder;
 
-import org.bonitasoft.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.asset.AssetScope;
 import org.kireibpm.web.designer.model.asset.AssetType;
+import org.kireibpm.web.designer.model.page.Page;
 
 public class AssetBuilder {
 

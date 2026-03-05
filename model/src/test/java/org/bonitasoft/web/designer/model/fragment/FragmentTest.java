@@ -26,7 +26,6 @@ import java.util.List;
 
 import org.assertj.core.api.Assertions;
 import org.bonitasoft.web.designer.builder.PageBuilder;
-import org.bonitasoft.web.designer.model.page.Page;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.designer.model.Identifiable;
@@ -36,6 +35,7 @@ import org.kireibpm.web.designer.model.JsonViewLight;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.kireibpm.web.designer.model.data.DataType;
 import org.kireibpm.web.designer.model.data.Variable;
+import org.kireibpm.web.designer.model.page.Page;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.skyscreamer.jsonassert.JSONAssert;
 

@@ -21,7 +21,7 @@ import java.io.IOException;
 import org.bonitasoft.web.designer.common.export.ExportStep;
 import org.bonitasoft.web.designer.common.export.Zipper;
 import org.bonitasoft.web.designer.controller.export.properties.PagePropertiesBuilder;
-import org.bonitasoft.web.designer.model.page.Page;
+import org.kireibpm.web.designer.model.page.Page;
 
 public class PagePropertiesExportStep implements ExportStep<Page> {
 

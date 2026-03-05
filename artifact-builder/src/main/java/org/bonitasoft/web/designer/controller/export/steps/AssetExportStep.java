@@ -24,8 +24,8 @@ import java.io.IOException;
 import org.bonitasoft.web.designer.common.export.ExportStep;
 import org.bonitasoft.web.designer.common.export.Zipper;
 import org.bonitasoft.web.designer.common.repository.AssetRepository;
-import org.bonitasoft.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.asset.Asset;
+import org.kireibpm.web.designer.model.page.Page;
 
 public class AssetExportStep implements ExportStep<Page> {
 

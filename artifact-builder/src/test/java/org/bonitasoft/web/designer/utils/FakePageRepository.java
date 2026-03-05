@@ -24,7 +24,7 @@ import org.bonitasoft.web.designer.common.repository.exception.NotFoundException
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
 import org.bonitasoft.web.designer.config.WorkspaceProperties;
 import org.bonitasoft.web.designer.config.WorkspaceUidProperties;
-import org.bonitasoft.web.designer.model.page.Page;
+import org.kireibpm.web.designer.model.page.Page;
 
 public class FakePageRepository extends PageRepository {
 

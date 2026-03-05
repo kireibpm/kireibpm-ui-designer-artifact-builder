@@ -33,11 +33,11 @@ import org.bonitasoft.web.designer.controller.importer.dependencies.DependencyIm
 import org.bonitasoft.web.designer.controller.importer.dependencies.FragmentDependencyImporter;
 import org.bonitasoft.web.designer.controller.importer.dependencies.WidgetDependencyImporter;
 import org.bonitasoft.web.designer.controller.importer.report.ImportReport;
-import org.bonitasoft.web.designer.model.page.Page;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.widget.Widget;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;

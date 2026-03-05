@@ -19,8 +19,8 @@ package org.bonitasoft.web.designer.service;
 import java.util.List;
 import java.util.Set;
 
-import org.bonitasoft.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.asset.Asset;
+import org.kireibpm.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.page.WebResource;
 
 public interface PageService extends AssetableArtifactService<Page> {

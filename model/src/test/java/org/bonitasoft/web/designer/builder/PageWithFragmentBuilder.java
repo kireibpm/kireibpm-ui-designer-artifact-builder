@@ -18,9 +18,9 @@ package org.bonitasoft.web.designer.builder;
 
 import java.util.Map;
 
-import org.bonitasoft.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.page.Container;
 import org.kireibpm.web.designer.model.page.FragmentElement;
+import org.kireibpm.web.designer.model.page.Page;
 
 public class PageWithFragmentBuilder {
 

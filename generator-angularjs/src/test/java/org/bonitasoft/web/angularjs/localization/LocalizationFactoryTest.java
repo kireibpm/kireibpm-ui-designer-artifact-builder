@@ -29,11 +29,11 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 
 import org.bonitasoft.web.designer.common.repository.PageRepository;
-import org.bonitasoft.web.designer.model.page.Page;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.model.page.Page;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;

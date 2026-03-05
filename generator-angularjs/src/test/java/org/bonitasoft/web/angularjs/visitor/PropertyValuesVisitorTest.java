@@ -38,12 +38,12 @@ import org.bonitasoft.web.designer.common.generator.rendering.GenerationExceptio
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
-import org.bonitasoft.web.designer.model.page.Page;
 import org.junit.Rule;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.designer.model.page.Component;
+import org.kireibpm.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.page.PropertyValue;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
