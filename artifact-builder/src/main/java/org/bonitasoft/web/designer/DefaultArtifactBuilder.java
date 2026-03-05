@@ -17,9 +17,9 @@
 package org.bonitasoft.web.designer;
 
 import static java.util.stream.Collectors.toList;
-import static org.bonitasoft.web.designer.controller.importer.ImportException.Type.MODEL_NOT_FOUND;
-import static org.bonitasoft.web.designer.controller.importer.ImportPathResolver.resolveImportPath;
-import static org.bonitasoft.web.designer.controller.importer.report.ImportReport.Status.IMPORTED;
+import static org.kireibpm.web.designer.controller.importer.ImportException.Type.MODEL_NOT_FOUND;
+import static org.kireibpm.web.designer.controller.importer.ImportPathResolver.resolveImportPath;
+import static org.kireibpm.web.designer.controller.importer.report.ImportReport.Status.IMPORTED;
 
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
@@ -29,13 +29,6 @@ import java.util.List;
 
 import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
 import org.bonitasoft.web.designer.common.generator.rendering.HtmlGenerator;
-import org.bonitasoft.web.designer.controller.importer.AbstractArtifactImporter;
-import org.bonitasoft.web.designer.controller.importer.FragmentImporter;
-import org.bonitasoft.web.designer.controller.importer.ImportException;
-import org.bonitasoft.web.designer.controller.importer.ImportStore;
-import org.bonitasoft.web.designer.controller.importer.PageImporter;
-import org.bonitasoft.web.designer.controller.importer.WidgetImporter;
-import org.bonitasoft.web.designer.controller.importer.report.ImportReport;
 import org.bonitasoft.web.designer.service.FragmentService;
 import org.bonitasoft.web.designer.service.PageService;
 import org.bonitasoft.web.designer.service.WidgetService;
@@ -44,6 +37,13 @@ import org.kireibpm.web.designer.controller.export.ExportException;
 import org.kireibpm.web.designer.controller.export.FragmentExporter;
 import org.kireibpm.web.designer.controller.export.PageExporter;
 import org.kireibpm.web.designer.controller.export.WidgetExporter;
+import org.kireibpm.web.designer.controller.importer.AbstractArtifactImporter;
+import org.kireibpm.web.designer.controller.importer.FragmentImporter;
+import org.kireibpm.web.designer.controller.importer.ImportException;
+import org.kireibpm.web.designer.controller.importer.ImportStore;
+import org.kireibpm.web.designer.controller.importer.PageImporter;
+import org.kireibpm.web.designer.controller.importer.WidgetImporter;
+import org.kireibpm.web.designer.controller.importer.report.ImportReport;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.ModelException;
 import org.kireibpm.web.designer.model.fragment.Fragment;

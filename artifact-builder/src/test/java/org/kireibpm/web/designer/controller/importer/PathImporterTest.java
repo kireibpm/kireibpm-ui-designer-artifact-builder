@@ -18,10 +18,10 @@ package org.kireibpm.web.designer.controller.importer;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.failBecauseExceptionWasNotThrown;
-import static org.bonitasoft.web.designer.controller.importer.report.ImportReport.Status.IMPORTED;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.kireibpm.web.designer.builder.ImportReportBuilder.anImportReportFor;
 import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.controller.importer.report.ImportReport.Status.IMPORTED;
 import static org.mockito.Mockito.*;
 
 import java.nio.file.Files;
@@ -30,14 +30,6 @@ import java.nio.file.Path;
 import org.bonitasoft.web.designer.ArtifactBuilder;
 import org.bonitasoft.web.designer.DefaultArtifactBuilder;
 import org.bonitasoft.web.designer.common.generator.rendering.HtmlGenerator;
-import org.bonitasoft.web.designer.controller.importer.AbstractArtifactImporter;
-import org.bonitasoft.web.designer.controller.importer.FragmentImporter;
-import org.bonitasoft.web.designer.controller.importer.Import;
-import org.bonitasoft.web.designer.controller.importer.ImportException;
-import org.bonitasoft.web.designer.controller.importer.ImportStore;
-import org.bonitasoft.web.designer.controller.importer.PageImporter;
-import org.bonitasoft.web.designer.controller.importer.WidgetImporter;
-import org.bonitasoft.web.designer.controller.importer.report.ImportReport;
 import org.bonitasoft.web.designer.service.FragmentService;
 import org.bonitasoft.web.designer.service.PageService;
 import org.bonitasoft.web.designer.service.WidgetService;
@@ -50,6 +42,7 @@ import org.kireibpm.web.designer.builder.WidgetBuilder;
 import org.kireibpm.web.designer.controller.export.FragmentExporter;
 import org.kireibpm.web.designer.controller.export.PageExporter;
 import org.kireibpm.web.designer.controller.export.WidgetExporter;
+import org.kireibpm.web.designer.controller.importer.report.ImportReport;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 

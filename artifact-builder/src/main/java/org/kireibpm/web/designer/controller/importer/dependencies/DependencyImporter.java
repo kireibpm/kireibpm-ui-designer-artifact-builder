@@ -14,12 +14,17 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.importer;
+package org.kireibpm.web.designer.controller.importer.dependencies;
 
-public class ServerImportException extends ImportException {
+import java.io.IOException;
+import java.nio.file.Path;
+import java.util.List;
 
-    public ServerImportException(String msg, Exception e) {
-        super(Type.SERVER_ERROR, msg, e);
-    }
+import org.kireibpm.web.designer.model.Identifiable;
 
+public interface DependencyImporter<T> {
+
+    <P extends Identifiable> List<T> load(P parent, Path resources) throws IOException;
+
+    void save(List<T> elements, Path resources);
 }

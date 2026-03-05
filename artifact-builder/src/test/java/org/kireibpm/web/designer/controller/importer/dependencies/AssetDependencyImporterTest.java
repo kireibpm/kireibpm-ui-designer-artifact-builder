@@ -27,7 +27,6 @@ import java.util.Collections;
 import java.util.List;
 
 import org.bonitasoft.web.designer.common.repository.AssetRepository;
-import org.bonitasoft.web.designer.controller.importer.dependencies.AssetDependencyImporter;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;

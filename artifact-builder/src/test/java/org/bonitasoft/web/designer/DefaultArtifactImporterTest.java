@@ -19,9 +19,9 @@ package org.bonitasoft.web.designer;
 import static java.nio.file.Files.createDirectory;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.fail;
-import static org.bonitasoft.web.designer.controller.importer.ImportException.Type.MODEL_NOT_FOUND;
-import static org.bonitasoft.web.designer.controller.importer.ImportException.Type.UNEXPECTED_ZIP_STRUCTURE;
 import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.kireibpm.web.designer.controller.importer.ImportException.Type.MODEL_NOT_FOUND;
+import static org.kireibpm.web.designer.controller.importer.ImportException.Type.UNEXPECTED_ZIP_STRUCTURE;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.*;
@@ -31,7 +31,6 @@ import java.nio.file.Path;
 import java.util.Collection;
 
 import org.bonitasoft.web.designer.common.generator.rendering.HtmlGenerator;
-import org.bonitasoft.web.designer.controller.importer.*;
 import org.bonitasoft.web.designer.service.FragmentService;
 import org.bonitasoft.web.designer.service.PageService;
 import org.bonitasoft.web.designer.service.WidgetService;
@@ -45,6 +44,7 @@ import org.junit.jupiter.params.provider.ValueSource;
 import org.kireibpm.web.designer.controller.export.FragmentExporter;
 import org.kireibpm.web.designer.controller.export.PageExporter;
 import org.kireibpm.web.designer.controller.export.WidgetExporter;
+import org.kireibpm.web.designer.controller.importer.*;
 import org.mockito.junit.jupiter.MockitoExtension;
 
 @ExtendWith(MockitoExtension.class)

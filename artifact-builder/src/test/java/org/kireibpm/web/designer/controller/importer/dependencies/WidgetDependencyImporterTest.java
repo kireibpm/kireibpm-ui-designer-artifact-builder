@@ -27,7 +27,6 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
-import org.bonitasoft.web.designer.controller.importer.dependencies.WidgetDependencyImporter;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;

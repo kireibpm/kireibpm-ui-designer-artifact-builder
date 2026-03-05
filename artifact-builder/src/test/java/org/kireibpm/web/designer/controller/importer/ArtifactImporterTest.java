@@ -17,10 +17,10 @@
 package org.kireibpm.web.designer.controller.importer;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.controller.importer.ImportException.Type.UNEXPECTED_ZIP_STRUCTURE;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
 import static org.kireibpm.web.designer.builder.WidgetBuilder.aWidget;
+import static org.kireibpm.web.designer.controller.importer.ImportException.Type.UNEXPECTED_ZIP_STRUCTURE;
 import static org.mockito.Mockito.*;
 import static org.mockito.internal.verification.VerificationModeFactory.times;
 
@@ -42,9 +42,6 @@ import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.repository.PageRepository;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.controller.importer.ImportException;
-import org.bonitasoft.web.designer.controller.importer.ServerImportException;
-import org.bonitasoft.web.designer.controller.importer.report.ImportReport;
 import org.bonitasoft.web.designer.service.DefaultPageService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -54,6 +51,7 @@ import org.kireibpm.web.designer.common.livebuild.Watcher;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
 import org.kireibpm.web.designer.controller.importer.mocks.PageImportMock;
 import org.kireibpm.web.designer.controller.importer.mocks.WidgetImportMock;
+import org.kireibpm.web.designer.controller.importer.report.ImportReport;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonHandlerFactory;

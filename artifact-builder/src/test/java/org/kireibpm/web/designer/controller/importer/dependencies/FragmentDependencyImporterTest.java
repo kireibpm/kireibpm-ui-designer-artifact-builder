@@ -21,7 +21,6 @@ import static org.kireibpm.web.designer.builder.FragmentBuilder.aFragment;
 import static org.mockito.Mockito.when;
 
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
-import org.bonitasoft.web.designer.controller.importer.dependencies.FragmentDependencyImporter;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;

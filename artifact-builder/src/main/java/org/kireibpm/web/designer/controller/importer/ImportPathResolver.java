@@ -14,28 +14,20 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.importer.dependencies;
+package org.kireibpm.web.designer.controller.importer;
 
-import org.bonitasoft.web.designer.common.repository.Repository;
-import org.kireibpm.web.designer.model.Identifiable;
+import static java.nio.file.Files.notExists;
 
-public abstract class ComponentDependencyImporter<T extends Identifiable> implements DependencyImporter<T> {
+import java.nio.file.Path;
 
-    private final Repository<T> repository;
+public abstract class ImportPathResolver {
 
-    protected ComponentDependencyImporter(Repository<T> repository) {
-        this.repository = repository;
-    }
-
-    public String getComponentName() {
-        return repository.getComponentName();
-    }
-
-    public boolean exists(T element) {
-        return repository.exists(element.getId());
-    }
-
-    public T getOriginalElementFromRepository(T element) {
-        return repository.get(element.getId());
+    public static Path resolveImportPath(Path extractDir) {
+        Path resources = extractDir.resolve("resources");
+        if (notExists(resources)) {
+            throw new ImportException(ImportException.Type.UNEXPECTED_ZIP_STRUCTURE,
+                    "Incorrect zip structure, resources folder is needed");
+        }
+        return resources;
     }
 }

@@ -14,17 +14,28 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.importer.dependencies;
+package org.kireibpm.web.designer.controller.importer.dependencies;
 
-import java.io.IOException;
-import java.nio.file.Path;
-import java.util.List;
-
+import org.bonitasoft.web.designer.common.repository.Repository;
 import org.kireibpm.web.designer.model.Identifiable;
 
-public interface DependencyImporter<T> {
+public abstract class ComponentDependencyImporter<T extends Identifiable> implements DependencyImporter<T> {
 
-    <P extends Identifiable> List<T> load(P parent, Path resources) throws IOException;
+    private final Repository<T> repository;
 
-    void save(List<T> elements, Path resources);
+    protected ComponentDependencyImporter(Repository<T> repository) {
+        this.repository = repository;
+    }
+
+    public String getComponentName() {
+        return repository.getComponentName();
+    }
+
+    public boolean exists(T element) {
+        return repository.exists(element.getId());
+    }
+
+    public T getOriginalElementFromRepository(T element) {
+        return repository.get(element.getId());
+    }
 }

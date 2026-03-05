@@ -14,15 +14,15 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.importer.report;
+package org.kireibpm.web.designer.controller.importer.report;
 
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.web.designer.controller.importer.dependencies.ComponentDependencyImporter;
-import org.bonitasoft.web.designer.controller.importer.dependencies.DependencyImporter;
+import org.kireibpm.web.designer.controller.importer.dependencies.ComponentDependencyImporter;
+import org.kireibpm.web.designer.controller.importer.dependencies.DependencyImporter;
 import org.kireibpm.web.designer.model.Identifiable;
 
 public class Dependencies {

@@ -14,20 +14,12 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.importer;
+package org.kireibpm.web.designer.controller.importer;
 
-import static java.nio.file.Files.notExists;
+public class ServerImportException extends ImportException {
 
-import java.nio.file.Path;
-
-public abstract class ImportPathResolver {
-
-    public static Path resolveImportPath(Path extractDir) {
-        Path resources = extractDir.resolve("resources");
-        if (notExists(resources)) {
-            throw new ImportException(ImportException.Type.UNEXPECTED_ZIP_STRUCTURE,
-                    "Incorrect zip structure, resources folder is needed");
-        }
-        return resources;
+    public ServerImportException(String msg, Exception e) {
+        super(Type.SERVER_ERROR, msg, e);
     }
+
 }

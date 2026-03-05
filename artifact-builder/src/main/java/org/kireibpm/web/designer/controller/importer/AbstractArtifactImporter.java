@@ -14,12 +14,12 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.importer;
+package org.kireibpm.web.designer.controller.importer;
 
 import static java.lang.String.format;
-import static org.bonitasoft.web.designer.controller.importer.ImportException.Type.JSON_STRUCTURE;
-import static org.bonitasoft.web.designer.controller.importer.ImportException.Type.PAGE_NOT_FOUND;
-import static org.bonitasoft.web.designer.controller.importer.ImportPathResolver.resolveImportPath;
+import static org.kireibpm.web.designer.controller.importer.ImportException.Type.JSON_STRUCTURE;
+import static org.kireibpm.web.designer.controller.importer.ImportException.Type.PAGE_NOT_FOUND;
+import static org.kireibpm.web.designer.controller.importer.ImportPathResolver.resolveImportPath;
 
 import java.io.IOException;
 import java.nio.file.NoSuchFileException;
@@ -32,12 +32,12 @@ import java.util.UUID;
 
 import org.apache.commons.lang3.StringUtils;
 import org.bonitasoft.web.designer.common.repository.Repository;
-import org.bonitasoft.web.designer.controller.importer.dependencies.DependencyImporter;
-import org.bonitasoft.web.designer.controller.importer.report.ImportReport;
 import org.bonitasoft.web.designer.service.ArtifactService;
 import org.kireibpm.web.designer.common.repository.exception.JsonReadException;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
+import org.kireibpm.web.designer.controller.importer.dependencies.DependencyImporter;
+import org.kireibpm.web.designer.controller.importer.report.ImportReport;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.HasUUID;
 import org.kireibpm.web.designer.model.Identifiable;

@@ -18,7 +18,7 @@ package org.bonitasoft.web.designer;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.catchThrowable;
-import static org.bonitasoft.web.designer.controller.importer.ImportException.Type.*;
+import static org.kireibpm.web.designer.controller.importer.ImportException.Type.*;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.*;
@@ -29,7 +29,6 @@ import java.util.Collection;
 import java.util.UUID;
 
 import org.bonitasoft.web.angularjs.rendering.DefaultHtmlGenerator;
-import org.bonitasoft.web.designer.controller.importer.*;
 import org.bonitasoft.web.designer.service.FragmentService;
 import org.bonitasoft.web.designer.service.PageService;
 import org.bonitasoft.web.designer.service.WidgetService;
@@ -41,6 +40,7 @@ import org.junit.jupiter.api.io.TempDir;
 import org.kireibpm.web.designer.controller.export.FragmentExporter;
 import org.kireibpm.web.designer.controller.export.PageExporter;
 import org.kireibpm.web.designer.controller.export.WidgetExporter;
+import org.kireibpm.web.designer.controller.importer.*;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 

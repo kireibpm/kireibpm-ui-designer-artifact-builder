@@ -24,9 +24,6 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 
-import org.bonitasoft.web.designer.controller.importer.AbstractArtifactImporter;
-import org.bonitasoft.web.designer.controller.importer.Import;
-import org.bonitasoft.web.designer.controller.importer.ImportStore;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
