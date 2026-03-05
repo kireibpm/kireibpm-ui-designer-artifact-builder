@@ -57,7 +57,7 @@ class LocalizationAddErrorDialogTranslationsMigrationStepTest {
     void should_migrate_localization_asset_to_add_new_error_dialog_translations() throws Exception {
         Asset json = anAsset().withType(JSON).withName("localization.json").build();
         InputStream initialContent = getClass()
-                .getResourceAsStream("/org/bonitasoft/web/designer/migration/initialLocalization.json");
+                .getResourceAsStream("/org/kireibpm/web/designer/migration/initialLocalization.json");
         Page page = aPage()
                 .withModelVersion("2.5").withAsset(json).build();
 
@@ -66,7 +66,7 @@ class LocalizationAddErrorDialogTranslationsMigrationStepTest {
         step.migrate(page);
 
         InputStream expectedContent = getClass()
-                .getResourceAsStream("/org/bonitasoft/web/designer/migration/expectedLocalization.json");
+                .getResourceAsStream("/org/kireibpm/web/designer/migration/expectedLocalization.json");
         verify(pageAssetService).save(page, expectedAsset("localization.json"), IOUtils.toByteArray(expectedContent));
     }
 
