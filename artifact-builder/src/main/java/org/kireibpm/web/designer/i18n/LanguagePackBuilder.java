@@ -21,7 +21,7 @@ import static java.nio.file.Files.write;
 import java.io.IOException;
 import java.nio.file.Path;
 
-import org.bonitasoft.web.angularjs.GeneratorProperties;
+import org.kireibpm.web.angularjs.GeneratorProperties;
 import org.kireibpm.web.designer.common.livebuild.AbstractLiveFileBuilder;
 import org.kireibpm.web.designer.common.livebuild.Watcher;
 

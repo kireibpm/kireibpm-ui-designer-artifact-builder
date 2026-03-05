@@ -34,12 +34,12 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.TreeMap;
 
-import org.bonitasoft.web.angularjs.rendering.TemplateEngine;
-import org.bonitasoft.web.angularjs.visitor.VariableModelVisitor;
 import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.angularjs.rendering.TemplateEngine;
+import org.kireibpm.web.angularjs.visitor.VariableModelVisitor;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.model.data.Variable;

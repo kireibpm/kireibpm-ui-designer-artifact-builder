@@ -28,11 +28,11 @@ import java.nio.file.Path;
 import java.util.Collection;
 import java.util.UUID;
 
-import org.bonitasoft.web.angularjs.rendering.DefaultHtmlGenerator;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.angularjs.rendering.DefaultHtmlGenerator;
 import org.kireibpm.web.designer.controller.export.FragmentExporter;
 import org.kireibpm.web.designer.controller.export.PageExporter;
 import org.kireibpm.web.designer.controller.export.WidgetExporter;

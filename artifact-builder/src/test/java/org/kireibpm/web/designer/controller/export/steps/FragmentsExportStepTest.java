@@ -25,13 +25,13 @@ import static org.mockito.Mockito.*;
 import java.io.OutputStream;
 import java.nio.file.Path;
 
-import org.bonitasoft.web.angularjs.export.IncludeChildDirectoryPredicate;
 import org.bonitasoft.web.designer.common.export.Zipper;
 import org.bonitasoft.web.designer.common.visitor.FragmentIdVisitor;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.angularjs.export.IncludeChildDirectoryPredicate;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.config.WorkspaceProperties;
 import org.kireibpm.web.designer.model.fragment.Fragment;

@@ -29,10 +29,10 @@ import java.util.List;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 import org.apache.commons.io.FileUtils;
-import org.bonitasoft.web.angularjs.GeneratorProperties;
-import org.bonitasoft.web.angularjs.rendering.WidgetFileHelper;
 import org.bonitasoft.web.designer.common.GeneratorStrategy;
 import org.bonitasoft.web.designer.common.migration.Version;
+import org.kireibpm.web.angularjs.GeneratorProperties;
+import org.kireibpm.web.angularjs.rendering.WidgetFileHelper;
 import org.kireibpm.web.designer.ArtifactBuilderException;
 import org.kireibpm.web.designer.common.repository.PageRepository;
 import org.kireibpm.web.designer.common.repository.WidgetFileBasedLoader;

@@ -32,11 +32,11 @@ import java.nio.file.Paths;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.web.angularjs.GeneratorProperties;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.angularjs.GeneratorProperties;
 import org.kireibpm.web.designer.common.livebuild.PathListener;
 import org.kireibpm.web.designer.common.livebuild.Watcher;
 import org.kireibpm.web.designer.model.JacksonJsonHandler;

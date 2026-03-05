@@ -20,13 +20,13 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.stream.Stream;
 
-import org.bonitasoft.web.angularjs.AngularJsGeneratorStrategy;
-import org.bonitasoft.web.angularjs.GeneratorProperties;
-import org.bonitasoft.web.angularjs.export.WidgetsExportStep;
-import org.bonitasoft.web.angularjs.rendering.DirectiveFileGenerator;
 import org.bonitasoft.web.designer.common.export.ExportStep;
 import org.bonitasoft.web.designer.common.visitor.FragmentIdVisitor;
 import org.bonitasoft.web.designer.common.visitor.WidgetIdVisitor;
+import org.kireibpm.web.angularjs.AngularJsGeneratorStrategy;
+import org.kireibpm.web.angularjs.GeneratorProperties;
+import org.kireibpm.web.angularjs.export.WidgetsExportStep;
+import org.kireibpm.web.angularjs.rendering.DirectiveFileGenerator;
 import org.kireibpm.web.designer.config.UiDesignerProperties;
 import org.kireibpm.web.designer.controller.export.FragmentExporter;
 import org.kireibpm.web.designer.controller.export.PageExporter;

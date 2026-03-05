@@ -23,11 +23,11 @@ import java.util.List;
 import javax.validation.Validation;
 
 import org.apache.commons.io.monitor.FileAlterationMonitor;
-import org.bonitasoft.web.angularjs.GeneratorProperties;
 import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
 import org.bonitasoft.web.designer.common.visitor.FragmentIdVisitor;
 import org.bonitasoft.web.designer.common.visitor.WidgetIdVisitor;
 import org.bonitasoft.web.designer.repository.BeanValidator;
+import org.kireibpm.web.angularjs.GeneratorProperties;
 import org.kireibpm.web.designer.common.livebuild.ObserverFactory;
 import org.kireibpm.web.designer.common.livebuild.Watcher;
 import org.kireibpm.web.designer.common.repository.*;

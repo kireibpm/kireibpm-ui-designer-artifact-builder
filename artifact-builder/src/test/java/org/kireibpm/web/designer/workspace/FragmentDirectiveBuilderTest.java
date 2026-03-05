@@ -28,13 +28,13 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
-import org.bonitasoft.web.angularjs.rendering.TemplateEngine;
-import org.bonitasoft.web.angularjs.visitor.HtmlBuilderVisitor;
-import org.bonitasoft.web.angularjs.workspace.FragmentDirectiveBuilder;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.angularjs.rendering.TemplateEngine;
+import org.kireibpm.web.angularjs.visitor.HtmlBuilderVisitor;
+import org.kireibpm.web.angularjs.workspace.FragmentDirectiveBuilder;
 import org.kireibpm.web.designer.common.livebuild.PathListener;
 import org.kireibpm.web.designer.common.livebuild.Watcher;
 import org.kireibpm.web.designer.model.JsonHandler;

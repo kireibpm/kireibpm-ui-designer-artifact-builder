@@ -32,11 +32,11 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 
-import org.bonitasoft.web.angularjs.GeneratorProperties;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.angularjs.GeneratorProperties;
 import org.kireibpm.web.designer.ArtifactBuilder;
 import org.kireibpm.web.designer.ArtifactBuilderFactory;
 import org.kireibpm.web.designer.UiDesignerCore;

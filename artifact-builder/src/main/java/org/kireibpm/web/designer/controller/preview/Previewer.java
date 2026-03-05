@@ -16,7 +16,7 @@
  */
 package org.kireibpm.web.designer.controller.preview;
 
-import org.bonitasoft.web.angularjs.rendering.DefaultHtmlGenerator;
+import org.kireibpm.web.angularjs.rendering.DefaultHtmlGenerator;
 import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.page.Previewable;
 

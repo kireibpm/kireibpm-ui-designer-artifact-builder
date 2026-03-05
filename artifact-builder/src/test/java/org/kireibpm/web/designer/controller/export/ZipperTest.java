@@ -40,11 +40,11 @@ import java.util.zip.ZipEntry;
 import java.util.zip.ZipInputStream;
 
 import org.apache.commons.io.FileUtils;
-import org.bonitasoft.web.angularjs.export.IncludeChildDirectoryPredicate;
 import org.bonitasoft.web.designer.common.export.Zipper;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.angularjs.export.IncludeChildDirectoryPredicate;
 import org.zeroturnaround.zip.ZipUtil;
 
 class ZipperTest {
