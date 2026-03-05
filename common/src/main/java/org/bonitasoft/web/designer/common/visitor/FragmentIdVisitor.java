@@ -22,7 +22,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
-import org.bonitasoft.web.designer.visitor.ElementVisitor;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.page.Container;
@@ -33,6 +32,7 @@ import org.kireibpm.web.designer.model.page.ModalContainer;
 import org.kireibpm.web.designer.model.page.Previewable;
 import org.kireibpm.web.designer.model.page.TabContainer;
 import org.kireibpm.web.designer.model.page.TabsContainer;
+import org.kireibpm.web.designer.visitor.ElementVisitor;
 
 import lombok.RequiredArgsConstructor;
 

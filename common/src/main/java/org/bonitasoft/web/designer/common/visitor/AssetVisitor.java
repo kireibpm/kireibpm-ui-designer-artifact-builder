@@ -25,7 +25,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
-import org.bonitasoft.web.designer.visitor.ElementVisitor;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.common.repository.WidgetRepository;
 import org.kireibpm.web.designer.model.Assetable;
@@ -41,6 +40,7 @@ import org.kireibpm.web.designer.model.page.Previewable;
 import org.kireibpm.web.designer.model.page.TabContainer;
 import org.kireibpm.web.designer.model.page.TabsContainer;
 import org.kireibpm.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.visitor.ElementVisitor;
 
 public class AssetVisitor implements ElementVisitor<Set<Asset>> {
 

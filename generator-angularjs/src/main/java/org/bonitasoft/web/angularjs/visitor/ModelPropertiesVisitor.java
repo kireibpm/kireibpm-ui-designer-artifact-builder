@@ -27,7 +27,6 @@ import org.bonitasoft.web.angularjs.rendering.TemplateEngine;
 import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
 import org.bonitasoft.web.designer.common.visitor.FragmentBindingValueTransformer;
 import org.bonitasoft.web.designer.common.visitor.PageFactory;
-import org.bonitasoft.web.designer.visitor.ElementVisitor;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
@@ -43,6 +42,7 @@ import org.kireibpm.web.designer.model.page.Previewable;
 import org.kireibpm.web.designer.model.page.PropertyValue;
 import org.kireibpm.web.designer.model.page.TabContainer;
 import org.kireibpm.web.designer.model.page.TabsContainer;
+import org.kireibpm.web.designer.visitor.ElementVisitor;
 
 import lombok.RequiredArgsConstructor;
 
