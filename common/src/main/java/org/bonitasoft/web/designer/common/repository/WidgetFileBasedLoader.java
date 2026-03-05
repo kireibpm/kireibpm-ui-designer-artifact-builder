@@ -26,9 +26,9 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.web.designer.common.repository.exception.JsonReadException;
-import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
-import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
+import org.kireibpm.web.designer.common.repository.exception.JsonReadException;
+import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
+import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.kireibpm.web.designer.model.widget.Widget;

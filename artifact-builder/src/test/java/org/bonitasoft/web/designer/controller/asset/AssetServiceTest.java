@@ -35,7 +35,6 @@ import java.util.stream.Stream;
 
 import org.bonitasoft.web.designer.common.repository.AssetRepository;
 import org.bonitasoft.web.designer.common.repository.Repository;
-import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
 import org.bonitasoft.web.designer.controller.importer.dependencies.AssetDependencyImporter;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -43,6 +42,7 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;
+import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.page.Page;
 import org.mockito.Mock;

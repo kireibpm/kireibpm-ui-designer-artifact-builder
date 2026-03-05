@@ -24,7 +24,6 @@ import java.util.*;
 import java.util.stream.Collectors;
 
 import org.bonitasoft.web.designer.common.repository.PageRepository;
-import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
 import org.bonitasoft.web.designer.controller.asset.AssetService;
@@ -32,6 +31,7 @@ import org.bonitasoft.web.designer.controller.asset.PageAssetPredicate;
 import org.bonitasoft.web.designer.service.exception.IncompatibleException;
 import org.bonitasoft.web.designer.visitor.ComponentVisitor;
 import org.bonitasoft.web.designer.visitor.WebResourcesVisitor;
+import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.migrationReport.MigrationResult;

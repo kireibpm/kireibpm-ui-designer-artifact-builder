@@ -32,12 +32,12 @@ import java.util.UUID;
 
 import org.apache.commons.lang3.StringUtils;
 import org.bonitasoft.web.designer.common.repository.Repository;
-import org.bonitasoft.web.designer.common.repository.exception.JsonReadException;
-import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
-import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
 import org.bonitasoft.web.designer.controller.importer.dependencies.DependencyImporter;
 import org.bonitasoft.web.designer.controller.importer.report.ImportReport;
 import org.bonitasoft.web.designer.service.ArtifactService;
+import org.kireibpm.web.designer.common.repository.exception.JsonReadException;
+import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
+import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.HasUUID;
 import org.kireibpm.web.designer.model.Identifiable;

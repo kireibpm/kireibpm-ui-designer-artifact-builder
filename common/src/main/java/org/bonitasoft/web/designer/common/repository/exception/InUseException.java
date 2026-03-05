@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.common.repository.exception;
+package org.kireibpm.web.designer.common.repository.exception;
 
 /**
  * Exception thrown when attempting to delete an object, which is in use as part of an another object.

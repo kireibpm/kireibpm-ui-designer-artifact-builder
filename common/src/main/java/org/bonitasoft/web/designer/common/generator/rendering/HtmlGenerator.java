@@ -16,7 +16,7 @@
  */
 package org.bonitasoft.web.designer.common.generator.rendering;
 
-import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
+import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.page.Previewable;
 
