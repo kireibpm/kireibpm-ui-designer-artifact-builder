@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.importer.dependencies;
+package org.kireibpm.web.designer.controller.importer.dependencies;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.kireibpm.web.designer.builder.WidgetBuilder.aWidget;
@@ -27,6 +27,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
+import org.bonitasoft.web.designer.controller.importer.dependencies.WidgetDependencyImporter;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;

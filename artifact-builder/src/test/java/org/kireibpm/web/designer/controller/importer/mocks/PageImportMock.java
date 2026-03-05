@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.importer.mocks;
+package org.kireibpm.web.designer.controller.importer.mocks;
 
 import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
 import static org.mockito.ArgumentMatchers.any;

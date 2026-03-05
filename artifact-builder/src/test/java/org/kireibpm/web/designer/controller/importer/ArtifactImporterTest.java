@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.importer;
+package org.kireibpm.web.designer.controller.importer;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.bonitasoft.web.designer.controller.importer.ImportException.Type.UNEXPECTED_ZIP_STRUCTURE;
@@ -42,8 +42,8 @@ import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.repository.PageRepository;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.controller.importer.mocks.PageImportMock;
-import org.bonitasoft.web.designer.controller.importer.mocks.WidgetImportMock;
+import org.bonitasoft.web.designer.controller.importer.ImportException;
+import org.bonitasoft.web.designer.controller.importer.ServerImportException;
 import org.bonitasoft.web.designer.controller.importer.report.ImportReport;
 import org.bonitasoft.web.designer.service.DefaultPageService;
 import org.junit.jupiter.api.BeforeEach;
@@ -52,6 +52,8 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
 import org.kireibpm.web.designer.common.livebuild.Watcher;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
+import org.kireibpm.web.designer.controller.importer.mocks.PageImportMock;
+import org.kireibpm.web.designer.controller.importer.mocks.WidgetImportMock;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonHandlerFactory;

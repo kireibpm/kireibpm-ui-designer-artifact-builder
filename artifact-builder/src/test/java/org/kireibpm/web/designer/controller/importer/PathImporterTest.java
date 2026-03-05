@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.importer;
+package org.kireibpm.web.designer.controller.importer;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.failBecauseExceptionWasNotThrown;
@@ -30,6 +30,13 @@ import java.nio.file.Path;
 import org.bonitasoft.web.designer.ArtifactBuilder;
 import org.bonitasoft.web.designer.DefaultArtifactBuilder;
 import org.bonitasoft.web.designer.common.generator.rendering.HtmlGenerator;
+import org.bonitasoft.web.designer.controller.importer.AbstractArtifactImporter;
+import org.bonitasoft.web.designer.controller.importer.FragmentImporter;
+import org.bonitasoft.web.designer.controller.importer.Import;
+import org.bonitasoft.web.designer.controller.importer.ImportException;
+import org.bonitasoft.web.designer.controller.importer.ImportStore;
+import org.bonitasoft.web.designer.controller.importer.PageImporter;
+import org.bonitasoft.web.designer.controller.importer.WidgetImporter;
 import org.bonitasoft.web.designer.controller.importer.report.ImportReport;
 import org.bonitasoft.web.designer.service.FragmentService;
 import org.bonitasoft.web.designer.service.PageService;
