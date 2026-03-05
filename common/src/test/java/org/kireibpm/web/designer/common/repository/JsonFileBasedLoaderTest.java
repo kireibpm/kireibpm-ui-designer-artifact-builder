@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.common.repository;
+package org.kireibpm.web.designer.common.repository;
 
 import static java.nio.file.Files.createDirectories;
 import static java.nio.file.Files.createDirectory;

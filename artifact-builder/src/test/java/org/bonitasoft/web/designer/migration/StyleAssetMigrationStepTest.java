@@ -26,11 +26,11 @@ import java.io.IOException;
 import java.nio.file.Path;
 
 import org.apache.commons.io.IOUtils;
-import org.bonitasoft.web.designer.common.repository.AssetRepository;
-import org.bonitasoft.web.designer.common.repository.PageRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.common.repository.AssetRepository;
+import org.kireibpm.web.designer.common.repository.PageRepository;
 import org.kireibpm.web.designer.controller.asset.AssetService;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.page.Page;

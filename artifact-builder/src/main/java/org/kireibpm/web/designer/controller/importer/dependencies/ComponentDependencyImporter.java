@@ -16,7 +16,7 @@
  */
 package org.kireibpm.web.designer.controller.importer.dependencies;
 
-import org.bonitasoft.web.designer.common.repository.Repository;
+import org.kireibpm.web.designer.common.repository.Repository;
 import org.kireibpm.web.designer.model.Identifiable;
 
 public abstract class ComponentDependencyImporter<T extends Identifiable> implements DependencyImporter<T> {

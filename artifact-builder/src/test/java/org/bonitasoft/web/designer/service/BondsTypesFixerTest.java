@@ -25,9 +25,9 @@ import static org.kireibpm.web.designer.model.widget.BondType.INTERPOLATION;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.web.designer.common.repository.PageRepository;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.common.repository.PageRepository;
 import org.kireibpm.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.page.Page;
 import org.mockito.InjectMocks;

@@ -28,8 +28,8 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.kireibpm.web.designer.builder.WidgetBuilder;
+import org.kireibpm.web.designer.common.repository.WidgetRepository;
 import org.kireibpm.web.designer.model.widget.Widget;
 
 public class WidgetImportMock {

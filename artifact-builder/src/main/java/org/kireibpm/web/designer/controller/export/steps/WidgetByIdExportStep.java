@@ -23,7 +23,7 @@ import java.io.IOException;
 
 import org.bonitasoft.web.designer.common.export.ExportStep;
 import org.bonitasoft.web.designer.common.export.Zipper;
-import org.bonitasoft.web.designer.common.repository.WidgetRepository;
+import org.kireibpm.web.designer.common.repository.WidgetRepository;
 import org.kireibpm.web.designer.controller.export.ExcludeDescriptorFilePredicate;
 import org.kireibpm.web.designer.controller.export.properties.WidgetPropertiesBuilder;
 import org.kireibpm.web.designer.model.widget.Widget;

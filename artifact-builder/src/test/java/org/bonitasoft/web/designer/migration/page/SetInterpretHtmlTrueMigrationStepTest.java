@@ -24,12 +24,12 @@ import static org.kireibpm.web.designer.builder.RowBuilder.aRow;
 
 import java.util.Map;
 
-import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.visitor.ComponentVisitor;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.designer.builder.RowBuilder;
+import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.page.AbstractPage;
 import org.kireibpm.web.designer.model.page.Element;

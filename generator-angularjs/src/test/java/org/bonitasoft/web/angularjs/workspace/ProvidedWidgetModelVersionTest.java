@@ -22,8 +22,8 @@ import java.io.IOException;
 import java.nio.file.Paths;
 import java.util.Properties;
 
-import org.bonitasoft.web.designer.common.repository.WidgetFileBasedLoader;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.designer.common.repository.WidgetFileBasedLoader;
 import org.kireibpm.web.designer.model.JsonHandlerFactory;
 
 class ProvidedWidgetModelVersionTest {

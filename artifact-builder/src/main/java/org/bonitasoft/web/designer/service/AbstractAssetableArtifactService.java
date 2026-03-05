@@ -21,8 +21,8 @@ import static java.util.Objects.requireNonNull;
 import java.io.IOException;
 import java.nio.file.Path;
 
-import org.bonitasoft.web.designer.common.repository.Repository;
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
+import org.kireibpm.web.designer.common.repository.Repository;
 import org.kireibpm.web.designer.controller.asset.AssetService;
 import org.kireibpm.web.designer.controller.asset.AssetService.OrderType;
 import org.kireibpm.web.designer.model.Assetable;

@@ -32,10 +32,10 @@ import java.util.Map;
 import java.util.TreeMap;
 
 import org.bonitasoft.web.angularjs.rendering.TemplateEngine;
-import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.designer.builder.FragmentBuilder;
+import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.model.ParameterType;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.page.FragmentElement;

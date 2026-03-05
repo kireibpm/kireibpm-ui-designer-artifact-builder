@@ -29,8 +29,8 @@ import java.util.stream.Collectors;
 
 import org.apache.commons.codec.digest.DigestUtils;
 import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
-import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.visitor.FragmentIdVisitor;
+import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.page.Previewable;

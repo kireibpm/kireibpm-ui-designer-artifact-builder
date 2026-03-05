@@ -29,8 +29,8 @@ import java.nio.file.Path;
 import java.util.List;
 import java.util.function.Predicate;
 
-import org.bonitasoft.web.designer.common.repository.AssetRepository;
-import org.bonitasoft.web.designer.common.repository.Repository;
+import org.kireibpm.web.designer.common.repository.AssetRepository;
+import org.kireibpm.web.designer.common.repository.Repository;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
 import org.kireibpm.web.designer.controller.importer.dependencies.AssetDependencyImporter;

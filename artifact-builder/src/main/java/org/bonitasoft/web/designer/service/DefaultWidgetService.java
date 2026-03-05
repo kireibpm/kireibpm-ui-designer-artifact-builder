@@ -24,13 +24,13 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-import org.bonitasoft.web.designer.common.repository.FragmentRepository;
-import org.bonitasoft.web.designer.common.repository.PageRepository;
-import org.bonitasoft.web.designer.common.repository.WidgetContainerRepository;
-import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
 import org.bonitasoft.web.designer.common.visitor.WidgetIdVisitor;
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
+import org.kireibpm.web.designer.common.repository.FragmentRepository;
+import org.kireibpm.web.designer.common.repository.PageRepository;
+import org.kireibpm.web.designer.common.repository.WidgetContainerRepository;
+import org.kireibpm.web.designer.common.repository.WidgetRepository;
 import org.kireibpm.web.designer.common.repository.exception.InUseException;
 import org.kireibpm.web.designer.common.repository.exception.NotAllowedException;
 import org.kireibpm.web.designer.controller.asset.AssetService;

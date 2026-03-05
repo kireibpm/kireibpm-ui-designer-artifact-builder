@@ -18,8 +18,8 @@ package org.bonitasoft.web.designer.service;
 
 import java.util.List;
 
-import org.bonitasoft.web.designer.common.repository.Repository;
 import org.bonitasoft.web.designer.visitor.FixBondsTypesVisitor;
+import org.kireibpm.web.designer.common.repository.Repository;
 import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.page.Previewable;
 import org.kireibpm.web.designer.model.widget.Property;

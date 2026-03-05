@@ -33,14 +33,14 @@ import java.nio.file.Path;
 import java.util.List;
 import java.util.stream.Stream;
 
-import org.bonitasoft.web.designer.common.repository.AssetRepository;
-import org.bonitasoft.web.designer.common.repository.Repository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;
+import org.kireibpm.web.designer.common.repository.AssetRepository;
+import org.kireibpm.web.designer.common.repository.Repository;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
 import org.kireibpm.web.designer.controller.importer.dependencies.AssetDependencyImporter;
 import org.kireibpm.web.designer.model.asset.Asset;

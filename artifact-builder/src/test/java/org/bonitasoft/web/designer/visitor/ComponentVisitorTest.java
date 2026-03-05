@@ -28,10 +28,10 @@ import static org.kireibpm.web.designer.builder.TabContainerBuilder.aTabContaine
 import static org.kireibpm.web.designer.builder.TabsContainerBuilder.aTabsContainer;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.model.page.Component;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;

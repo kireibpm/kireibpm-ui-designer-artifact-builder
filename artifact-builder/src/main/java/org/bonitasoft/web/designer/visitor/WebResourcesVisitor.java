@@ -30,8 +30,8 @@ import java.util.function.Function;
 import java.util.function.Predicate;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.web.designer.common.repository.FragmentRepository;
-import org.bonitasoft.web.designer.common.repository.WidgetRepository;
+import org.kireibpm.web.designer.common.repository.FragmentRepository;
+import org.kireibpm.web.designer.common.repository.WidgetRepository;
 import org.kireibpm.web.designer.controller.export.properties.BonitaBusinessDataResourcePredicate;
 import org.kireibpm.web.designer.controller.export.properties.BonitaResourceTransformer;
 import org.kireibpm.web.designer.controller.export.properties.BonitaVariableResourcePredicate;

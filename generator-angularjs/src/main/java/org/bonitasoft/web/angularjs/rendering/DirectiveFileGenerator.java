@@ -23,8 +23,8 @@ import java.util.stream.Collectors;
 
 import org.apache.commons.codec.digest.DigestUtils;
 import org.bonitasoft.web.angularjs.export.Minifier;
-import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.bonitasoft.web.designer.common.visitor.WidgetIdVisitor;
+import org.kireibpm.web.designer.common.repository.WidgetRepository;
 import org.kireibpm.web.designer.model.page.Previewable;
 
 /**

@@ -25,9 +25,9 @@ import java.util.Optional;
 
 import org.apache.commons.io.IOUtils;
 import org.bonitasoft.web.designer.ArtifactBuilderException;
-import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.bonitasoft.web.designer.migration.AbstractMigrationStep;
 import org.bonitasoft.web.designer.visitor.ComponentVisitor;
+import org.kireibpm.web.designer.common.repository.WidgetRepository;
 import org.kireibpm.web.designer.controller.asset.AssetService;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;

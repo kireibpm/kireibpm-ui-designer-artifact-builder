@@ -16,8 +16,8 @@
  */
 package org.kireibpm.web.designer.controller.importer;
 
-import org.bonitasoft.web.designer.common.repository.PageRepository;
 import org.bonitasoft.web.designer.service.PageService;
+import org.kireibpm.web.designer.common.repository.PageRepository;
 import org.kireibpm.web.designer.controller.importer.dependencies.DependencyImporter;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.page.Page;

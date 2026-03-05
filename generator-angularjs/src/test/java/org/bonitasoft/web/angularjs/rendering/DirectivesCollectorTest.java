@@ -29,7 +29,6 @@ import java.util.List;
 
 import org.apache.commons.codec.digest.DigestUtils;
 import org.assertj.core.api.Assertions;
-import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.visitor.FragmentIdVisitor;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -37,6 +36,7 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
 import org.kireibpm.web.designer.builder.FragmentBuilder;
 import org.kireibpm.web.designer.builder.PageBuilder;
+import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.fragment.Fragment;

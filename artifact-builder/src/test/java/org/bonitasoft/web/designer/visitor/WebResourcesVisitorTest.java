@@ -38,13 +38,13 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.TreeSet;
 
-import org.bonitasoft.web.designer.common.repository.FragmentRepository;
-import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.designer.builder.VariableBuilder;
 import org.kireibpm.web.designer.builder.WidgetBuilder;
+import org.kireibpm.web.designer.common.repository.FragmentRepository;
+import org.kireibpm.web.designer.common.repository.WidgetRepository;
 import org.kireibpm.web.designer.model.ParameterType;
 import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.fragment.Fragment;

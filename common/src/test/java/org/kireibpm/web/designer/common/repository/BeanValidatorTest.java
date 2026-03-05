@@ -14,11 +14,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.common.repository;
+package org.kireibpm.web.designer.common.repository;
 
-import static org.bonitasoft.web.designer.common.repository.BeanValidatorTest.TestBean.aValidBean;
-import static org.bonitasoft.web.designer.common.repository.BeanValidatorTest.TestBean.anInvalidBean;
 import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.kireibpm.web.designer.common.repository.BeanValidatorTest.TestBean.aValidBean;
+import static org.kireibpm.web.designer.common.repository.BeanValidatorTest.TestBean.anInvalidBean;
 
 import javax.validation.Validation;
 import javax.validation.constraints.NotNull;

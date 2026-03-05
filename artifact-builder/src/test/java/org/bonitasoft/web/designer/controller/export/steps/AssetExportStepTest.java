@@ -25,9 +25,9 @@ import static org.mockito.Mockito.*;
 import java.nio.file.Path;
 
 import org.bonitasoft.web.designer.common.export.Zipper;
-import org.bonitasoft.web.designer.common.repository.AssetRepository;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.common.repository.AssetRepository;
 import org.kireibpm.web.designer.model.asset.AssetType;
 import org.kireibpm.web.designer.model.page.Page;
 import org.mockito.InjectMocks;
