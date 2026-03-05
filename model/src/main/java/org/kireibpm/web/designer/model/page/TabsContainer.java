@@ -21,8 +21,8 @@ import java.util.List;
 
 import org.apache.commons.lang3.builder.EqualsBuilder;
 import org.apache.commons.lang3.builder.HashCodeBuilder;
-import org.bonitasoft.web.designer.visitor.ElementVisitor;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
+import org.kireibpm.web.designer.visitor.ElementVisitor;
 
 import com.fasterxml.jackson.annotation.JsonTypeName;
 import com.fasterxml.jackson.annotation.JsonView;

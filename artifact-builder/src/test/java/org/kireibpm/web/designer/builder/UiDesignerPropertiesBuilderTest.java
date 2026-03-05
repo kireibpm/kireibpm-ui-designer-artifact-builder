@@ -21,8 +21,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import java.nio.file.Path;
 
 import org.bonitasoft.web.designer.Version;
-import org.bonitasoft.web.designer.config.UiDesignerPropertiesBuilder;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.designer.config.UiDesignerPropertiesBuilder;
 
 class UiDesignerPropertiesBuilderTest {
 

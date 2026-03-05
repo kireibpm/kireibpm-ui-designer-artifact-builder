@@ -18,9 +18,9 @@ package org.kireibpm.web.designer.builder;
 
 import java.nio.file.Path;
 
-import org.bonitasoft.web.designer.config.DesignerInitializerException;
-import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.config.WorkspaceProperties;
+import org.kireibpm.web.designer.config.DesignerInitializerException;
+import org.kireibpm.web.designer.config.UiDesignerProperties;
+import org.kireibpm.web.designer.config.WorkspaceProperties;
 
 public class UiDesignerPropertiesTestBuilder {
 

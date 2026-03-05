@@ -27,10 +27,10 @@ import java.nio.file.Path;
 import java.nio.file.Paths;
 
 import org.bonitasoft.web.angularjs.GeneratorProperties;
-import org.bonitasoft.web.designer.workspace.ResourcesCopier;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.workspace.ResourcesCopier;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;

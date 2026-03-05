@@ -21,9 +21,9 @@ import java.io.IOException;
 import java.util.HashMap;
 import java.util.regex.Pattern;
 
-import org.bonitasoft.web.designer.ArtifactBuilderException;
 import org.fedorahosted.tennera.jgettext.Message;
 import org.fedorahosted.tennera.jgettext.PoParser;
+import org.kireibpm.web.designer.ArtifactBuilderException;
 import org.kireibpm.web.designer.model.JsonHandler;
 
 import lombok.RequiredArgsConstructor;

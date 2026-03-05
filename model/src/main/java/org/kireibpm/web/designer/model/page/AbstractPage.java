@@ -26,7 +26,6 @@ import org.apache.commons.lang3.builder.EqualsBuilder;
 import org.apache.commons.lang3.builder.HashCodeBuilder;
 import org.apache.commons.lang3.builder.ToStringBuilder;
 import org.apache.commons.lang3.builder.ToStringStyle;
-import org.bonitasoft.web.designer.visitor.ElementVisitor;
 import org.kireibpm.web.designer.model.Assetable;
 import org.kireibpm.web.designer.model.DesignerArtifact;
 import org.kireibpm.web.designer.model.ElementContainer;
@@ -38,6 +37,7 @@ import org.kireibpm.web.designer.model.asset.AssetType;
 import org.kireibpm.web.designer.model.data.Data;
 import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.exception.NotFoundException;
+import org.kireibpm.web.designer.visitor.ElementVisitor;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonView;

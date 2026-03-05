@@ -22,9 +22,9 @@ import java.util.*;
 
 import org.apache.commons.lang3.StringUtils;
 import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
-import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.service.PageService;
+import org.kireibpm.web.designer.config.UiDesignerProperties;
 import org.kireibpm.web.designer.model.page.Page;
+import org.kireibpm.web.designer.service.PageService;
 
 import lombok.RequiredArgsConstructor;
 

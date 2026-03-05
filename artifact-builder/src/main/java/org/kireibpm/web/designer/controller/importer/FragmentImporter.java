@@ -16,11 +16,11 @@
  */
 package org.kireibpm.web.designer.controller.importer;
 
-import org.bonitasoft.web.designer.service.FragmentService;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.controller.importer.dependencies.DependencyImporter;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.service.FragmentService;
 
 public class FragmentImporter extends AbstractArtifactImporter<Fragment> {
 

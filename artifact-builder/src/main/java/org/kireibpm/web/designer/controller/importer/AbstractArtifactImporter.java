@@ -31,7 +31,6 @@ import java.util.Map.Entry;
 import java.util.UUID;
 
 import org.apache.commons.lang3.StringUtils;
-import org.bonitasoft.web.designer.service.ArtifactService;
 import org.kireibpm.web.designer.common.repository.Repository;
 import org.kireibpm.web.designer.common.repository.exception.JsonReadException;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
@@ -44,6 +43,7 @@ import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.kireibpm.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.service.ArtifactService;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

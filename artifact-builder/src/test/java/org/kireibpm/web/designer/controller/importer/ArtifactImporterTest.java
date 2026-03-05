@@ -33,22 +33,21 @@ import java.util.List;
 import java.util.UUID;
 
 import org.bonitasoft.web.angularjs.GeneratorProperties;
-import org.bonitasoft.web.designer.ArtifactBuilder;
-import org.bonitasoft.web.designer.ArtifactBuilderFactory;
-import org.bonitasoft.web.designer.UiDesignerCore;
-import org.bonitasoft.web.designer.UiDesignerCoreFactory;
-import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.service.DefaultPageService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.ArtifactBuilder;
+import org.kireibpm.web.designer.ArtifactBuilderFactory;
+import org.kireibpm.web.designer.UiDesignerCore;
+import org.kireibpm.web.designer.UiDesignerCoreFactory;
 import org.kireibpm.web.designer.common.livebuild.Watcher;
 import org.kireibpm.web.designer.common.repository.AssetRepository;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.common.repository.PageRepository;
 import org.kireibpm.web.designer.common.repository.WidgetRepository;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
+import org.kireibpm.web.designer.config.UiDesignerProperties;
 import org.kireibpm.web.designer.controller.importer.mocks.PageImportMock;
 import org.kireibpm.web.designer.controller.importer.mocks.WidgetImportMock;
 import org.kireibpm.web.designer.controller.importer.report.ImportReport;
@@ -58,6 +57,7 @@ import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.kireibpm.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.service.DefaultPageService;
 import org.mockito.Mock;
 import org.mockito.Spy;
 import org.mockito.junit.jupiter.MockitoExtension;
@@ -146,7 +146,7 @@ class ArtifactImporterTest {
         artifactBuilder.importPage(pageImportPath, true);
 
         verify(widgetRepository).saveAll(widgets);
-        verify(pageRepository, times(3)).updateLastUpdateAndSave(page);
+        verify(pageRepository, times(2)).updateLastUpdateAndSave(page);
     }
 
     @Test
@@ -238,7 +238,7 @@ class ArtifactImporterTest {
 
         assertThat(report.getStatus()).isEqualTo(ImportReport.Status.IMPORTED);
         verify(widgetRepository).saveAll(widgets);
-        verify(pageRepository, times(3)).updateLastUpdateAndSave(page);
+        verify(pageRepository, times(2)).updateLastUpdateAndSave(page);
     }
 
     @Test
@@ -301,7 +301,7 @@ class ArtifactImporterTest {
         assertThat(UUID.fromString(report.getUUID())).isNotNull();
         assertThat(report.getStatus()).isEqualTo(ImportReport.Status.IMPORTED);
         verify(widgetRepository, never()).saveAll(overriddenWidgets);
-        verify(pageRepository, times(3)).updateLastUpdateAndSave(any(Page.class));
+        verify(pageRepository, times(2)).updateLastUpdateAndSave(any(Page.class));
     }
 
     @Test
@@ -321,7 +321,7 @@ class ArtifactImporterTest {
         assertThat(report.getStatus()).isEqualTo(ImportReport.Status.IMPORTED);
         assertThat(page.getId()).isEqualTo("id");
         verify(pageRepository).delete(existingPageInRepo.getId());
-        verify(pageRepository, times(3)).updateLastUpdateAndSave(any(Page.class));
+        verify(pageRepository, times(2)).updateLastUpdateAndSave(any(Page.class));
     }
 
     @Test
@@ -343,7 +343,7 @@ class ArtifactImporterTest {
         assertThat(report.getStatus()).isEqualTo(ImportReport.Status.IMPORTED);
         assertThat(page.getId()).isEqualTo("myPage1");
         verify(pageRepository).delete(existingPageInRepo.getId());
-        verify(pageRepository, times(3)).updateLastUpdateAndSave(any(Page.class));
+        verify(pageRepository, times(2)).updateLastUpdateAndSave(any(Page.class));
     }
 
     @Test

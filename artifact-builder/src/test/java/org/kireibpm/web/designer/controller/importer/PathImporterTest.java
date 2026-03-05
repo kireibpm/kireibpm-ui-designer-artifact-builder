@@ -27,22 +27,22 @@ import static org.mockito.Mockito.*;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
-import org.bonitasoft.web.designer.ArtifactBuilder;
-import org.bonitasoft.web.designer.DefaultArtifactBuilder;
 import org.bonitasoft.web.designer.common.generator.rendering.HtmlGenerator;
-import org.bonitasoft.web.designer.service.FragmentService;
-import org.bonitasoft.web.designer.service.PageService;
-import org.bonitasoft.web.designer.service.WidgetService;
-import org.bonitasoft.web.designer.workspace.Workspace;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.ArtifactBuilder;
+import org.kireibpm.web.designer.DefaultArtifactBuilder;
 import org.kireibpm.web.designer.builder.WidgetBuilder;
 import org.kireibpm.web.designer.controller.export.FragmentExporter;
 import org.kireibpm.web.designer.controller.export.PageExporter;
 import org.kireibpm.web.designer.controller.export.WidgetExporter;
 import org.kireibpm.web.designer.controller.importer.report.ImportReport;
+import org.kireibpm.web.designer.service.FragmentService;
+import org.kireibpm.web.designer.service.PageService;
+import org.kireibpm.web.designer.service.WidgetService;
+import org.kireibpm.web.designer.workspace.Workspace;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 
