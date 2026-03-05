@@ -14,24 +14,29 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.export.properties;
+package org.kireibpm.web.designer.controller.export.properties;
 
-import static org.kireibpm.web.designer.model.data.DataType.BUSINESSDATA;
+import static java.lang.String.valueOf;
+import static org.kireibpm.web.designer.model.data.DataType.URL;
 
 import java.util.function.Predicate;
 
 import org.kireibpm.web.designer.model.data.Variable;
 
-import lombok.RequiredArgsConstructor;
+public class BonitaVariableResourcePredicate implements Predicate<Variable> {
 
-@RequiredArgsConstructor
-public class BonitaBusinessDataResourcePredicate implements Predicate<Variable> {
+    private final String bonitaResourceRegex;
+
+    public BonitaVariableResourcePredicate(String bonitaResourceRegex) {
+        this.bonitaResourceRegex = bonitaResourceRegex;
+    }
 
     @Override
     public boolean test(Variable variable) {
         return variable != null
-                && BUSINESSDATA.equals(variable.getType())
+                && URL.equals(variable.getType())
                 && variable.getValue() != null
-                && !variable.getValue().isEmpty();
+                && !variable.getValue().isEmpty()
+                && valueOf(variable.getValue().get(0)).matches(bonitaResourceRegex);
     }
 }

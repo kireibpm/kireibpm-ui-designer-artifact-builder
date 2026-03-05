@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.export.steps;
+package org.kireibpm.web.designer.controller.export.steps;
 
 import static java.lang.String.format;
 import static org.bonitasoft.web.designer.common.export.Zipper.ALL_DIRECTORIES;
@@ -24,8 +24,8 @@ import java.io.IOException;
 import org.bonitasoft.web.designer.common.export.ExportStep;
 import org.bonitasoft.web.designer.common.export.Zipper;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
-import org.bonitasoft.web.designer.controller.export.ExcludeDescriptorFilePredicate;
-import org.bonitasoft.web.designer.controller.export.properties.WidgetPropertiesBuilder;
+import org.kireibpm.web.designer.controller.export.ExcludeDescriptorFilePredicate;
+import org.kireibpm.web.designer.controller.export.properties.WidgetPropertiesBuilder;
 import org.kireibpm.web.designer.model.widget.Widget;
 
 import lombok.RequiredArgsConstructor;

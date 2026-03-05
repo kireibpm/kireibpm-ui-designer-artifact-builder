@@ -17,12 +17,12 @@
 package org.kireibpm.web.designer.controller.asset;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.controller.asset.AssetService.OrderType.DECREMENT;
-import static org.bonitasoft.web.designer.controller.asset.AssetService.OrderType.INCREMENT;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.kireibpm.web.designer.builder.AssetBuilder.anAsset;
 import static org.kireibpm.web.designer.builder.PageBuilder.aFilledPage;
 import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.controller.asset.AssetService.OrderType.DECREMENT;
+import static org.kireibpm.web.designer.controller.asset.AssetService.OrderType.INCREMENT;
 import static org.kireibpm.web.designer.model.asset.AssetType.CSS;
 import static org.kireibpm.web.designer.model.asset.AssetType.JAVASCRIPT;
 import static org.mockito.Mockito.*;
@@ -35,7 +35,6 @@ import java.util.stream.Stream;
 
 import org.bonitasoft.web.designer.common.repository.AssetRepository;
 import org.bonitasoft.web.designer.common.repository.Repository;
-import org.bonitasoft.web.designer.controller.asset.AssetService;
 import org.bonitasoft.web.designer.controller.importer.dependencies.AssetDependencyImporter;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

@@ -14,21 +14,22 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.asset;
+package org.kireibpm.web.designer.controller.export;
 
-import static org.apache.commons.lang3.StringUtils.isBlank;
+import org.bonitasoft.web.designer.common.export.ExportStep;
+import org.bonitasoft.web.designer.service.FragmentService;
+import org.kireibpm.web.designer.model.JsonHandler;
+import org.kireibpm.web.designer.model.fragment.Fragment;
 
-import java.util.function.Predicate;
+public class FragmentExporter extends Exporter<Fragment> {
 
-import org.kireibpm.web.designer.model.asset.Asset;
-
-/**
- * Predicate that return only page assets (i.e. not widget assets)
- */
-public class PageAssetPredicate implements Predicate<Asset> {
+    @SafeVarargs
+    public FragmentExporter(JsonHandler jsonHandler, FragmentService service, ExportStep<Fragment>... exportSteps) {
+        super(jsonHandler, service, exportSteps);
+    }
 
     @Override
-    public boolean test(Asset asset) {
-        return asset != null && isBlank(asset.getComponentId());
+    protected String getComponentType() {
+        return "fragment";
     }
 }

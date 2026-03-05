@@ -32,10 +32,10 @@ import java.util.stream.Collectors;
 
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
-import org.bonitasoft.web.designer.controller.export.properties.BonitaBusinessDataResourcePredicate;
-import org.bonitasoft.web.designer.controller.export.properties.BonitaResourceTransformer;
-import org.bonitasoft.web.designer.controller.export.properties.BonitaVariableResourcePredicate;
-import org.bonitasoft.web.designer.controller.export.properties.ResourceURLFunction;
+import org.kireibpm.web.designer.controller.export.properties.BonitaBusinessDataResourcePredicate;
+import org.kireibpm.web.designer.controller.export.properties.BonitaResourceTransformer;
+import org.kireibpm.web.designer.controller.export.properties.BonitaVariableResourcePredicate;
+import org.kireibpm.web.designer.controller.export.properties.ResourceURLFunction;
 import org.kireibpm.web.designer.model.ParameterType;
 import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.page.Component;

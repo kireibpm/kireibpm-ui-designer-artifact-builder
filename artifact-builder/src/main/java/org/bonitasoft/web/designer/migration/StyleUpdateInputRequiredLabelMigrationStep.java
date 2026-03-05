@@ -21,7 +21,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.Optional;
 import java.util.regex.Pattern;
 
-import org.bonitasoft.web.designer.controller.asset.AssetService;
+import org.kireibpm.web.designer.controller.asset.AssetService;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.kireibpm.web.designer.model.page.Page;
 import org.slf4j.Logger;

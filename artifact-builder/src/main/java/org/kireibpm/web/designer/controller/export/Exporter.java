@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.export;
+package org.kireibpm.web.designer.controller.export;
 
 import static java.lang.String.format;
 import static org.apache.commons.io.IOUtils.copy;

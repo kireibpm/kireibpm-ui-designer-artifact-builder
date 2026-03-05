@@ -31,9 +31,6 @@ import java.nio.file.Path;
 import java.util.Collection;
 
 import org.bonitasoft.web.designer.common.generator.rendering.HtmlGenerator;
-import org.bonitasoft.web.designer.controller.export.FragmentExporter;
-import org.bonitasoft.web.designer.controller.export.PageExporter;
-import org.bonitasoft.web.designer.controller.export.WidgetExporter;
 import org.bonitasoft.web.designer.controller.importer.*;
 import org.bonitasoft.web.designer.service.FragmentService;
 import org.bonitasoft.web.designer.service.PageService;
@@ -45,6 +42,9 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
+import org.kireibpm.web.designer.controller.export.FragmentExporter;
+import org.kireibpm.web.designer.controller.export.PageExporter;
+import org.kireibpm.web.designer.controller.export.WidgetExporter;
 import org.mockito.junit.jupiter.MockitoExtension;
 
 @ExtendWith(MockitoExtension.class)

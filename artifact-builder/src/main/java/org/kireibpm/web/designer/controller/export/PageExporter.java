@@ -14,27 +14,22 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.export.steps;
-
-import java.io.IOException;
+package org.kireibpm.web.designer.controller.export;
 
 import org.bonitasoft.web.designer.common.export.ExportStep;
-import org.bonitasoft.web.designer.common.export.Zipper;
-import org.bonitasoft.web.designer.controller.export.properties.PagePropertiesBuilder;
+import org.bonitasoft.web.designer.service.PageService;
+import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.page.Page;
 
-public class PagePropertiesExportStep implements ExportStep<Page> {
+public class PageExporter extends Exporter<Page> {
 
-    private final PagePropertiesBuilder pagePropertiesBuilder;
-
-    public PagePropertiesExportStep(PagePropertiesBuilder pagePropertiesBuilder) {
-        this.pagePropertiesBuilder = pagePropertiesBuilder;
+    @SafeVarargs
+    public PageExporter(JsonHandler jsonHandler, PageService pageService, ExportStep<Page>... exportSteps) {
+        super(jsonHandler, pageService, exportSteps);
     }
 
     @Override
-    public void execute(Zipper zipper, Page page) throws IOException {
-        byte[] pageProperties = pagePropertiesBuilder.build(page);
-        zipper.addToZip(pageProperties, "page.properties");
+    protected String getComponentType() {
+        return "page";
     }
-
 }

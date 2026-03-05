@@ -14,22 +14,26 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.export;
+package org.kireibpm.web.designer.controller.export.steps;
+
+import java.io.IOException;
 
 import org.bonitasoft.web.designer.common.export.ExportStep;
-import org.bonitasoft.web.designer.service.WidgetService;
-import org.kireibpm.web.designer.model.JsonHandler;
-import org.kireibpm.web.designer.model.widget.Widget;
+import org.bonitasoft.web.designer.common.export.Zipper;
+import org.kireibpm.web.designer.controller.export.properties.FragmentPropertiesBuilder;
+import org.kireibpm.web.designer.model.fragment.Fragment;
 
-public class WidgetExporter extends Exporter<Widget> {
+public class FragmentPropertiesExportStep implements ExportStep<Fragment> {
 
-    @SafeVarargs
-    public WidgetExporter(JsonHandler jsonHandler, WidgetService service, ExportStep<Widget>... exportSteps) {
-        super(jsonHandler, service, exportSteps);
+    private final FragmentPropertiesBuilder fragmentPropertiesBuilder;
+
+    public FragmentPropertiesExportStep(FragmentPropertiesBuilder fragmentPropertiesBuilder) {
+        this.fragmentPropertiesBuilder = fragmentPropertiesBuilder;
     }
 
     @Override
-    protected String getComponentType() {
-        return "widget";
+    public void execute(Zipper zipper, Fragment artifact) throws IOException {
+        byte[] pageProperties = fragmentPropertiesBuilder.build(artifact);
+        zipper.addToZip(pageProperties, "fragment.properties");
     }
 }

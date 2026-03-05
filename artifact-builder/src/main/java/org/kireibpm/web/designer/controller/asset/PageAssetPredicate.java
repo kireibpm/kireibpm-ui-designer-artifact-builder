@@ -14,25 +14,21 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.export.properties;
+package org.kireibpm.web.designer.controller.asset;
+
+import static org.apache.commons.lang3.StringUtils.isBlank;
 
 import java.util.function.Predicate;
 
-import org.kireibpm.web.designer.model.page.Component;
-import org.kireibpm.web.designer.model.page.PropertyValue;
+import org.kireibpm.web.designer.model.asset.Asset;
 
-public class ConstantPropertyValuePredicate implements Predicate<Component> {
-
-    private final PropertyValue propertyValue;
-
-    public ConstantPropertyValuePredicate(Object value) {
-        propertyValue = new PropertyValue();
-        propertyValue.setType("constant");
-        propertyValue.setValue(value);
-    }
+/**
+ * Predicate that return only page assets (i.e. not widget assets)
+ */
+public class PageAssetPredicate implements Predicate<Asset> {
 
     @Override
-    public boolean test(Component component) {
-        return component != null && component.getPropertyValues().containsValue(propertyValue);
+    public boolean test(Asset asset) {
+        return asset != null && isBlank(asset.getComponentId());
     }
 }

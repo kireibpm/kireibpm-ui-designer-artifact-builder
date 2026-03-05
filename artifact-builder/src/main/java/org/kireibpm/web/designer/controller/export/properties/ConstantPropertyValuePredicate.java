@@ -14,22 +14,25 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.export;
+package org.kireibpm.web.designer.controller.export.properties;
 
-import org.bonitasoft.web.designer.common.export.ExportStep;
-import org.bonitasoft.web.designer.service.PageService;
-import org.kireibpm.web.designer.model.JsonHandler;
-import org.kireibpm.web.designer.model.page.Page;
+import java.util.function.Predicate;
 
-public class PageExporter extends Exporter<Page> {
+import org.kireibpm.web.designer.model.page.Component;
+import org.kireibpm.web.designer.model.page.PropertyValue;
 
-    @SafeVarargs
-    public PageExporter(JsonHandler jsonHandler, PageService pageService, ExportStep<Page>... exportSteps) {
-        super(jsonHandler, pageService, exportSteps);
+public class ConstantPropertyValuePredicate implements Predicate<Component> {
+
+    private final PropertyValue propertyValue;
+
+    public ConstantPropertyValuePredicate(Object value) {
+        propertyValue = new PropertyValue();
+        propertyValue.setType("constant");
+        propertyValue.setValue(value);
     }
 
     @Override
-    protected String getComponentType() {
-        return "page";
+    public boolean test(Component component) {
+        return component != null && component.getPropertyValues().containsValue(propertyValue);
     }
 }

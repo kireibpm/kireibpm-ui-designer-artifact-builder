@@ -23,8 +23,8 @@ import java.nio.file.Path;
 
 import org.bonitasoft.web.designer.common.repository.Repository;
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.controller.asset.AssetService;
-import org.bonitasoft.web.designer.controller.asset.AssetService.OrderType;
+import org.kireibpm.web.designer.controller.asset.AssetService;
+import org.kireibpm.web.designer.controller.asset.AssetService.OrderType;
 import org.kireibpm.web.designer.model.Assetable;
 import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.asset.Asset;

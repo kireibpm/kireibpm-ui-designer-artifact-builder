@@ -19,7 +19,7 @@ package org.bonitasoft.web.designer.service;
 import java.io.IOException;
 import java.nio.file.Path;
 
-import org.bonitasoft.web.designer.controller.asset.AssetService.OrderType;
+import org.kireibpm.web.designer.controller.asset.AssetService.OrderType;
 import org.kireibpm.web.designer.model.Assetable;
 import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.asset.Asset;

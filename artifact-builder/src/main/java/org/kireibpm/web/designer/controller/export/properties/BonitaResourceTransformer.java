@@ -14,11 +14,24 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.export;
+package org.kireibpm.web.designer.controller.export.properties;
 
-public class ExportException extends RuntimeException {
+import java.util.function.Function;
 
-    public ExportException(String message, Throwable e) {
-        super(message, e);
+import org.kireibpm.web.designer.model.data.Variable;
+
+public class BonitaResourceTransformer implements Function<Variable, String> {
+
+    private final ResourceURLFunction resourceURLFunction;
+
+    public BonitaResourceTransformer(String bonitaResourceRegex) {
+        this.resourceURLFunction = new ResourceURLFunction(bonitaResourceRegex);
+    }
+
+    @Override
+    public String apply(Variable variable) {
+        String variableValue = (variable != null && variable.getValue() != null && !variable.getValue().isEmpty())
+                ? variable.getValue().get(0) : "";
+        return resourceURLFunction.apply(variableValue);
     }
 }

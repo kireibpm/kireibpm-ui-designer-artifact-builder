@@ -23,7 +23,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.Optional;
 
 import org.apache.commons.io.IOUtils;
-import org.bonitasoft.web.designer.controller.asset.AssetService;
+import org.kireibpm.web.designer.controller.asset.AssetService;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.kireibpm.web.designer.model.page.Page;
 import org.slf4j.Logger;

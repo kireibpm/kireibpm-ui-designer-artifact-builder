@@ -22,10 +22,10 @@ import static org.kireibpm.web.designer.model.asset.AssetType.CSS;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.web.designer.controller.asset.AssetService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.controller.asset.AssetService;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.page.Page;
 import org.mockito.InjectMocks;

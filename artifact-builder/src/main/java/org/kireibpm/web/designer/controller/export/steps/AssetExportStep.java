@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.export.steps;
+package org.kireibpm.web.designer.controller.export.steps;
 
 import static org.bonitasoft.web.designer.common.export.Zipper.ALL_DIRECTORIES;
 import static org.bonitasoft.web.designer.common.export.Zipper.ALL_FILES;

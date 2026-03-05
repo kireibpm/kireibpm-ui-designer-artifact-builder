@@ -27,7 +27,7 @@ import java.nio.file.Path;
 import java.util.Optional;
 
 import org.bonitasoft.web.designer.ArtifactBuilderException;
-import org.bonitasoft.web.designer.controller.asset.AssetService;
+import org.kireibpm.web.designer.controller.asset.AssetService;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.kireibpm.web.designer.model.page.Page;

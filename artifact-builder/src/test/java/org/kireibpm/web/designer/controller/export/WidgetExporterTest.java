@@ -31,8 +31,6 @@ import java.io.IOException;
 import java.nio.file.Path;
 
 import org.bonitasoft.web.designer.common.export.ExportStep;
-import org.bonitasoft.web.designer.controller.export.ExportException;
-import org.bonitasoft.web.designer.controller.export.WidgetExporter;
 import org.bonitasoft.web.designer.controller.utils.Unzipper;
 import org.bonitasoft.web.designer.service.WidgetService;
 import org.junit.jupiter.api.BeforeEach;
