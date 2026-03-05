@@ -25,9 +25,9 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Path;
 
 import org.bonitasoft.web.angularjs.rendering.TemplateEngine;
-import org.bonitasoft.web.designer.common.livebuild.AbstractLiveFileBuilder;
-import org.bonitasoft.web.designer.common.livebuild.Watcher;
 import org.bonitasoft.web.designer.common.repository.WidgetFileBasedLoader;
+import org.kireibpm.web.designer.common.livebuild.AbstractLiveFileBuilder;
+import org.kireibpm.web.designer.common.livebuild.Watcher;
 
 public class WidgetDirectiveBuilder extends AbstractLiveFileBuilder {
 

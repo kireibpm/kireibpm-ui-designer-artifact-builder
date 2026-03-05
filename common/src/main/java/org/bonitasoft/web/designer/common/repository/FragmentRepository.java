@@ -24,8 +24,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-import org.bonitasoft.web.designer.common.livebuild.Watcher;
 import org.bonitasoft.web.designer.repository.BeanValidator;
+import org.kireibpm.web.designer.common.livebuild.Watcher;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 
 public class FragmentRepository extends AbstractRepository<Fragment> implements WidgetContainerRepository<Fragment> {

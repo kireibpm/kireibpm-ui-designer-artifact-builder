@@ -18,7 +18,6 @@ package org.bonitasoft.web.designer;
 
 import java.util.List;
 
-import org.bonitasoft.web.designer.common.livebuild.Watcher;
 import org.bonitasoft.web.designer.common.repository.AssetRepository;
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.repository.PageRepository;
@@ -29,6 +28,7 @@ import org.bonitasoft.web.designer.migration.Migration;
 import org.bonitasoft.web.designer.service.FragmentService;
 import org.bonitasoft.web.designer.service.PageService;
 import org.bonitasoft.web.designer.service.WidgetService;
+import org.kireibpm.web.designer.common.livebuild.Watcher;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.widget.Widget;

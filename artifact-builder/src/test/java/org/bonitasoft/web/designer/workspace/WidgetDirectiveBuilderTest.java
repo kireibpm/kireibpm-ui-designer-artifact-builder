@@ -28,8 +28,6 @@ import java.nio.file.Path;
 
 import org.bonitasoft.web.angularjs.rendering.TemplateEngine;
 import org.bonitasoft.web.angularjs.workspace.WidgetDirectiveBuilder;
-import org.bonitasoft.web.designer.common.livebuild.PathListener;
-import org.bonitasoft.web.designer.common.livebuild.Watcher;
 import org.bonitasoft.web.designer.common.repository.WidgetFileBasedLoader;
 import org.bonitasoft.web.designer.common.repository.WidgetFileBasedPersister;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
@@ -38,6 +36,8 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.common.livebuild.PathListener;
+import org.kireibpm.web.designer.common.livebuild.Watcher;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.widget.Widget;

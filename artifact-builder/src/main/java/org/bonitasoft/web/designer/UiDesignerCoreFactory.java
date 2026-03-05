@@ -24,8 +24,6 @@ import javax.validation.Validation;
 
 import org.apache.commons.io.monitor.FileAlterationMonitor;
 import org.bonitasoft.web.angularjs.GeneratorProperties;
-import org.bonitasoft.web.designer.common.livebuild.ObserverFactory;
-import org.bonitasoft.web.designer.common.livebuild.Watcher;
 import org.bonitasoft.web.designer.common.repository.*;
 import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
 import org.bonitasoft.web.designer.common.visitor.FragmentIdVisitor;
@@ -38,6 +36,8 @@ import org.bonitasoft.web.designer.migration.page.*;
 import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.bonitasoft.web.designer.service.*;
 import org.bonitasoft.web.designer.visitor.*;
+import org.kireibpm.web.designer.common.livebuild.ObserverFactory;
+import org.kireibpm.web.designer.common.livebuild.Watcher;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.page.Page;

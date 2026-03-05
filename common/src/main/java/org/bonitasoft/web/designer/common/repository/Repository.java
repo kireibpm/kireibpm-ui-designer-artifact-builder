@@ -23,7 +23,7 @@ import java.nio.file.Path;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.web.designer.common.livebuild.PathListener;
+import org.kireibpm.web.designer.common.livebuild.PathListener;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
 import org.kireibpm.web.designer.model.HasUUID;

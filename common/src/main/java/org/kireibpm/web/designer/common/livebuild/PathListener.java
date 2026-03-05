@@ -14,22 +14,12 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.common.livebuild;
+package org.kireibpm.web.designer.common.livebuild;
 
 import java.nio.file.Path;
-import java.util.HashSet;
-import java.util.Set;
 
-class PathListenerStub implements PathListener {
+public interface PathListener {
 
-    final Set<Path> changed = new HashSet<>();
+    void onChange(Path path) throws Exception;
 
-    @Override
-    public void onChange(Path path) throws Exception {
-        changed.add(path);
-    }
-
-    public Set<Path> getChanged() {
-        return changed;
-    }
 }
