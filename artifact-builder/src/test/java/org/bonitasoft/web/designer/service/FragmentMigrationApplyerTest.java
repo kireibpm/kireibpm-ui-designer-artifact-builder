@@ -16,8 +16,8 @@
  */
 package org.bonitasoft.web.designer.service;
 
-import static org.bonitasoft.web.designer.builder.FragmentBuilder.aFragment;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.kireibpm.web.designer.builder.FragmentBuilder.aFragment;
 import static org.mockito.Mockito.lenient;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;

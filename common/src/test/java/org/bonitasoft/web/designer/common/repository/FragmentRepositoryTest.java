@@ -31,7 +31,6 @@ import java.util.List;
 import javax.validation.Validation;
 
 import org.assertj.core.api.Assertions;
-import org.bonitasoft.web.designer.builder.FragmentBuilder;
 import org.bonitasoft.web.designer.common.livebuild.Watcher;
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
@@ -39,6 +38,7 @@ import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.builder.FragmentBuilder;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.exception.ConstraintValidationException;

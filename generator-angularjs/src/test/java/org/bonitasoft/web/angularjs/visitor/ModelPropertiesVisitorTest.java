@@ -18,13 +18,13 @@ package org.bonitasoft.web.angularjs.visitor;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.entry;
-import static org.bonitasoft.web.designer.builder.ContainerBuilder.aContainer;
-import static org.bonitasoft.web.designer.builder.FragmentBuilder.aFragment;
-import static org.bonitasoft.web.designer.builder.FragmentElementBuilder.aFragmentElement;
-import static org.bonitasoft.web.designer.builder.ModalContainerBuilder.aModalContainer;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
-import static org.bonitasoft.web.designer.builder.PropertyValueBuilder.aPropertyValue;
-import static org.bonitasoft.web.designer.builder.VariableBuilder.aConstantVariable;
+import static org.kireibpm.web.designer.builder.ContainerBuilder.aContainer;
+import static org.kireibpm.web.designer.builder.FragmentBuilder.aFragment;
+import static org.kireibpm.web.designer.builder.FragmentElementBuilder.aFragmentElement;
+import static org.kireibpm.web.designer.builder.ModalContainerBuilder.aModalContainer;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.PropertyValueBuilder.aPropertyValue;
+import static org.kireibpm.web.designer.builder.VariableBuilder.aConstantVariable;
 import static org.mockito.Mockito.when;
 
 import java.util.HashMap;
@@ -32,10 +32,10 @@ import java.util.Map;
 import java.util.TreeMap;
 
 import org.bonitasoft.web.angularjs.rendering.TemplateEngine;
-import org.bonitasoft.web.designer.builder.FragmentBuilder;
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.builder.FragmentBuilder;
 import org.kireibpm.web.designer.model.ParameterType;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.page.FragmentElement;

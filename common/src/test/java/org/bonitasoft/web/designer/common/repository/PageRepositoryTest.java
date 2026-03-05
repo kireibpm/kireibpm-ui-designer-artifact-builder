@@ -19,8 +19,8 @@ package org.bonitasoft.web.designer.common.repository;
 import static java.nio.file.Files.createDirectory;
 import static java.nio.file.Files.exists;
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.ComponentBuilder.aComponent;
 import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.kireibpm.web.designer.builder.ComponentBuilder.aComponent;
 import static org.mockito.Mockito.doThrow;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.when;
@@ -37,7 +37,6 @@ import java.util.Map;
 
 import javax.validation.Validation;
 
-import org.bonitasoft.web.designer.builder.PageBuilder;
 import org.bonitasoft.web.designer.common.livebuild.Watcher;
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
@@ -46,6 +45,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.builder.PageBuilder;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.exception.ConstraintValidationException;

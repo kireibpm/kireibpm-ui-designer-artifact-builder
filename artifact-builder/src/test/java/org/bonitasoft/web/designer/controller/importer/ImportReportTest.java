@@ -18,10 +18,10 @@ package org.bonitasoft.web.designer.controller.importer;
 
 import static java.util.Arrays.asList;
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.AssetBuilder.anAsset;
-import static org.bonitasoft.web.designer.builder.FragmentBuilder.aFragment;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
-import static org.bonitasoft.web.designer.builder.WidgetBuilder.aWidget;
+import static org.kireibpm.web.designer.builder.AssetBuilder.anAsset;
+import static org.kireibpm.web.designer.builder.FragmentBuilder.aFragment;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.WidgetBuilder.aWidget;
 import static org.mockito.Mockito.when;
 
 import java.util.HashMap;

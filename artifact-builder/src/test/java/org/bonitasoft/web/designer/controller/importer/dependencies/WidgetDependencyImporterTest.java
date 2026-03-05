@@ -17,7 +17,7 @@
 package org.bonitasoft.web.designer.controller.importer.dependencies;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.WidgetBuilder.aWidget;
+import static org.kireibpm.web.designer.builder.WidgetBuilder.aWidget;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;

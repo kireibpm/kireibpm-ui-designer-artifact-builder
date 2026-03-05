@@ -17,13 +17,13 @@
 package org.bonitasoft.web.designer.visitor;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.ComponentBuilder.aComponent;
-import static org.bonitasoft.web.designer.builder.ContainerBuilder.aContainer;
-import static org.bonitasoft.web.designer.builder.FormContainerBuilder.aFormContainer;
-import static org.bonitasoft.web.designer.builder.ModalContainerBuilder.aModalContainer;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
-import static org.bonitasoft.web.designer.builder.TabContainerBuilder.aTabContainer;
-import static org.bonitasoft.web.designer.builder.TabsContainerBuilder.aTabsContainer;
+import static org.kireibpm.web.designer.builder.ComponentBuilder.aComponent;
+import static org.kireibpm.web.designer.builder.ContainerBuilder.aContainer;
+import static org.kireibpm.web.designer.builder.FormContainerBuilder.aFormContainer;
+import static org.kireibpm.web.designer.builder.ModalContainerBuilder.aModalContainer;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.TabContainerBuilder.aTabContainer;
+import static org.kireibpm.web.designer.builder.TabsContainerBuilder.aTabsContainer;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

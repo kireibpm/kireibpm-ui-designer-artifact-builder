@@ -22,8 +22,8 @@ import static java.nio.file.Files.write;
 import static org.apache.commons.io.FileUtils.deleteDirectory;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.catchThrowable;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
 import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 

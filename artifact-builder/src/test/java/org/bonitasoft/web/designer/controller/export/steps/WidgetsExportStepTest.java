@@ -16,9 +16,9 @@
  */
 package org.bonitasoft.web.designer.controller.export.steps;
 
-import static org.bonitasoft.web.designer.builder.ComponentBuilder.aComponent;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
-import static org.bonitasoft.web.designer.builder.WidgetBuilder.aWidget;
+import static org.kireibpm.web.designer.builder.ComponentBuilder.aComponent;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.WidgetBuilder.aWidget;
 import static org.mockito.Mockito.*;
 
 import java.io.OutputStream;

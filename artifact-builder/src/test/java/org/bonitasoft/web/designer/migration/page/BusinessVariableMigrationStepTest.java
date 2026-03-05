@@ -17,15 +17,15 @@
 package org.bonitasoft.web.designer.migration.page;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
 
 import java.util.Arrays;
 
-import org.bonitasoft.web.designer.builder.FragmentBuilder;
-import org.bonitasoft.web.designer.builder.VariableBuilder;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.builder.FragmentBuilder;
+import org.kireibpm.web.designer.builder.VariableBuilder;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.page.AbstractPage;
 import org.kireibpm.web.designer.model.page.Page;

@@ -17,14 +17,14 @@
 package org.bonitasoft.web.designer.migration.page;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
 
 import java.util.Arrays;
 
-import org.bonitasoft.web.designer.builder.DataBuilder;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.builder.DataBuilder;
 import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.page.Page;
 import org.mockito.junit.jupiter.MockitoExtension;

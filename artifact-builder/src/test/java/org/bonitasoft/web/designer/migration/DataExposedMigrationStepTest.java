@@ -20,10 +20,10 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 import java.util.List;
 
-import org.bonitasoft.web.designer.builder.FragmentBuilder;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.builder.FragmentBuilder;
 import org.kireibpm.web.designer.model.data.DataType;
 import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.fragment.Fragment;

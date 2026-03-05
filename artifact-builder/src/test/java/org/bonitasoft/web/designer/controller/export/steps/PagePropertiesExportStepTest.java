@@ -16,7 +16,7 @@
  */
 package org.bonitasoft.web.designer.controller.export.steps;
 
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 

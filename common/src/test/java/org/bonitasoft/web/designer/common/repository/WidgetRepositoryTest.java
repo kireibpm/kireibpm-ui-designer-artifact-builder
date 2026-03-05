@@ -22,9 +22,9 @@ import static java.nio.file.Files.createFile;
 import static java.nio.file.Files.write;
 import static java.util.Arrays.asList;
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.WidgetBuilder.aWidget;
 import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.kireibpm.web.designer.builder.WidgetBuilder.aWidget;
 import static org.mockito.Mockito.spy;
 
 import java.io.File;
@@ -42,8 +42,6 @@ import java.util.Set;
 
 import javax.validation.Validation;
 
-import org.bonitasoft.web.designer.builder.PropertyBuilder;
-import org.bonitasoft.web.designer.builder.WidgetBuilder;
 import org.bonitasoft.web.designer.common.livebuild.PathListener;
 import org.bonitasoft.web.designer.common.livebuild.Watcher;
 import org.bonitasoft.web.designer.common.repository.exception.NotAllowedException;
@@ -56,6 +54,8 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
+import org.kireibpm.web.designer.builder.PropertyBuilder;
+import org.kireibpm.web.designer.builder.WidgetBuilder;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.exception.ConstraintValidationException;

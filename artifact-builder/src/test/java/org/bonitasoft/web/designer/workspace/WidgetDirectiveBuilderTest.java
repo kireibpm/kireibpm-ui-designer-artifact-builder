@@ -18,7 +18,7 @@ package org.bonitasoft.web.designer.workspace;
 
 import static java.nio.file.Files.*;
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.WidgetBuilder.aWidget;
+import static org.kireibpm.web.designer.builder.WidgetBuilder.aWidget;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.*;
 

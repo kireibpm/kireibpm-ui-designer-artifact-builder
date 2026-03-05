@@ -24,11 +24,11 @@ import java.nio.file.Path;
 import java.nio.file.Paths;
 
 import org.bonitasoft.web.angularjs.rendering.DefaultHtmlGenerator;
-import org.bonitasoft.web.designer.builder.PageBuilder;
 import org.bonitasoft.web.designer.common.export.Zipper;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.builder.PageBuilder;
 import org.kireibpm.web.designer.model.page.Page;
 import org.mockito.ArgumentMatchers;
 import org.mockito.Mock;

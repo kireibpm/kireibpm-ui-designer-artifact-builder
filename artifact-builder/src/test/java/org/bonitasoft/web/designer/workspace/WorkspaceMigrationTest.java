@@ -17,7 +17,7 @@
 package org.bonitasoft.web.designer.workspace;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.UiDesignerPropertiesTestBuilder.aUiDesignerProperties;
+import static org.kireibpm.web.designer.builder.UiDesignerPropertiesTestBuilder.aUiDesignerProperties;
 
 import java.io.IOException;
 import java.nio.file.Files;

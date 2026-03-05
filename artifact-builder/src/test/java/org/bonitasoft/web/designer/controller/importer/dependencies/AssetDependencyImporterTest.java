@@ -26,12 +26,12 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-import org.bonitasoft.web.designer.builder.AssetBuilder;
-import org.bonitasoft.web.designer.builder.PageBuilder;
 import org.bonitasoft.web.designer.common.repository.AssetRepository;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.builder.AssetBuilder;
+import org.kireibpm.web.designer.builder.PageBuilder;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.asset.AssetType;
 import org.kireibpm.web.designer.model.page.Page;

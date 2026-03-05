@@ -18,10 +18,10 @@ package org.bonitasoft.web.designer.controller.importer;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.failBecauseExceptionWasNotThrown;
-import static org.bonitasoft.web.designer.builder.ImportReportBuilder.anImportReportFor;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
 import static org.bonitasoft.web.designer.controller.importer.report.ImportReport.Status.IMPORTED;
 import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.kireibpm.web.designer.builder.ImportReportBuilder.anImportReportFor;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
 import static org.mockito.Mockito.*;
 
 import java.nio.file.Files;
@@ -29,7 +29,6 @@ import java.nio.file.Path;
 
 import org.bonitasoft.web.designer.ArtifactBuilder;
 import org.bonitasoft.web.designer.DefaultArtifactBuilder;
-import org.bonitasoft.web.designer.builder.WidgetBuilder;
 import org.bonitasoft.web.designer.common.generator.rendering.HtmlGenerator;
 import org.bonitasoft.web.designer.controller.export.FragmentExporter;
 import org.bonitasoft.web.designer.controller.export.PageExporter;
@@ -43,6 +42,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.builder.WidgetBuilder;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 

@@ -20,8 +20,8 @@ import static java.lang.String.format;
 import static org.apache.commons.io.FileUtils.deleteQuietly;
 import static org.apache.commons.io.FileUtils.writeByteArrayToFile;
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.FragmentBuilder.aFragment;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.FragmentBuilder.aFragment;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
 import static org.mockito.Mockito.lenient;
 
 import java.io.File;

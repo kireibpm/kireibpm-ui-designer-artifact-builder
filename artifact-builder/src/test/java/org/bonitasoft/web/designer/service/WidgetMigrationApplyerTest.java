@@ -23,11 +23,11 @@ import static org.mockito.Mockito.when;
 import java.util.Collections;
 import java.util.Optional;
 
-import org.bonitasoft.web.designer.builder.WidgetBuilder;
 import org.bonitasoft.web.designer.migration.Migration;
 import org.bonitasoft.web.designer.migration.MigrationStep;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.builder.WidgetBuilder;
 import org.kireibpm.web.designer.model.migrationReport.MigrationResult;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStatus;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;

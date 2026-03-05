@@ -19,9 +19,9 @@ package org.bonitasoft.web.angularjs.rendering;
 import static java.nio.file.Files.*;
 import static java.util.Arrays.asList;
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.ContainerBuilder.aContainer;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
-import static org.bonitasoft.web.designer.builder.WidgetBuilder.aWidget;
+import static org.kireibpm.web.designer.builder.ContainerBuilder.aContainer;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.WidgetBuilder.aWidget;
 import static org.mockito.Mockito.when;
 
 import java.io.IOException;

@@ -16,7 +16,7 @@
  */
 package org.bonitasoft.web.designer.migration;
 
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
 

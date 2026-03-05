@@ -17,19 +17,19 @@
 package org.bonitasoft.web.designer.migration.page;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.ComponentBuilder.aComponent;
-import static org.bonitasoft.web.designer.builder.FragmentBuilder.aFragment;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
-import static org.bonitasoft.web.designer.builder.RowBuilder.aRow;
+import static org.kireibpm.web.designer.builder.ComponentBuilder.aComponent;
+import static org.kireibpm.web.designer.builder.FragmentBuilder.aFragment;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.RowBuilder.aRow;
 
 import java.util.Map;
 
-import org.bonitasoft.web.designer.builder.RowBuilder;
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.visitor.ComponentVisitor;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.builder.RowBuilder;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.page.AbstractPage;
 import org.kireibpm.web.designer.model.page.Element;

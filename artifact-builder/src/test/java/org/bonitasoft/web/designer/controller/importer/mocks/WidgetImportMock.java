@@ -18,7 +18,7 @@ package org.bonitasoft.web.designer.controller.importer.mocks;
 
 import static java.util.Arrays.asList;
 import static java.util.Arrays.stream;
-import static org.bonitasoft.web.designer.builder.WidgetBuilder.aWidget;
+import static org.kireibpm.web.designer.builder.WidgetBuilder.aWidget;
 import static org.mockito.Mockito.when;
 
 import java.io.IOException;
@@ -28,8 +28,8 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.web.designer.builder.WidgetBuilder;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
+import org.kireibpm.web.designer.builder.WidgetBuilder;
 import org.kireibpm.web.designer.model.widget.Widget;
 
 public class WidgetImportMock {

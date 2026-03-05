@@ -17,30 +17,30 @@
 package org.bonitasoft.web.designer.visitor;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.AssetBuilder.anAsset;
-import static org.bonitasoft.web.designer.builder.ComponentBuilder.aComponent;
-import static org.bonitasoft.web.designer.builder.ContainerBuilder.aContainer;
-import static org.bonitasoft.web.designer.builder.FormContainerBuilder.aFormContainer;
-import static org.bonitasoft.web.designer.builder.FragmentBuilder.aFragment;
-import static org.bonitasoft.web.designer.builder.FragmentElementBuilder.aFragmentElement;
-import static org.bonitasoft.web.designer.builder.ModalContainerBuilder.aModalContainer;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
-import static org.bonitasoft.web.designer.builder.TabContainerBuilder.aTabContainer;
-import static org.bonitasoft.web.designer.builder.TabsContainerBuilder.aTabsContainer;
-import static org.bonitasoft.web.designer.builder.WidgetBuilder.aWidget;
+import static org.kireibpm.web.designer.builder.AssetBuilder.anAsset;
+import static org.kireibpm.web.designer.builder.ComponentBuilder.aComponent;
+import static org.kireibpm.web.designer.builder.ContainerBuilder.aContainer;
+import static org.kireibpm.web.designer.builder.FormContainerBuilder.aFormContainer;
+import static org.kireibpm.web.designer.builder.FragmentBuilder.aFragment;
+import static org.kireibpm.web.designer.builder.FragmentElementBuilder.aFragmentElement;
+import static org.kireibpm.web.designer.builder.ModalContainerBuilder.aModalContainer;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.TabContainerBuilder.aTabContainer;
+import static org.kireibpm.web.designer.builder.TabsContainerBuilder.aTabsContainer;
+import static org.kireibpm.web.designer.builder.WidgetBuilder.aWidget;
 import static org.mockito.Mockito.lenient;
 import static org.mockito.Mockito.when;
 
 import java.util.Set;
 import java.util.UUID;
 
-import org.bonitasoft.web.designer.builder.AssetBuilder;
-import org.bonitasoft.web.designer.builder.WidgetBuilder;
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.builder.AssetBuilder;
+import org.kireibpm.web.designer.builder.WidgetBuilder;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.asset.AssetType;
 import org.kireibpm.web.designer.model.fragment.Fragment;

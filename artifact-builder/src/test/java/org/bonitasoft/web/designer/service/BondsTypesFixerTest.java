@@ -18,9 +18,9 @@ package org.bonitasoft.web.designer.service;
 
 import static java.util.Collections.singletonList;
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.ComponentBuilder.aComponent;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
-import static org.bonitasoft.web.designer.builder.PropertyBuilder.aProperty;
+import static org.kireibpm.web.designer.builder.ComponentBuilder.aComponent;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.PropertyBuilder.aProperty;
 import static org.kireibpm.web.designer.model.widget.BondType.INTERPOLATION;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;

@@ -17,8 +17,8 @@
 package org.bonitasoft.web.designer.controller.export.steps;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.FragmentBuilder.aFragment;
 import static org.bonitasoft.web.designer.common.export.Zipper.ALL_FILES;
+import static org.kireibpm.web.designer.builder.FragmentBuilder.aFragment;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.*;
 

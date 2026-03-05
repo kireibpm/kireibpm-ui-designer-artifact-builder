@@ -16,7 +16,7 @@
  */
 package org.bonitasoft.web.designer.controller.importer.mocks;
 
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.lenient;
@@ -25,8 +25,8 @@ import java.io.IOException;
 import java.nio.file.Path;
 import java.time.Instant;
 
-import org.bonitasoft.web.designer.builder.PageBuilder;
 import org.bonitasoft.web.designer.common.repository.PageRepository;
+import org.kireibpm.web.designer.builder.PageBuilder;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.kireibpm.web.designer.model.page.Page;

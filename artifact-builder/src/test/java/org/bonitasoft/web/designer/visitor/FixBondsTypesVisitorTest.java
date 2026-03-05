@@ -18,12 +18,12 @@ package org.bonitasoft.web.designer.visitor;
 
 import static java.util.Arrays.asList;
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.ComponentBuilder.aComponent;
-import static org.bonitasoft.web.designer.builder.ContainerBuilder.aContainer;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
-import static org.bonitasoft.web.designer.builder.PropertyBuilder.aProperty;
-import static org.bonitasoft.web.designer.builder.TabContainerBuilder.aTabContainer;
-import static org.bonitasoft.web.designer.builder.TabsContainerBuilder.aTabsContainer;
+import static org.kireibpm.web.designer.builder.ComponentBuilder.aComponent;
+import static org.kireibpm.web.designer.builder.ContainerBuilder.aContainer;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.PropertyBuilder.aProperty;
+import static org.kireibpm.web.designer.builder.TabContainerBuilder.aTabContainer;
+import static org.kireibpm.web.designer.builder.TabsContainerBuilder.aTabsContainer;
 
 import org.junit.jupiter.api.Test;
 import org.kireibpm.web.designer.model.page.Component;

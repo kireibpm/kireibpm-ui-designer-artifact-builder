@@ -16,8 +16,8 @@
  */
 package org.bonitasoft.web.designer.migration;
 
-import static org.bonitasoft.web.designer.builder.AssetBuilder.anAsset;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.AssetBuilder.anAsset;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
 import static org.kireibpm.web.designer.model.asset.AssetType.CSS;
 import static org.mockito.Mockito.*;
 
