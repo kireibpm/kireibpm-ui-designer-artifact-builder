@@ -18,7 +18,7 @@ package org.kireibpm.web.designer.model;
 
 import java.util.List;
 
-import org.bonitasoft.web.designer.model.page.Element;
+import org.kireibpm.web.designer.model.page.Element;
 
 public interface ElementContainer {
 

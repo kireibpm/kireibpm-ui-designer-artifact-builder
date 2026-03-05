@@ -30,6 +30,7 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.page.Container;
+import org.kireibpm.web.designer.model.page.Element;
 import org.kireibpm.web.designer.model.page.FormContainer;
 import org.kireibpm.web.designer.model.page.FragmentElement;
 import org.kireibpm.web.designer.model.page.ModalContainer;

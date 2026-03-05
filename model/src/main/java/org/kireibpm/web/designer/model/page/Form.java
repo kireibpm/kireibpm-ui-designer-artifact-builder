@@ -18,7 +18,6 @@ package org.kireibpm.web.designer.model.page;
 
 import java.util.Collections;
 
-import org.bonitasoft.web.designer.model.page.Element;
 import org.bonitasoft.web.designer.model.page.Page;
 
 public class Form extends Page {

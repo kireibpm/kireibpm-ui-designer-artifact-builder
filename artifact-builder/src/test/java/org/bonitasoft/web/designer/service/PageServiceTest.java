@@ -48,7 +48,6 @@ import org.bonitasoft.web.designer.common.repository.exception.RepositoryExcepti
 import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
 import org.bonitasoft.web.designer.controller.asset.AssetService;
-import org.bonitasoft.web.designer.model.page.Element;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.service.exception.IncompatibleException;
 import org.bonitasoft.web.designer.visitor.ComponentVisitor;
@@ -67,6 +66,7 @@ import org.kireibpm.web.designer.model.migrationReport.MigrationResult;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStatus;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.kireibpm.web.designer.model.page.Component;
+import org.kireibpm.web.designer.model.page.Element;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.mockito.junit.jupiter.MockitoSettings;

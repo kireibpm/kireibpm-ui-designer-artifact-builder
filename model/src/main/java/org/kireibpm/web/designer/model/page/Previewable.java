@@ -20,7 +20,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-import org.bonitasoft.web.designer.model.page.Element;
 import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.exception.NotFoundException;
 

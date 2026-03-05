@@ -16,7 +16,7 @@
  */
 package org.bonitasoft.web.designer.builder;
 
-import org.bonitasoft.web.designer.model.page.Element;
+import org.kireibpm.web.designer.model.page.Element;
 import org.kireibpm.web.designer.model.page.PropertyValue;
 
 public abstract class ElementBuilder<E extends Element> {

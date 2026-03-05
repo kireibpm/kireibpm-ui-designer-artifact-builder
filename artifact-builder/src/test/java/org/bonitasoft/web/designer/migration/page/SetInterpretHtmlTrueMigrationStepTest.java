@@ -26,7 +26,6 @@ import java.util.Map;
 
 import org.bonitasoft.web.designer.builder.RowBuilder;
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
-import org.bonitasoft.web.designer.model.page.Element;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.visitor.ComponentVisitor;
 import org.junit.jupiter.api.BeforeEach;
@@ -34,6 +33,7 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.designer.model.fragment.Fragment;
 import org.kireibpm.web.designer.model.page.AbstractPage;
+import org.kireibpm.web.designer.model.page.Element;
 import org.kireibpm.web.designer.model.page.PropertyValue;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;

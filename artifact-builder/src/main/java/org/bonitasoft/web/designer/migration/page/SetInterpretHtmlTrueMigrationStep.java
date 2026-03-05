@@ -20,12 +20,12 @@ import java.util.Arrays;
 import java.util.Optional;
 
 import org.bonitasoft.web.designer.migration.AbstractMigrationStep;
-import org.bonitasoft.web.designer.model.page.Element;
 import org.bonitasoft.web.designer.visitor.AnyLocalContainerVisitor;
 import org.bonitasoft.web.designer.visitor.ComponentVisitor;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.kireibpm.web.designer.model.page.AbstractPage;
 import org.kireibpm.web.designer.model.page.Component;
+import org.kireibpm.web.designer.model.page.Element;
 import org.kireibpm.web.designer.model.page.PropertyValue;
 import org.kireibpm.web.designer.model.page.TabContainer;
 import org.kireibpm.web.designer.model.widget.BondType;
