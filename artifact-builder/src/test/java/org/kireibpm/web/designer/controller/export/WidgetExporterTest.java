@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.export;
+package org.kireibpm.web.designer.controller.export;
 
 import static java.lang.String.format;
 import static java.nio.file.Files.readString;
@@ -31,6 +31,8 @@ import java.io.IOException;
 import java.nio.file.Path;
 
 import org.bonitasoft.web.designer.common.export.ExportStep;
+import org.bonitasoft.web.designer.controller.export.ExportException;
+import org.bonitasoft.web.designer.controller.export.WidgetExporter;
 import org.bonitasoft.web.designer.controller.utils.Unzipper;
 import org.bonitasoft.web.designer.service.WidgetService;
 import org.junit.jupiter.api.BeforeEach;

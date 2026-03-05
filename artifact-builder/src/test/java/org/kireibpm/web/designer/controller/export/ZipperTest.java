@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.export;
+package org.kireibpm.web.designer.controller.export;
 
 import static java.nio.file.Paths.get;
 import static java.util.Collections.singleton;
@@ -42,6 +42,7 @@ import java.util.zip.ZipInputStream;
 import org.apache.commons.io.FileUtils;
 import org.bonitasoft.web.angularjs.export.IncludeChildDirectoryPredicate;
 import org.bonitasoft.web.designer.common.export.Zipper;
+import org.bonitasoft.web.designer.controller.export.ExcludeDescriptorFilePredicate;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
