@@ -51,6 +51,7 @@ import org.kireibpm.web.designer.model.migrationReport.MigrationResult;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStatus;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.kireibpm.web.designer.model.page.AbstractPage;
+import org.kireibpm.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.page.FragmentElement;
 import org.kireibpm.web.designer.model.page.Previewable;
 import org.kireibpm.web.designer.model.page.WebResource;

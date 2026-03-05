@@ -25,8 +25,8 @@ import static org.bonitasoft.web.designer.builder.PropertyBuilder.aProperty;
 import static org.bonitasoft.web.designer.builder.TabContainerBuilder.aTabContainer;
 import static org.bonitasoft.web.designer.builder.TabsContainerBuilder.aTabsContainer;
 
-import org.bonitasoft.web.designer.model.page.Component;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.widget.BondType;
 
 class FixBondsTypesVisitorTest {

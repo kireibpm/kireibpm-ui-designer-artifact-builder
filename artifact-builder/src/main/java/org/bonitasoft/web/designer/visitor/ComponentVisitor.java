@@ -23,7 +23,7 @@ import java.util.stream.Collectors;
 
 import org.bonitasoft.web.designer.StreamUtils;
 import org.bonitasoft.web.designer.common.repository.FragmentRepository;
-import org.bonitasoft.web.designer.model.page.Component;
+import org.kireibpm.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.page.Container;
 import org.kireibpm.web.designer.model.page.FormContainer;
 import org.kireibpm.web.designer.model.page.FragmentElement;

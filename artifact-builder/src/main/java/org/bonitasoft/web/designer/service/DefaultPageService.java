@@ -29,7 +29,6 @@ import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
 import org.bonitasoft.web.designer.controller.asset.AssetService;
 import org.bonitasoft.web.designer.controller.asset.PageAssetPredicate;
-import org.bonitasoft.web.designer.model.page.Component;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.service.exception.IncompatibleException;
 import org.bonitasoft.web.designer.visitor.ComponentVisitor;
@@ -38,6 +37,7 @@ import org.kireibpm.web.designer.model.ArtifactStatusReport;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.migrationReport.MigrationResult;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStatus;
+import org.kireibpm.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.page.WebResource;
 
 import lombok.extern.slf4j.Slf4j;

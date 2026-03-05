@@ -18,7 +18,7 @@ package org.bonitasoft.web.designer.controller.export.properties;
 
 import java.util.function.Predicate;
 
-import org.bonitasoft.web.designer.model.page.Component;
+import org.kireibpm.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.page.PropertyValue;
 
 public class ConstantPropertyValuePredicate implements Predicate<Component> {

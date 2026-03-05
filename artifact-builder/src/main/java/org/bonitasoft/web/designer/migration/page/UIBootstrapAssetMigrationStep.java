@@ -28,11 +28,11 @@ import org.bonitasoft.web.designer.ArtifactBuilderException;
 import org.bonitasoft.web.designer.common.repository.WidgetRepository;
 import org.bonitasoft.web.designer.controller.asset.AssetService;
 import org.bonitasoft.web.designer.migration.AbstractMigrationStep;
-import org.bonitasoft.web.designer.model.page.Component;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.visitor.ComponentVisitor;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
+import org.kireibpm.web.designer.model.page.Component;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

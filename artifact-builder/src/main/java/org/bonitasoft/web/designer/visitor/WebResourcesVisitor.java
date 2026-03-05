@@ -36,9 +36,9 @@ import org.bonitasoft.web.designer.controller.export.properties.BonitaBusinessDa
 import org.bonitasoft.web.designer.controller.export.properties.BonitaResourceTransformer;
 import org.bonitasoft.web.designer.controller.export.properties.BonitaVariableResourcePredicate;
 import org.bonitasoft.web.designer.controller.export.properties.ResourceURLFunction;
-import org.bonitasoft.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.ParameterType;
 import org.kireibpm.web.designer.model.data.Variable;
+import org.kireibpm.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.page.Container;
 import org.kireibpm.web.designer.model.page.FormContainer;
 import org.kireibpm.web.designer.model.page.FragmentElement;

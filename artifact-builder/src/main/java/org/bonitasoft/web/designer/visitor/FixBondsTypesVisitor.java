@@ -22,7 +22,7 @@ import static org.kireibpm.web.designer.model.widget.BondType.EXPRESSION;
 import java.util.Collection;
 import java.util.List;
 
-import org.bonitasoft.web.designer.model.page.Component;
+import org.kireibpm.web.designer.model.page.Component;
 import org.kireibpm.web.designer.model.page.Container;
 import org.kireibpm.web.designer.model.page.FormContainer;
 import org.kireibpm.web.designer.model.page.FragmentElement;
