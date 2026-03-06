@@ -18,7 +18,7 @@ package org.kireibpm.web.designer.config;
 
 import java.nio.file.Path;
 
-import org.bonitasoft.web.designer.Version;
+import org.kireibpm.web.designer.Version;
 
 public class UiDesignerPropertiesBuilder {
 

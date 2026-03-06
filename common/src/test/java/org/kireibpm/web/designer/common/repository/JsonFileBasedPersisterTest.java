@@ -31,11 +31,11 @@ import java.util.concurrent.TimeUnit;
 
 import org.awaitility.Awaitility;
 import org.awaitility.core.ThrowingRunnable;
-import org.bonitasoft.web.designer.SimpleDesignerArtifact;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.SimpleDesignerArtifact;
 import org.kireibpm.web.designer.builder.PageBuilder;
 import org.kireibpm.web.designer.builder.SimpleObjectBuilder;
 import org.kireibpm.web.designer.model.JsonHandler;

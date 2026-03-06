@@ -16,7 +16,7 @@
  */
 package org.kireibpm.web.designer.builder;
 
-import org.bonitasoft.web.designer.SimpleDesignerArtifact;
+import org.kireibpm.web.designer.SimpleDesignerArtifact;
 
 public class SimpleObjectBuilder {
 

@@ -21,7 +21,7 @@ import static org.mockito.Mockito.mock;
 
 import java.nio.file.Path;
 
-import org.bonitasoft.web.designer.Version;
+import org.kireibpm.web.designer.Version;
 import org.kireibpm.web.designer.builder.FragmentBuilder;
 import org.kireibpm.web.designer.common.livebuild.Watcher;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;

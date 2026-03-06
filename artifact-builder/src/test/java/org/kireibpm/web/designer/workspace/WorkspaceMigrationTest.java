@@ -26,12 +26,12 @@ import java.nio.file.Paths;
 import java.util.Collection;
 import java.util.Map;
 
-import org.bonitasoft.web.designer.Version;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 import org.kireibpm.web.angularjs.GeneratorProperties;
 import org.kireibpm.web.designer.*;
+import org.kireibpm.web.designer.Version;
 import org.kireibpm.web.designer.config.UiDesignerProperties;
 import org.kireibpm.web.designer.migration.page.UIBootstrapAssetMigrationStep;
 import org.kireibpm.web.designer.model.JsonHandler;
