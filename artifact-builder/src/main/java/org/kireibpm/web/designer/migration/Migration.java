@@ -21,7 +21,7 @@ import static java.lang.String.format;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.web.designer.common.migration.Version;
+import org.kireibpm.web.designer.common.migration.Version;
 import org.kireibpm.web.designer.model.DesignerArtifact;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.slf4j.Logger;

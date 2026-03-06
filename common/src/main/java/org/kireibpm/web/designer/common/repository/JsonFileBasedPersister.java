@@ -29,8 +29,8 @@ import java.util.Map;
 
 import org.apache.commons.io.FileUtils;
 import org.apache.commons.lang3.StringUtils;
-import org.bonitasoft.web.designer.common.migration.Version;
 import org.bonitasoft.web.designer.repository.BeanValidator;
+import org.kireibpm.web.designer.common.migration.Version;
 import org.kireibpm.web.designer.model.HasUUID;
 import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.JsonHandler;

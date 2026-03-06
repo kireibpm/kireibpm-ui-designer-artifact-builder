@@ -18,8 +18,8 @@ package org.kireibpm.web.designer.migration;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import org.bonitasoft.web.designer.common.migration.Version;
 import org.junit.jupiter.api.Test;
+import org.kireibpm.web.designer.common.migration.Version;
 
 class VersionTest {
 

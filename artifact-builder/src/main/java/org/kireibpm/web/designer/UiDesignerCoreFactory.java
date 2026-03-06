@@ -16,7 +16,7 @@
  */
 package org.kireibpm.web.designer;
 
-import static org.bonitasoft.web.designer.common.migration.Version.INITIAL_MODEL_VERSION;
+import static org.kireibpm.web.designer.common.migration.Version.INITIAL_MODEL_VERSION;
 
 import java.util.List;
 

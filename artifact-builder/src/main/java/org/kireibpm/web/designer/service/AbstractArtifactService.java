@@ -16,7 +16,7 @@
  */
 package org.kireibpm.web.designer.service;
 
-import org.bonitasoft.web.designer.common.migration.Version;
+import org.kireibpm.web.designer.common.migration.Version;
 import org.kireibpm.web.designer.common.repository.Repository;
 import org.kireibpm.web.designer.config.UiDesignerProperties;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;
