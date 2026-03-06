@@ -23,9 +23,9 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 
 import org.assertj.core.api.Assertions;
-import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.common.generator.rendering.GenerationException;
 
 /**
  * @author Benjamin Parisel

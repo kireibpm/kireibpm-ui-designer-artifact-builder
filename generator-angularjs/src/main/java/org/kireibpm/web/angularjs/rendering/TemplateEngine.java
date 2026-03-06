@@ -20,8 +20,8 @@ import java.io.IOException;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
-import org.bonitasoft.web.designer.common.generator.rendering.IfEqualHelper;
+import org.kireibpm.web.designer.common.generator.rendering.GenerationException;
+import org.kireibpm.web.designer.common.generator.rendering.IfEqualHelper;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.ser.impl.SimpleFilterProvider;

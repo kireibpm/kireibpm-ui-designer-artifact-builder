@@ -16,16 +16,16 @@
  */
 package org.kireibpm.web.angularjs.export;
 
-import static org.bonitasoft.web.designer.common.export.Zipper.ALL_FILES;
+import static org.kireibpm.web.designer.common.export.Zipper.ALL_FILES;
 
 import java.io.IOException;
 import java.nio.file.Path;
 import java.util.List;
 
 import org.apache.commons.codec.digest.DigestUtils;
-import org.bonitasoft.web.designer.common.export.ExportStep;
-import org.bonitasoft.web.designer.common.export.Zipper;
 import org.kireibpm.web.angularjs.rendering.DirectiveFileGenerator;
+import org.kireibpm.web.designer.common.export.ExportStep;
+import org.kireibpm.web.designer.common.export.Zipper;
 import org.kireibpm.web.designer.common.visitor.WidgetIdVisitor;
 import org.kireibpm.web.designer.model.page.AbstractPage;
 

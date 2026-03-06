@@ -14,11 +14,15 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.common.generator.rendering;
+package org.kireibpm.web.designer.common.export;
 
-public class GenerationException extends RuntimeException {
+import java.io.IOException;
 
-    public GenerationException(String message, Throwable cause) {
-        super(message, cause);
-    }
+import org.kireibpm.web.designer.model.Identifiable;
+
+public interface ExportStep<T extends Identifiable> {
+
+    String RESOURCES = "resources";
+
+    void execute(Zipper zipper, T artifact) throws IOException;
 }

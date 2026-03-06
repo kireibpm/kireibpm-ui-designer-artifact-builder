@@ -21,7 +21,7 @@ import java.io.IOException;
 import java.util.Locale;
 import java.util.Properties;
 
-import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
+import org.kireibpm.web.designer.common.generator.rendering.GenerationException;
 import org.kireibpm.web.designer.config.UiDesignerProperties;
 import org.kireibpm.web.designer.model.widget.Widget;
 

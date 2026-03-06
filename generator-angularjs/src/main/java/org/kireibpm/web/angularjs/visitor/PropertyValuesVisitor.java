@@ -22,8 +22,8 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
 import org.kireibpm.web.angularjs.rendering.TemplateEngine;
+import org.kireibpm.web.designer.common.generator.rendering.GenerationException;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;

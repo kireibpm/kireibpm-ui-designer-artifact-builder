@@ -33,12 +33,12 @@ import static org.kireibpm.web.designer.builder.TabContainerBuilder.aTabContaine
 import static org.kireibpm.web.designer.builder.TabsContainerBuilder.aTabsContainer;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
 import org.junit.Rule;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.angularjs.utils.rule.TestResource;
+import org.kireibpm.web.designer.common.generator.rendering.GenerationException;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;

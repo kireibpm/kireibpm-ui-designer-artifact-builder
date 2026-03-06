@@ -19,15 +19,15 @@ package org.kireibpm.web.designer.controller.export;
 import static java.lang.String.format;
 import static org.apache.commons.io.IOUtils.copy;
 import static org.apache.commons.lang3.StringUtils.isBlank;
-import static org.bonitasoft.web.designer.common.export.ExportStep.RESOURCES;
+import static org.kireibpm.web.designer.common.export.ExportStep.RESOURCES;
 
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
 
-import org.bonitasoft.web.designer.common.export.ExportStep;
-import org.bonitasoft.web.designer.common.export.Zipper;
+import org.kireibpm.web.designer.common.export.ExportStep;
+import org.kireibpm.web.designer.common.export.Zipper;
 import org.kireibpm.web.designer.model.DesignerArtifact;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonViewPersistence;

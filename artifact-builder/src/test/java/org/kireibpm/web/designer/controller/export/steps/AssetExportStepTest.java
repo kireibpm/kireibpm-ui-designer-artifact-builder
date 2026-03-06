@@ -16,17 +16,17 @@
  */
 package org.kireibpm.web.designer.controller.export.steps;
 
-import static org.bonitasoft.web.designer.common.export.Zipper.ALL_DIRECTORIES;
-import static org.bonitasoft.web.designer.common.export.Zipper.ALL_FILES;
 import static org.kireibpm.web.designer.builder.AssetBuilder.anAsset;
 import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.common.export.Zipper.ALL_DIRECTORIES;
+import static org.kireibpm.web.designer.common.export.Zipper.ALL_FILES;
 import static org.mockito.Mockito.*;
 
 import java.nio.file.Path;
 
-import org.bonitasoft.web.designer.common.export.Zipper;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.common.export.Zipper;
 import org.kireibpm.web.designer.common.repository.AssetRepository;
 import org.kireibpm.web.designer.model.asset.AssetType;
 import org.kireibpm.web.designer.model.page.Page;

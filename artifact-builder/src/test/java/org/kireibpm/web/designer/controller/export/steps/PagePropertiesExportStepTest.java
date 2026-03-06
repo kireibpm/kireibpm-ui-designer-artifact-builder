@@ -20,9 +20,9 @@ import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.web.designer.common.export.Zipper;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.kireibpm.web.designer.common.export.Zipper;
 import org.kireibpm.web.designer.controller.export.properties.PagePropertiesBuilder;
 import org.kireibpm.web.designer.model.page.Page;
 import org.mockito.InjectMocks;

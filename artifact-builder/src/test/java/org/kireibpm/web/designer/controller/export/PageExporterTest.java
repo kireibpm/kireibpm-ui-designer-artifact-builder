@@ -32,12 +32,12 @@ import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.nio.file.Path;
 
-import org.bonitasoft.web.designer.common.export.ExportStep;
-import org.bonitasoft.web.designer.common.export.Zipper;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
+import org.kireibpm.web.designer.common.export.ExportStep;
+import org.kireibpm.web.designer.common.export.Zipper;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.controller.utils.Unzipper;
 import org.kireibpm.web.designer.model.JsonHandler;

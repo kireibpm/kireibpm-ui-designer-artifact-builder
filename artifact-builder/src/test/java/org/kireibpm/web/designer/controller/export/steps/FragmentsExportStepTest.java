@@ -17,20 +17,20 @@
 package org.kireibpm.web.designer.controller.export.steps;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.common.export.Zipper.ALL_FILES;
 import static org.kireibpm.web.designer.builder.FragmentBuilder.aFragment;
+import static org.kireibpm.web.designer.common.export.Zipper.ALL_FILES;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.*;
 
 import java.io.OutputStream;
 import java.nio.file.Path;
 
-import org.bonitasoft.web.designer.common.export.Zipper;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
 import org.kireibpm.web.angularjs.export.IncludeChildDirectoryPredicate;
+import org.kireibpm.web.designer.common.export.Zipper;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.common.visitor.FragmentIdVisitor;
 import org.kireibpm.web.designer.config.WorkspaceProperties;

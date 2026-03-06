@@ -18,7 +18,7 @@ package org.kireibpm.web.designer.controller.export;
 
 import java.io.File;
 
-import org.bonitasoft.web.designer.common.export.Zipper;
+import org.kireibpm.web.designer.common.export.Zipper;
 
 public class ExcludeDescriptorFilePredicate implements Zipper.FilePredicate {
 

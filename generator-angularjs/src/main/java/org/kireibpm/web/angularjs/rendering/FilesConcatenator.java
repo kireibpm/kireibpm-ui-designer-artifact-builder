@@ -22,7 +22,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
 
-import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
+import org.kireibpm.web.designer.common.generator.rendering.GenerationException;
 
 public final class FilesConcatenator {
 

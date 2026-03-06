@@ -19,7 +19,7 @@ package org.kireibpm.web.angularjs.export;
 import java.nio.file.Path;
 import java.util.Set;
 
-import org.bonitasoft.web.designer.common.export.Zipper;
+import org.kireibpm.web.designer.common.export.Zipper;
 
 import lombok.Getter;
 

@@ -16,7 +16,7 @@
  */
 package org.bonitasoft.web.designer.common;
 
-import org.bonitasoft.web.designer.common.export.ExportStep;
+import org.kireibpm.web.designer.common.export.ExportStep;
 import org.kireibpm.web.designer.common.livebuild.AbstractLiveFileBuilder;
 
 public interface GeneratorStrategy {

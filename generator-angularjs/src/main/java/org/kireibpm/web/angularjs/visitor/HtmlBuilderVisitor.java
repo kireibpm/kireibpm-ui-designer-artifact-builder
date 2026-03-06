@@ -23,8 +23,8 @@ import static org.kireibpm.web.designer.model.widget.Widget.spinalCase;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
 import org.kireibpm.web.angularjs.rendering.TemplateEngine;
+import org.kireibpm.web.designer.common.generator.rendering.GenerationException;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;

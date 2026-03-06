@@ -34,7 +34,6 @@ import static org.kireibpm.web.designer.builder.TabsContainerBuilder.aTabsContai
 import static org.kireibpm.web.designer.builder.VariableBuilder.aConstantVariable;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
 import org.jsoup.nodes.Element;
 import org.jsoup.select.Elements;
 import org.junit.jupiter.api.BeforeEach;
@@ -43,6 +42,7 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.angularjs.rendering.DefaultHtmlGenerator;
 import org.kireibpm.web.angularjs.utils.rule.TestResource;
 import org.kireibpm.web.designer.builder.ModalContainerBuilder;
+import org.kireibpm.web.designer.common.generator.rendering.GenerationException;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;

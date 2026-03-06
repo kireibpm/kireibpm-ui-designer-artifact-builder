@@ -14,28 +14,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.common.generator.rendering;
+package org.kireibpm.web.designer.common.generator.rendering;
 
-import java.io.IOException;
+public class GenerationException extends RuntimeException {
 
-import com.github.jknack.handlebars.Helper;
-import com.github.jknack.handlebars.Options;
-
-public class IfEqualHelper implements Helper<Object> {
-
-    /**
-     * A singleton instance of this helper.
-     */
-    public static final Helper<Object> INSTANCE = new IfEqualHelper();
-
-    @Override
-    public CharSequence apply(final Object context, final Options options)
-            throws IOException {
-        if (options.hash.get("value").equals(context.toString())) {
-            return options.fn();
-        } else {
-            return options.inverse();
-        }
+    public GenerationException(String message, Throwable cause) {
+        super(message, cause);
     }
-
 }

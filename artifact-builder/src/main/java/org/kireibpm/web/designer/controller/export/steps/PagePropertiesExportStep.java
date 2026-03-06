@@ -18,8 +18,8 @@ package org.kireibpm.web.designer.controller.export.steps;
 
 import java.io.IOException;
 
-import org.bonitasoft.web.designer.common.export.ExportStep;
-import org.bonitasoft.web.designer.common.export.Zipper;
+import org.kireibpm.web.designer.common.export.ExportStep;
+import org.kireibpm.web.designer.common.export.Zipper;
 import org.kireibpm.web.designer.controller.export.properties.PagePropertiesBuilder;
 import org.kireibpm.web.designer.model.page.Page;
 

@@ -26,12 +26,12 @@ import java.util.UUID;
 import java.util.stream.Collectors;
 
 import org.apache.commons.codec.digest.DigestUtils;
-import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
-import org.bonitasoft.web.designer.common.generator.rendering.HtmlGenerator;
 import org.jsoup.parser.ParseSettings;
 import org.jsoup.parser.Parser;
 import org.kireibpm.web.angularjs.visitor.HtmlBuilderVisitor;
 import org.kireibpm.web.angularjs.visitor.RequiredModulesVisitor;
+import org.kireibpm.web.designer.common.generator.rendering.GenerationException;
+import org.kireibpm.web.designer.common.generator.rendering.HtmlGenerator;
 import org.kireibpm.web.designer.common.repository.AssetRepository;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
 import org.kireibpm.web.designer.common.visitor.AssetVisitor;

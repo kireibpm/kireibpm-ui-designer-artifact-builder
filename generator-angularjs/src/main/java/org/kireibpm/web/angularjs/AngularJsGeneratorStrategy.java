@@ -20,8 +20,6 @@ import java.nio.file.Path;
 import java.util.List;
 
 import org.bonitasoft.web.designer.common.CommonGeneratorStrategy;
-import org.bonitasoft.web.designer.common.export.ExportStep;
-import org.bonitasoft.web.designer.common.generator.rendering.HtmlGenerator;
 import org.kireibpm.web.angularjs.export.HtmlExportStep;
 import org.kireibpm.web.angularjs.export.WidgetsExportStep;
 import org.kireibpm.web.angularjs.localization.LocalizationFactory;
@@ -35,6 +33,8 @@ import org.kireibpm.web.angularjs.visitor.RequiredModulesVisitor;
 import org.kireibpm.web.angularjs.visitor.VariableModelVisitor;
 import org.kireibpm.web.angularjs.workspace.FragmentDirectiveBuilder;
 import org.kireibpm.web.angularjs.workspace.WidgetDirectiveBuilder;
+import org.kireibpm.web.designer.common.export.ExportStep;
+import org.kireibpm.web.designer.common.generator.rendering.HtmlGenerator;
 import org.kireibpm.web.designer.common.livebuild.AbstractLiveFileBuilder;
 import org.kireibpm.web.designer.common.livebuild.Watcher;
 import org.kireibpm.web.designer.common.repository.*;

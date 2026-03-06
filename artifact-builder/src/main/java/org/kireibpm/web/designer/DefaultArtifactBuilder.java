@@ -27,8 +27,8 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
 
-import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
-import org.bonitasoft.web.designer.common.generator.rendering.HtmlGenerator;
+import org.kireibpm.web.designer.common.generator.rendering.GenerationException;
+import org.kireibpm.web.designer.common.generator.rendering.HtmlGenerator;
 import org.kireibpm.web.designer.controller.export.ExportException;
 import org.kireibpm.web.designer.controller.export.FragmentExporter;
 import org.kireibpm.web.designer.controller.export.PageExporter;

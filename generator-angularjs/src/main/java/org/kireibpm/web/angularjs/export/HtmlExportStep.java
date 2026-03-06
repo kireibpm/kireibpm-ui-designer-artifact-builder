@@ -17,16 +17,16 @@
 package org.kireibpm.web.angularjs.export;
 
 import static java.nio.file.Paths.get;
-import static org.bonitasoft.web.designer.common.export.Zipper.ALL_DIRECTORIES;
-import static org.bonitasoft.web.designer.common.export.Zipper.ALL_FILES;
+import static org.kireibpm.web.designer.common.export.Zipper.ALL_DIRECTORIES;
+import static org.kireibpm.web.designer.common.export.Zipper.ALL_FILES;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Path;
 
-import org.bonitasoft.web.designer.common.export.ExportStep;
-import org.bonitasoft.web.designer.common.export.Zipper;
 import org.kireibpm.web.angularjs.rendering.DefaultHtmlGenerator;
+import org.kireibpm.web.designer.common.export.ExportStep;
+import org.kireibpm.web.designer.common.export.Zipper;
 import org.kireibpm.web.designer.model.page.Page;
 
 import lombok.RequiredArgsConstructor;

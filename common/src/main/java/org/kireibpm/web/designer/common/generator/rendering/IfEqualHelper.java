@@ -14,15 +14,28 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.common.export;
+package org.kireibpm.web.designer.common.generator.rendering;
 
 import java.io.IOException;
 
-import org.kireibpm.web.designer.model.Identifiable;
+import com.github.jknack.handlebars.Helper;
+import com.github.jknack.handlebars.Options;
 
-public interface ExportStep<T extends Identifiable> {
+public class IfEqualHelper implements Helper<Object> {
 
-    String RESOURCES = "resources";
+    /**
+     * A singleton instance of this helper.
+     */
+    public static final Helper<Object> INSTANCE = new IfEqualHelper();
 
-    void execute(Zipper zipper, T artifact) throws IOException;
+    @Override
+    public CharSequence apply(final Object context, final Options options)
+            throws IOException {
+        if (options.hash.get("value").equals(context.toString())) {
+            return options.fn();
+        } else {
+            return options.inverse();
+        }
+    }
+
 }

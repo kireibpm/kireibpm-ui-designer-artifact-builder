@@ -27,7 +27,6 @@ import static org.mockito.Mockito.*;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
-import org.bonitasoft.web.designer.common.generator.rendering.HtmlGenerator;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -35,6 +34,7 @@ import org.junit.jupiter.api.io.TempDir;
 import org.kireibpm.web.designer.ArtifactBuilder;
 import org.kireibpm.web.designer.DefaultArtifactBuilder;
 import org.kireibpm.web.designer.builder.WidgetBuilder;
+import org.kireibpm.web.designer.common.generator.rendering.HtmlGenerator;
 import org.kireibpm.web.designer.controller.export.FragmentExporter;
 import org.kireibpm.web.designer.controller.export.PageExporter;
 import org.kireibpm.web.designer.controller.export.WidgetExporter;
