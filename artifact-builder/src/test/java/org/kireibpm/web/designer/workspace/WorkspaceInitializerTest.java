@@ -26,7 +26,6 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
 
-import org.bonitasoft.web.designer.common.GeneratorStrategy;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -34,6 +33,7 @@ import org.junit.jupiter.api.io.TempDir;
 import org.kireibpm.web.angularjs.GeneratorProperties;
 import org.kireibpm.web.angularjs.workspace.FragmentDirectiveBuilder;
 import org.kireibpm.web.angularjs.workspace.WidgetDirectiveBuilder;
+import org.kireibpm.web.designer.common.GeneratorStrategy;
 import org.kireibpm.web.designer.common.repository.PageRepository;
 import org.kireibpm.web.designer.common.repository.WidgetRepository;
 import org.kireibpm.web.designer.config.UiDesignerProperties;

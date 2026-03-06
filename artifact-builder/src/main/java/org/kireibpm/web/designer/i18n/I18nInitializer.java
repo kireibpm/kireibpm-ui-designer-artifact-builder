@@ -18,7 +18,7 @@ package org.kireibpm.web.designer.i18n;
 
 import java.io.IOException;
 
-import org.bonitasoft.web.designer.common.IGeneratorProperties;
+import org.kireibpm.web.designer.common.IGeneratorProperties;
 import org.kireibpm.web.designer.config.DesignerInitializerException;
 import org.kireibpm.web.designer.workspace.ResourcesCopier;
 

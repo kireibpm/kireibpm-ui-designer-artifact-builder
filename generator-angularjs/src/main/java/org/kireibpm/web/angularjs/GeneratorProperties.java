@@ -21,7 +21,7 @@ import static java.nio.file.Files.createDirectories;
 import java.io.IOException;
 import java.nio.file.Path;
 
-import org.bonitasoft.web.designer.common.IGeneratorProperties;
+import org.kireibpm.web.designer.common.IGeneratorProperties;
 
 import lombok.Getter;
 import lombok.Setter;

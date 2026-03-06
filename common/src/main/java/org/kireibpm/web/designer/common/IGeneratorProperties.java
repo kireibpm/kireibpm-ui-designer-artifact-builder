@@ -14,19 +14,20 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.common;
+package org.kireibpm.web.designer.common;
 
-import org.kireibpm.web.designer.common.export.ExportStep;
-import org.kireibpm.web.designer.common.livebuild.AbstractLiveFileBuilder;
+import java.nio.file.Path;
 
-public interface GeneratorStrategy {
+public interface IGeneratorProperties {
 
-    IGeneratorProperties getGeneratorProperties();
+    Path getTmpFragmentsRepositoryPath();
 
-    AbstractLiveFileBuilder widgetFileBuilder();
+    Path getTmpPagesRepositoryPath();
 
-    AbstractLiveFileBuilder fragmentDirectiveBuilder();
+    Path getExportBackendResourcesPath();
 
-    ExportStep[] getPageExportStep();
+    Path getTemplateResourcesPath();
+
+    Path getExtractPath();
 
 }
