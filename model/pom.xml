@@ -7,7 +7,7 @@
     <version>1.0.10</version>
   </parent>
   <artifactId>ui-designer-artifact-builder-model</artifactId>
-  <name>Bonita UI Designer Artifact Builder Model</name>
+  <name>Kirei UI Designer Artifact Builder Model</name>
   <description>This module is the artifact model to build UID artifacts.</description>
   <scm>
     <url>https://github.com/kireibpm/kireibpm-ui-designer-artifact-builder/artifact-builder-model</url>

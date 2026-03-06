@@ -5,7 +5,7 @@
   <artifactId>ui-designer-artifact-builder-parent</artifactId>
   <version>1.0.10</version>
   <packaging>pom</packaging>
-  <name>Bonita UI Designer Artifact Builder Aggregator</name>
+  <name>Kirei UI Designer Artifact Builder Aggregator</name>
   <description>This module is the aggregator module</description>
   <url>https://github.com/kireibpm</url>
   <licenses>

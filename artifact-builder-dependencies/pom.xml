@@ -8,7 +8,7 @@
   </parent>
   <artifactId>ui-designer-artifact-builder-dependencies</artifactId>
   <packaging>pom</packaging>
-  <name>Bonita UI Designer Artifact Builder Dependencies</name>
+  <name>Kirei UI Designer Artifact Builder Dependencies</name>
   <description>This module is the Bill of Material of the UI Designer Artifact Builder</description>
   <properties>
     <spring-boot.version>2.7.17</spring-boot.version>

@@ -7,7 +7,7 @@
     <version>1.0.10</version>
   </parent>
   <artifactId>ui-designer-artifact-builder-common</artifactId>
-  <name>Bonita UI Designer Artifact Builder Common</name>
+  <name>Kirei UI Designer Artifact Builder Common</name>
   <description>This module contains the artifact flow for UI Designer.</description>
   <properties>
     <eclipse.formatter.file>${project.parent.basedir}/formatter.xml</eclipse.formatter.file>

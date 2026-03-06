@@ -7,7 +7,7 @@
     <version>1.0.10</version>
   </parent>
   <artifactId>ui-designer-artifact-builder-generator-angularjs</artifactId>
-  <name>Bonita UI Designer AngularJs Generator</name>
+  <name>Kirei UI Designer AngularJs Generator</name>
   <description>This module is a generator on AngularJS for Artifact Builder</description>
   <properties>
     <eclipse.formatter.file>${project.parent.basedir}/formatter.xml</eclipse.formatter.file>

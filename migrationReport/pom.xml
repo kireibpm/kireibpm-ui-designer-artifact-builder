@@ -7,7 +7,7 @@
     <version>1.0.10</version>
   </parent>
   <artifactId>ui-designer-backend-migrationReport</artifactId>
-  <name>Bonita UI Designer Migration Report</name>
+  <name>Kirei UI Designer Migration Report</name>
   <description>This module is the backend component for the migration report model of the UI Designer.</description>
   <properties>
     <maven.deploy.skip>false</maven.deploy.skip>

@@ -1,4 +1,4 @@
-# Bonita UI Designer Artifact Builder
+# Kirei UI Designer Artifact Builder
 
 [![Build](https://github.com/kireibpm/kireibpm-ui-designer-artifact-builder/workflows/Build/badge.svg)](https://github.com/kireibpm/kireibpm-ui-designer-artifact-builder/actions/workflows/build.yml)
 [![Sonarcloud Status](https://sonarcloud.io/api/project_badges/measure?project=kireibpm_kireibpm-ui-designer-artifact-builder&metric=alert_status)](https://sonarcloud.io/dashboard?id=kireibpm_kireibpm-ui-designer-artifact-builder)

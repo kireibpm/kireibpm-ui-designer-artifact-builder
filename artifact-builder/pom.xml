@@ -7,7 +7,7 @@
     <version>1.0.10</version>
   </parent>
   <artifactId>ui-designer-artifact-builder</artifactId>
-  <name>Bonita UI Designer Artifact Builder</name>
+  <name>Kirei UI Designer Artifact Builder</name>
   <description>This module is the backend component use to build UID artifacts.</description>
   <properties>
     <maven.deploy.skip>false</maven.deploy.skip>
