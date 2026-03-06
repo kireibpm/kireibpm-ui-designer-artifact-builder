@@ -4,9 +4,9 @@ describe('pbDataTable', function() {
   var urlMatcher;
 
   beforeEach(module('bonitasoft.ui.widgets'));
-  beforeEach(module('org.bonitasoft.bonitable'));
-  beforeEach(module('org.bonitasoft.templates'));
-  beforeEach(module('org.bonitasoft.bonitable.sortable'));
+  beforeEach(module('org.kireibpm.bonitable'));
+  beforeEach(module('org.kireibpm.templates'));
+  beforeEach(module('org.kireibpm.bonitable.sortable'));
   beforeEach(module('ui.bootstrap.pagination'));
   beforeEach(module('template/pagination/pagination.html'));
   beforeEach(module('pbDataTable.mock'));
