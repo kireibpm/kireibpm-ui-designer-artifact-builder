@@ -146,7 +146,7 @@ class ArtifactImporterTest {
         artifactBuilder.importPage(pageImportPath, true);
 
         verify(widgetRepository).saveAll(widgets);
-        verify(pageRepository, times(2)).updateLastUpdateAndSave(page);
+        verify(pageRepository, times(3)).updateLastUpdateAndSave(page);
     }
 
     @Test
@@ -238,7 +238,7 @@ class ArtifactImporterTest {
 
         assertThat(report.getStatus()).isEqualTo(ImportReport.Status.IMPORTED);
         verify(widgetRepository).saveAll(widgets);
-        verify(pageRepository, times(2)).updateLastUpdateAndSave(page);
+        verify(pageRepository, times(3)).updateLastUpdateAndSave(page);
     }
 
     @Test
@@ -301,7 +301,7 @@ class ArtifactImporterTest {
         assertThat(UUID.fromString(report.getUUID())).isNotNull();
         assertThat(report.getStatus()).isEqualTo(ImportReport.Status.IMPORTED);
         verify(widgetRepository, never()).saveAll(overriddenWidgets);
-        verify(pageRepository, times(2)).updateLastUpdateAndSave(any(Page.class));
+        verify(pageRepository, times(3)).updateLastUpdateAndSave(any(Page.class));
     }
 
     @Test
@@ -321,7 +321,7 @@ class ArtifactImporterTest {
         assertThat(report.getStatus()).isEqualTo(ImportReport.Status.IMPORTED);
         assertThat(page.getId()).isEqualTo("id");
         verify(pageRepository).delete(existingPageInRepo.getId());
-        verify(pageRepository, times(2)).updateLastUpdateAndSave(any(Page.class));
+        verify(pageRepository, times(3)).updateLastUpdateAndSave(any(Page.class));
     }
 
     @Test
@@ -343,7 +343,7 @@ class ArtifactImporterTest {
         assertThat(report.getStatus()).isEqualTo(ImportReport.Status.IMPORTED);
         assertThat(page.getId()).isEqualTo("myPage1");
         verify(pageRepository).delete(existingPageInRepo.getId());
-        verify(pageRepository, times(2)).updateLastUpdateAndSave(any(Page.class));
+        verify(pageRepository, times(3)).updateLastUpdateAndSave(any(Page.class));
     }
 
     @Test
