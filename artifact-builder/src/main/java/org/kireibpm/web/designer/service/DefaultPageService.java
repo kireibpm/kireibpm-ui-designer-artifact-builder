@@ -23,9 +23,9 @@ import static org.springframework.util.StringUtils.hasText;
 import java.util.*;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
 import org.kireibpm.web.designer.common.repository.PageRepository;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
+import org.kireibpm.web.designer.common.visitor.AssetVisitor;
 import org.kireibpm.web.designer.config.UiDesignerProperties;
 import org.kireibpm.web.designer.controller.asset.AssetService;
 import org.kireibpm.web.designer.controller.asset.PageAssetPredicate;

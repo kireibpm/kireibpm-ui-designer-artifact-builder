@@ -34,13 +34,13 @@ import static org.mockito.Mockito.when;
 import java.util.Set;
 import java.util.UUID;
 
-import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.kireibpm.web.designer.builder.AssetBuilder;
 import org.kireibpm.web.designer.builder.WidgetBuilder;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.common.repository.WidgetRepository;
+import org.kireibpm.web.designer.common.visitor.AssetVisitor;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.asset.AssetType;
 import org.kireibpm.web.designer.model.fragment.Fragment;

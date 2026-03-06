@@ -25,8 +25,8 @@ import java.util.List;
 import org.apache.commons.codec.digest.DigestUtils;
 import org.bonitasoft.web.designer.common.export.ExportStep;
 import org.bonitasoft.web.designer.common.export.Zipper;
-import org.bonitasoft.web.designer.common.visitor.WidgetIdVisitor;
 import org.kireibpm.web.angularjs.rendering.DirectiveFileGenerator;
+import org.kireibpm.web.designer.common.visitor.WidgetIdVisitor;
 import org.kireibpm.web.designer.model.page.AbstractPage;
 
 public class WidgetsExportStep<T extends AbstractPage> implements ExportStep<T> {

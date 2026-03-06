@@ -14,9 +14,9 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.common.visitor;
+package org.kireibpm.web.designer.common.visitor;
 
-import static java.util.Collections.singleton;
+import static java.util.Collections.emptySet;
 
 import java.util.HashSet;
 import java.util.List;
@@ -37,75 +37,68 @@ import org.kireibpm.web.designer.visitor.ElementVisitor;
 import lombok.RequiredArgsConstructor;
 
 /**
- * An element visitor which traverses the tree of elements recursively to collect all the widget IDs used in a page
+ * An element visitor which traverses the tree of elements recursively to collect all the fragment IDs used in a page
  *
- * @author JB Nizet
+ * @author Colin Puy
  */
 @RequiredArgsConstructor
-public class WidgetIdVisitor implements ElementVisitor<Set<String>> {
+public class FragmentIdVisitor implements ElementVisitor<Set<String>> {
 
     private final FragmentRepository fragmentRepository;
 
     @Override
-    public Set<String> visit(FragmentElement fragmentElement) {
-        return getWidgetIdsFrom(fragmentRepository.get(fragmentElement.getId()).getRows());
-    }
-
-    @Override
     public Set<String> visit(Container container) {
-        Set<String> widgetIds = new HashSet<>(getWidgetIdsFrom(container.getRows()));
-        widgetIds.add(container.getId());
-        return widgetIds;
+        return getFragmentIdsFrom(container.getRows());
     }
 
     @Override
     public Set<String> visit(FormContainer formContainer) {
-        Set<String> widgetIds = new HashSet<>(formContainer.getContainer().accept(this));
-        widgetIds.add(formContainer.getId());
-        return widgetIds;
+        return formContainer.getContainer().accept(this);
     }
 
     @Override
     public Set<String> visit(TabsContainer tabsContainer) {
-        Set<String> widgetIds = new HashSet<>();
+        Set<String> fragmentIds = new HashSet<>();
         for (var tabContainer : tabsContainer.getTabList()) {
-            widgetIds.addAll(tabContainer.accept(this));
+            fragmentIds.addAll(tabContainer.accept(this));
         }
-        widgetIds.add(tabsContainer.getId());
-        return widgetIds;
+        return fragmentIds;
     }
 
     @Override
     public Set<String> visit(ModalContainer modalContainer) {
-        Set<String> widgetIds = new HashSet<>(modalContainer.getContainer().accept(this));
-        widgetIds.add(modalContainer.getId());
-        return widgetIds;
+        return modalContainer.getContainer().accept(this);
     }
 
     @Override
     public Set<String> visit(TabContainer tabContainer) {
-        Set<String> widgetIds = new HashSet<>(tabContainer.getContainer().accept(this));
-        widgetIds.add(tabContainer.getId());
-        return widgetIds;
+        return tabContainer.getContainer().accept(this);
+    }
+
+    @Override
+    public Set<String> visit(FragmentElement fragmentElement) {
+        var fragmentIds = getFragmentIdsFrom(fragmentRepository.get(fragmentElement.getId()).getRows());
+        fragmentIds.add(fragmentElement.getId());
+        return fragmentIds;
     }
 
     @Override
     public Set<String> visit(Component component) {
-        return singleton(component.getId());
+        return emptySet();
     }
 
     @Override
     public Set<String> visit(Previewable previewable) {
-        return getWidgetIdsFrom(previewable.getRows());
+        return getFragmentIdsFrom(previewable.getRows());
     }
 
-    protected Set<String> getWidgetIdsFrom(List<List<Element>> rows) {
-        Set<String> widgetIds = new HashSet<>();
+    private Set<String> getFragmentIdsFrom(List<List<Element>> rows) {
+        var fragmentIds = new HashSet<String>();
         for (var row : rows) {
             for (var element : row) {
-                widgetIds.addAll(element.accept(this));
+                fragmentIds.addAll(element.accept(this));
             }
         }
-        return widgetIds;
+        return fragmentIds;
     }
 }

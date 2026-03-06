@@ -19,9 +19,9 @@ package org.kireibpm.web.angularjs.localization;
 import java.io.FileNotFoundException;
 import java.io.IOException;
 
-import org.bonitasoft.web.designer.common.visitor.PageFactory;
 import org.kireibpm.web.angularjs.rendering.TemplateEngine;
 import org.kireibpm.web.designer.common.repository.PageRepository;
+import org.kireibpm.web.designer.common.visitor.PageFactory;
 import org.kireibpm.web.designer.model.Assetable;
 import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.page.Page;

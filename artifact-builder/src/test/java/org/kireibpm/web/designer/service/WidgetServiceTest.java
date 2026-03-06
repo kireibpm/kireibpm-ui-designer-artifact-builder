@@ -50,8 +50,6 @@ import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.*;
 
-import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
-import org.bonitasoft.web.designer.common.visitor.WidgetIdVisitor;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -63,6 +61,8 @@ import org.kireibpm.web.designer.common.repository.WidgetRepository;
 import org.kireibpm.web.designer.common.repository.exception.InUseException;
 import org.kireibpm.web.designer.common.repository.exception.NotAllowedException;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
+import org.kireibpm.web.designer.common.visitor.AssetVisitor;
+import org.kireibpm.web.designer.common.visitor.WidgetIdVisitor;
 import org.kireibpm.web.designer.config.UiDesignerProperties;
 import org.kireibpm.web.designer.controller.asset.AssetService;
 import org.kireibpm.web.designer.model.ArtifactStatusReport;

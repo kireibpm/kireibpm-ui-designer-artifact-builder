@@ -29,14 +29,14 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
-import org.bonitasoft.web.designer.common.visitor.FragmentIdVisitor;
 import org.kireibpm.web.designer.common.repository.AbstractRepository;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.common.repository.PageRepository;
 import org.kireibpm.web.designer.common.repository.Repository;
 import org.kireibpm.web.designer.common.repository.exception.InUseException;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
+import org.kireibpm.web.designer.common.visitor.AssetVisitor;
+import org.kireibpm.web.designer.common.visitor.FragmentIdVisitor;
 import org.kireibpm.web.designer.config.UiDesignerProperties;
 import org.kireibpm.web.designer.controller.Predicates;
 import org.kireibpm.web.designer.controller.asset.PageAssetPredicate;

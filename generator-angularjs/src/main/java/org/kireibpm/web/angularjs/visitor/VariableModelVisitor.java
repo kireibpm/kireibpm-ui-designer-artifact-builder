@@ -23,11 +23,11 @@ import java.util.Map;
 import java.util.TreeMap;
 
 import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
-import org.bonitasoft.web.designer.common.visitor.PageFactory;
 import org.kireibpm.web.angularjs.rendering.TemplateEngine;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
+import org.kireibpm.web.designer.common.visitor.PageFactory;
 import org.kireibpm.web.designer.model.Identifiable;
 import org.kireibpm.web.designer.model.data.Variable;
 import org.kireibpm.web.designer.model.page.*;

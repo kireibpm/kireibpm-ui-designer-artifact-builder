@@ -37,8 +37,6 @@ import java.util.List;
 import java.util.Set;
 
 import org.apache.commons.codec.digest.DigestUtils;
-import org.bonitasoft.web.designer.common.visitor.AssetVisitor;
-import org.bonitasoft.web.designer.common.visitor.PageFactory;
 import org.jsoup.Jsoup;
 import org.jsoup.nodes.Element;
 import org.junit.Rule;
@@ -50,6 +48,8 @@ import org.kireibpm.web.angularjs.visitor.HtmlBuilderVisitor;
 import org.kireibpm.web.angularjs.visitor.RequiredModulesVisitor;
 import org.kireibpm.web.designer.common.repository.AssetRepository;
 import org.kireibpm.web.designer.common.repository.FragmentRepository;
+import org.kireibpm.web.designer.common.visitor.AssetVisitor;
+import org.kireibpm.web.designer.common.visitor.PageFactory;
 import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.asset.AssetScope;
 import org.kireibpm.web.designer.model.asset.AssetType;

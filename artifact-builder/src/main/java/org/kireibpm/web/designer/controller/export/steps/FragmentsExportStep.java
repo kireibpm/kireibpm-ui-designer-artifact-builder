@@ -23,8 +23,8 @@ import java.nio.file.Path;
 
 import org.bonitasoft.web.designer.common.export.ExportStep;
 import org.bonitasoft.web.designer.common.export.Zipper;
-import org.bonitasoft.web.designer.common.visitor.FragmentIdVisitor;
 import org.kireibpm.web.angularjs.export.IncludeChildDirectoryPredicate;
+import org.kireibpm.web.designer.common.visitor.FragmentIdVisitor;
 import org.kireibpm.web.designer.model.page.AbstractPage;
 
 public class FragmentsExportStep<T extends AbstractPage> implements ExportStep<T> {

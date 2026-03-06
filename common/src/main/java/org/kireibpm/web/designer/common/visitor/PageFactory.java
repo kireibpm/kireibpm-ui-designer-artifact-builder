@@ -14,20 +14,12 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.common.visitor;
+package org.kireibpm.web.designer.common.visitor;
 
-import java.util.Map;
-import java.util.function.Function;
+import org.kireibpm.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.page.Previewable;
 
-import org.kireibpm.web.designer.model.page.PropertyValue;
+public interface PageFactory {
 
-public class FragmentBindingValueTransformer implements Function<Map.Entry<String, String>, PropertyValue> {
-
-    @Override
-    public PropertyValue apply(Map.Entry<String, String> entry) {
-        PropertyValue propertyValue = new PropertyValue();
-        propertyValue.setType("variable");
-        propertyValue.setValue(entry.getValue());
-        return propertyValue;
-    }
+    <P extends Previewable & Identifiable> String generate(P previewable);
 }

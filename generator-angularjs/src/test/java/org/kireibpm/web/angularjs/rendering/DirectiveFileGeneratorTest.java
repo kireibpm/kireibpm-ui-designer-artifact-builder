@@ -32,12 +32,12 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.web.designer.common.visitor.WidgetIdVisitor;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
 import org.kireibpm.web.designer.common.repository.WidgetRepository;
+import org.kireibpm.web.designer.common.visitor.WidgetIdVisitor;
 import org.kireibpm.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.widget.Widget;
 import org.mockito.Mock;
