@@ -219,7 +219,7 @@
         <configuration>
           <sourceDirectory>${project.build.directory}/widget-schema/</sourceDirectory>
           <outputDirectory>${project.build.directory}/generated-sources</outputDirectory>
-          <targetPackage>org.bonitasoft.web.designer.generator.widgets</targetPackage>
+          <targetPackage>org.kireibpm.web.designer.generator.widgets</targetPackage>
           <annotationStyle>none</annotationStyle>
           <includeAdditionalProperties>false</includeAdditionalProperties>
           <includeHashcodeAndEquals>false</includeHashcodeAndEquals>
