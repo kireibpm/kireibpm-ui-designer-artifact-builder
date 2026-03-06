@@ -26,7 +26,6 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
-import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -35,6 +34,7 @@ import org.kireibpm.web.designer.builder.WidgetBuilder;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.repository.BeanValidator;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 

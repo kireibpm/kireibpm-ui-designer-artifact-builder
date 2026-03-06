@@ -36,7 +36,6 @@ import java.util.NoSuchElementException;
 import java.util.UUID;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.kireibpm.web.designer.common.repository.exception.NotAllowedException;
 import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
@@ -46,6 +45,7 @@ import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.asset.AssetScope;
 import org.kireibpm.web.designer.model.asset.AssetType;
 import org.kireibpm.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.repository.BeanValidator;
 
 /**
  * This Persister is used to attach assets to a component. Each of them are serialized in the same directory

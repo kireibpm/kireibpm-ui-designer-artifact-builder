@@ -42,7 +42,6 @@ import java.util.Set;
 
 import javax.validation.Validation;
 
-import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -61,6 +60,7 @@ import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.exception.ConstraintValidationException;
 import org.kireibpm.web.designer.model.widget.Property;
 import org.kireibpm.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.repository.BeanValidator;
 import org.mockito.ArgumentMatchers;
 import org.mockito.Mock;
 import org.mockito.Mockito;

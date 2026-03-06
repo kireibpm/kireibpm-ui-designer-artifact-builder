@@ -23,12 +23,12 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Path;
 
 import org.apache.commons.lang3.StringUtils;
-import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.kireibpm.web.designer.common.migration.Version;
 import org.kireibpm.web.designer.model.HasUUID;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.kireibpm.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.repository.BeanValidator;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

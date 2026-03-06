@@ -32,7 +32,6 @@ import java.util.Optional;
 import java.util.stream.Collectors;
 
 import org.assertj.core.api.Assertions;
-import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -50,6 +49,7 @@ import org.kireibpm.web.designer.model.migrationReport.MigrationStatus;
 import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
 import org.kireibpm.web.designer.model.page.Page;
 import org.kireibpm.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.repository.BeanValidator;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 

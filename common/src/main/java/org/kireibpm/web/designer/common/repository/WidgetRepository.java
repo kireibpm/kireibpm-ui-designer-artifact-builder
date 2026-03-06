@@ -26,7 +26,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
 
-import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.kireibpm.web.designer.common.livebuild.Watcher;
 import org.kireibpm.web.designer.common.repository.exception.InUseException;
 import org.kireibpm.web.designer.common.repository.exception.NotAllowedException;
@@ -34,6 +33,7 @@ import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
 import org.kireibpm.web.designer.model.widget.Property;
 import org.kireibpm.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.repository.BeanValidator;
 
 public class WidgetRepository extends AbstractRepository<Widget> {
 

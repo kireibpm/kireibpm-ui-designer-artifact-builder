@@ -21,7 +21,6 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import javax.validation.Validation;
 
 import org.assertj.core.api.Assertions;
-import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.kireibpm.web.designer.builder.AssetBuilder;
@@ -35,6 +34,7 @@ import org.kireibpm.web.designer.model.JsonViewLight;
 import org.kireibpm.web.designer.model.JsonViewPersistence;
 import org.kireibpm.web.designer.model.asset.AssetType;
 import org.kireibpm.web.designer.model.exception.ConstraintValidationException;
+import org.kireibpm.web.designer.repository.BeanValidator;
 import org.skyscreamer.jsonassert.JSONAssert;
 
 class PageTest {

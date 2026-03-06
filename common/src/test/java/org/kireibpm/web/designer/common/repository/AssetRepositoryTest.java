@@ -32,7 +32,6 @@ import java.nio.file.Path;
 import java.util.List;
 import java.util.NoSuchElementException;
 
-import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.io.TempDir;
@@ -44,6 +43,7 @@ import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.asset.AssetType;
 import org.kireibpm.web.designer.model.exception.ConstraintValidationException;
 import org.kireibpm.web.designer.model.page.Page;
+import org.kireibpm.web.designer.repository.BeanValidator;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.Mockito;

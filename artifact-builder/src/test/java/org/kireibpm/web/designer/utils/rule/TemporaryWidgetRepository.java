@@ -22,7 +22,6 @@ import static org.mockito.Mockito.mock;
 import java.nio.file.Path;
 
 import org.bonitasoft.web.designer.Version;
-import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.kireibpm.web.designer.builder.WidgetBuilder;
 import org.kireibpm.web.designer.common.livebuild.Watcher;
 import org.kireibpm.web.designer.common.repository.JsonFileBasedPersister;
@@ -33,6 +32,7 @@ import org.kireibpm.web.designer.config.WorkspaceProperties;
 import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.repository.BeanValidator;
 
 public class TemporaryWidgetRepository {
 

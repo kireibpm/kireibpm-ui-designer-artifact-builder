@@ -31,7 +31,6 @@ import java.util.List;
 import javax.validation.Validation;
 
 import org.assertj.core.api.Assertions;
-import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
@@ -43,6 +42,7 @@ import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.exception.ConstraintValidationException;
 import org.kireibpm.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.repository.BeanValidator;
 import org.mockito.Mockito;
 
 class FragmentRepositoryTest {

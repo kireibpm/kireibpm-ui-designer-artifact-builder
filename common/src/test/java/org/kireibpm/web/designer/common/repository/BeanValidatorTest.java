@@ -23,9 +23,9 @@ import static org.kireibpm.web.designer.common.repository.BeanValidatorTest.Test
 import javax.validation.Validation;
 import javax.validation.constraints.NotNull;
 
-import org.bonitasoft.web.designer.repository.BeanValidator;
 import org.junit.jupiter.api.Test;
 import org.kireibpm.web.designer.model.exception.ConstraintValidationException;
+import org.kireibpm.web.designer.repository.BeanValidator;
 
 class BeanValidatorTest {
 
