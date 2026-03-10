@@ -4,7 +4,7 @@
   <parent>
     <groupId>org.kireibpm.web</groupId>
     <artifactId>ui-designer-artifact-builder-parent</artifactId>
-    <version>1.0.10</version>
+    <version>1.0.11</version>
   </parent>
   <artifactId>ui-designer-backend-migrationReport</artifactId>
   <name>Kirei UI Designer Migration Report</name>
