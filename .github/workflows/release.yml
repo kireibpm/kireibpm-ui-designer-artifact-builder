@@ -1,5 +1,7 @@
 name: Release
 
+# no-op update to refresh workflow registration
+
 on:
   workflow_dispatch:
     inputs:
